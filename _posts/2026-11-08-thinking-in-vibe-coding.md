@@ -35,14 +35,17 @@ Vibe Coding 是指用人类自然语言的方式输入需求，通过 AI Agent �
 回到具体的 Vibe Coding ，《Beyongd Vibe Coding》的大多数观点都是契合我自己的实践的：
 
 首先，要明白 AI 作为工具的局限性，它目前不擅长做什么：
+
 * Deeply complex systems
 * Low-level optimizations and systems programming
 * Unique or niche frameworks
 * Creative UI/UX design
 * Interpreting intent and requirements ( Sometimes AI struggles when requirements are implicit or contradictory. It has no true understanding of the end goal beyond what you explicitly tell it. )
+
 另外，不同的模型基于不同的目的做训练，清楚每一种模型擅长做什么也很重要。
 
 很短的几个月，LLM 的进步是惊人的，从一开始需要精细的提示词 ( Prompt ) 控制，到现在已经能很好的理解相对「模糊」的需求，相信未来还能更进一步，但是反模式 ( Prompt Antipatterns ) 却是能恒久远的：
+
 * The vague prompt - The fix: add context and specifics
 * The overloaded prompt  - Asking the AI to do too many things at once, the remedy is to split the tasks.
 * Missing the question - Always include a clear ask
