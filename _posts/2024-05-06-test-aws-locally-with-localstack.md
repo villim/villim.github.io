@@ -14,19 +14,31 @@ LocalStack is a cloud software development framework to develop and test your AW
 Just follow the [official document for installation](https://github.com/localstack/localstack?tab=readme-ov-file#installation):
 
 ```bash
-brew install localstack/tap/localstack-cli
-```
-if encounter problem, just try reinstall first:
-
-```bash
-brew reinstall localstack-cli
+brew install localstack/tap/lstk
 ```
 
 Once it's installed, we can start it:
 
 ```bash
-localstack --version
-localstack start -d
+➜  aspira-bin lstk start
+
+   ▟████▖   lstk (1.5.1)
+  ▟██▙█▙█▟  LocalStack Community
+    ▀▛▀▛▀   ~/.config/lstk/config.toml
+
+✔︎ Login successful.
+Which emulator would you like to use? AWS
+✔︎ AWS emulator selected.
+Change configuration in ~/.config/lstk/config.toml.
+✔︎ Pulled localstack/localstack-pro:latest
+✔︎ Valid license (Community)
+✔︎ LocalStack is running (containerId: 9180ae3624bb)
+> Note: LocalStack AWS profile is incomplete. Run 'lstk setup aws'.
+• Endpoint: localhost.localstack.cloud:4566
+• Web app: https://app.localstack.cloud
+> Tip: Set up tab completion: lstk completion
+➜  aspira-bin lstk setup aws
+✔︎ Created LocalStack profile in ~/.aws/config
 ```
 
 
