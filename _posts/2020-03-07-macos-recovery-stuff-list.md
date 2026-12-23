@@ -43,7 +43,9 @@ Probably the best Mac Power User Tool
 
 Install from [here](https://brew.sh ), and then run with command line:
 
-``` brew install exiftool htop  youtube-dl openjdk zsh tig rpm nmap wget unrar aria2 tree ```
+```bash
+brew install exiftool htop  youtube-dl openjdk zsh tig rpm nmap wget unrar aria2 tree 
+```
 
 ## Config VIM
 
@@ -105,6 +107,8 @@ sudo xcode-select -switch /
 * MindNode Pro
 * Microsoft Remote Desktop Beta
 * [MacVim](https://macvim-dev.github.io/macvim/)
+* Neovide
+* nvim
 * [Postgres](https://www.postgresql.org/download/)
 * [Postman](https://www.postman.com/downloads/)
 * [StarUML](https://staruml.io)
@@ -150,7 +154,7 @@ sudo xcode-select -switch /
 * [The Unarchiver](https://macpaw.com/the-unarchiver) ( Compress Tool )
 * [Tweetbot](https://www.tapbots.com/tweetbot/mac/) ( Tweet MacOS Client )
 * [Tickeys](http://www.yingdev.com/projects/tickeys) ( 免费开源的键盘音效软件 )
-* [Folx](https://www.electronic.us/products/folx/) ( Download Manager with Torrent Support ) 
+* [Motrix](https://motrix.app/) ( Download Manager with Torrent Support ) 
 
 ## Backup !!!!
 
