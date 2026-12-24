@@ -5,7 +5,7 @@ layout: post
 
 Creating a Spring-boot Application, want to running it as a single instance. At the beginning, try to validate directly inside Java code. But thought it again, it seems quite complex and unnecessary, we can simply and directly control this by **Shell Script** while starting Application.
 
-The basic idea is to find whether current application is running with **Process Id**. 
+The basic idea is to find whether current application is running with **Process Id**.
 
 The **Process Id** can be found in **PID file**. If there's no PID file for this applicaiton means the application is not started. But there is a exception, if application is exit abnormally, PID file could still exist with no Process Id in it.
 
@@ -46,7 +46,7 @@ The most celever statement is: **Kill -0**
 
 In Kill's manual, you won't find **-0** at all:
 
-```
+```text
      Some of the more commonly used signals:
 
      1       HUP (hang up)
@@ -73,4 +73,4 @@ $ kill -0 312333 # un-exsited process id
 kill: kill 312333 failed: no such process
 ```
 
-Thus, with kill command, we would be able to judge whether App is running just based on PID file, what a Hack!!!! Salute you ~ 
+Thus, with kill command, we would be able to judge whether App is running just based on PID file, what a Hack!!!! Salute you ~

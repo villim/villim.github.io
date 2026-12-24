@@ -34,5 +34,3 @@ layout: post
 ![Old Avatar](http://villim.github.io/img/2016/the.birth.of.new.avatar.6.PNG)
 
 总的来说我还是挺满意这个头像的，真要是能看穿虚妄，Cool！
-
-

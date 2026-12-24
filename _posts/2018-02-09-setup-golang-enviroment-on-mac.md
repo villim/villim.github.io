@@ -23,7 +23,7 @@ Thread model: posix
 InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
 ```
 
-## 2. Installing Golang 
+## 2. Installing Golang
 
 ### 2.1 Download
 
@@ -56,7 +56,7 @@ drwxr-xr-x   68 root  wheel   2.1K Feb  8 01:53 src
 drwxr-xr-x  286 root  wheel   8.9K Feb  8 01:53 test
 ```
 
-### 2.3 Link to **/usr/bin** for convenient:
+### 2.3 Link to **/usr/bin** for convenient
 
 ```bash
 ➜  ~ sudo ln -s /usr/local/go/bin/go /usr/bin/go
@@ -64,7 +64,7 @@ drwxr-xr-x  286 root  wheel   8.9K Feb  8 01:53 test
 ➜  ~ sudo ln -s /usr/local/go/bin/gofmt /usr/bin/gofmt
 ```
 
-### 2.4 Verify 
+### 2.4 Verify
 
 Check what Golang can do with :
 
@@ -103,11 +103,12 @@ PKG_CONFIG="pkg-config"
 
 As a Java developer, I'm used to Eclipse and I'm glad there is also a Golang plugin for Eclipse.
 
-### 3.1 Install GoEclipse 
+### 3.1 Install GoEclipse
 
-```
+```text
 Open Eclipse -> Help -> Eclipse MarketPlace -> Find 'GoEclipse' -> Install
 ```
+
 ### 3.2 Try Hello World
 
 Now we can create **GO PROJECT** in **Project Explorer**
@@ -123,13 +124,14 @@ func main() {
    fmt.Println("Hello, World!")
 }
 ```
+
 When we **RUN** it, there probably a Error :
 
 #### Error: GOROOT is not defined
 
 This mean you need specify Go installation path.
 
-```
+```text
 Eclipse -> Preference -> Go -> Go installation Directory
 ```
 

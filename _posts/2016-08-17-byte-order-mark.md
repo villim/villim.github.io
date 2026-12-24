@@ -13,6 +13,7 @@ layout: post
 ﻿61121|A|BE060U5R|B|2016|DRAW_OTC|_NULL_|_NULL_|_NULL_
 |465|465|N|N|N|N|N|N|N|N|N|2016-3-24T00:00:00|PHILLIPSE
 ```
+
 把它转化为Object总是出错，检查了各种validation，实在看不出有什么问题，看了看数组里的信息，也是一切正常:
 
 ```bash
@@ -25,8 +26,8 @@ layout: post
  
 
 ```
-不过 debug 了几次，的确可以断定，程序读出的字符，和看到的一定不一样。
 
+不过 debug 了几次，的确可以断定，程序读出的字符，和看到的一定不一样。
 
 ## Invisible Characters
 
@@ -39,7 +40,7 @@ layout: post
 
 看不得人的家伙出现了：
 
-```
+```text
 
 0000000: efbb bf36 3131 3231 7c41 7c42 4530 3630  ...61121|A|BE060
 0000010: 5535 527c 427c 3230 3136 7c44 5241 575f  U5R|B|2016|DRAW_
@@ -54,13 +55,13 @@ layout: post
 
 显然 **36 3131 3231** 是 **61121**，那么这个 **efbb bf**是什么鬼？ 联想到客户是用的 Windows，想到这个东西：
 
-| **Byte order mark** |  **Description**   | 
-| :--------------------  | :------------- |
-| **EF BB BF** |	UTF-8 |
-| **FF FE**	| UTF-16, little endian |
-| **FE FF**	| UTF-16, big endian |
-| **FF FE 00 00**	| UTF-32, little endian |
-| **00 00 FE FF**	| UTF-32, big-endian |
+| **Byte order mark** | **Description** |
+| :-------------------- | :------------- |
+| **EF BB BF** | UTF-8 |
+| **FF FE** | UTF-16, little endian |
+| **FE FF** | UTF-16, big endian |
+| **FF FE 00 00** | UTF-32, little endian |
+| **00 00 FE FF** | UTF-32, big-endian |
 
 显然，这就是 UTF-8 的 BOM 了。
 
@@ -82,7 +83,7 @@ Always prefix a Unicode plain text file with a byte order mark, which informs an
 :setlocal nobomb   // remove BOM characters
 :w 
 ```
+
 ```bash
 :setlocal bomb?   // check if contains BOM
 ```
-

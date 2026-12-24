@@ -5,7 +5,7 @@ layout: post
 
 ## What is Big O Notation
 
-When we discussing Programming Algorithm, we will use BIG O NOTATION. 
+When we discussing Programming Algorithm, we will use BIG O NOTATION.
 
 ### Here's a quick understading
 
@@ -26,8 +26,6 @@ Here's 5 most common algorithm that listing as order from fast to slow :
 4. **O(n2)** such as Select sort
 5. **O(n!)** such as Traveller problem
 
-
-
 ## Basic Logarithm
 
 To have better understanding for Big O Notation, we need understand Logarithm.
@@ -39,7 +37,6 @@ To have better understanding for Big O Notation, we need understand Logarithm.
 ### Logrithm Properties
 
 ![Logarithm Properties](http://villim.github.io/img/2017/big-o-notation-logarithm-properties.png)
-
 
 **Important note:**
 

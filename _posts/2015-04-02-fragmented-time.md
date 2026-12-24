@@ -1,6 +1,6 @@
 ---
-layout: post	
-title: 碎片时间 
+layout: post
+title: 碎片时间
 ---
 
 

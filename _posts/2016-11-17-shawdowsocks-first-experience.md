@@ -17,7 +17,7 @@ layout: post
 
 要使用SS，前提自然是有shadowsocks ssh-server了。可以购买，也可以自己租用VPS搭建。这里先假设已经有了一台, 我们需要以下信息：
 
-```
+```text
 server ip: xxxx-xxxx-xxxx-xxxx
 server port : xxxx
 encryption: aes-256-cfb | aes-128-cfb | xxxx
@@ -42,17 +42,19 @@ password: xxxx
 
 #### Proxychains 安装
 
-```
+```text
 brew install proxychains-ng
 ```
 
 编辑proxychains配置文件：
-```
+
+```text
 vim /usr/local/etc/proxychains.conf
 ```
+
 最后的配置如下：
 
-```
+```text
 111 [ProxyList]
 112 # add proxy here ...
 113 # meanwile
@@ -65,39 +67,27 @@ vim /usr/local/etc/proxychains.conf
 
 正常使用需要加上 proxychains4 命令：
 
-```
+```text
 proxychains4 git pull origin master
 ```
+
 不仅不好用，还破坏了命令补全的功能，网上有个好办法。首先用短别名替换 proxychains4。
 
-```
+```text
 vim ~/.zshrc 
 ```
-添加 
 
-```
+添加
+
+```text
 alias pc='proxychains4'  
 ```
-然后到iTerm里 **iTerm -> Preferences -> Profiles -> Keys** 
+
+然后到iTerm里 **iTerm -> Preferences -> Profiles -> Keys**
 ，新建一个快捷键:
 
-* 例如 ⌥+↩︎ 
+* 例如 ⌥+↩︎
 * Action 选择 Send Hex Code
 * 键值为 0x1 0x70 0x63 0x20 0xd
 
-现在就可以像之前使用 Git 一样使用，只是，最后不能直接 ↩︎ 而需要用 ⌥+↩︎ 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+现在就可以像之前使用 Git 一样使用，只是，最后不能直接 ↩︎ 而需要用 ⌥+↩︎

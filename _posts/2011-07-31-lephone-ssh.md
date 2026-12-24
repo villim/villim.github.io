@@ -24,9 +24,11 @@ author:
 <p><strong>z4root</strong> 可以为 LePhone 解锁，同时可以装两个管理工具 <strong>Root Explorer</strong> 和 <strong>Superuser</strong>。</p>
 <p>但是只是做完这些 还不足够，联想还删掉一些东西，需要手工恢复：</p>
 <p>保证下面的路径中有对应的文件 （可以到这里<a href="http://bbs.lephone.cc/thread-95200-1-1.html" target="_blank">下载</a>）：</p>
+
 <pre class="brush:shell">/system/framework/com.google.android.maps.jar
 /system/etc/permissions/com.google.android.maps.xml
 /data/app_s/NetworkLocation.apk</pre>
+
 <p>给文件都设置正确权限：</p>
 <p><img class="alignnone" title="Set Google Files Properties" src="assets/5996258577_151383262f.jpg" alt="" width="214" height="447" /></p>
 <h3 class="brush:shell"><span style="color: #008000;">2. 安装SSHTunnel</span></h3>

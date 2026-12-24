@@ -29,12 +29,11 @@ ENV JAVA_TOOL_OPTIONS='-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,add
 ENTRYPOINT ["java", "-jar", "sprint-boot-app.jar"]
 ```
 
-
 ## At Intellij Side
 
 Open **Run/Debug Configurations**, create a new Configuration with following arguments:
 
-```
+```text
 agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=8001
 ```
 

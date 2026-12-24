@@ -3,17 +3,15 @@ title: Stop Stupid Ranking System
 layout: post
 ---
 
-## Annoying Ranking 
+## Annoying Ranking
 
-It is always a difficult job when I need assess teammember's annual work perfomance. Especially you have to say who is the best, who is runner-up ... It's already a public hidden rules that we all know there's trick in this kind of evaluation. 
+It is always a difficult job when I need assess teammember's annual work perfomance. Especially you have to say who is the best, who is runner-up ... It's already a public hidden rules that we all know there's trick in this kind of evaluation.
 
 In order to make it at least a little meaningful, my solution was never compair between members, just compair to each one's own resolution and goal. Howerver, to make this judgement reliable, there's tremendous work everyweek, I need to document and review everyone's work regularly. But even the judgement is convincing, we still can't announce everyone is beyond expectation! Cause quota is limitted, we have only 1 or 2 places.
 
 ![dilbert-performance-review](http://villim.github.io/img/2017/dilbert-performance-review.gif)
 
-In this artical [UNJUST DESERTS](http://www.poppendieck.com/pdfs/Compensation.pdf), The author Karl Wiegers's idea is get rid of this stupid ranking system. 
-
-
+In this artical [UNJUST DESERTS](http://www.poppendieck.com/pdfs/Compensation.pdf), The author Karl Wiegers's idea is get rid of this stupid ranking system.
 
 ## Individual Success??
 
@@ -45,7 +43,7 @@ Once employees get used to receiving financial rewards for  meeting goals, they 
 
 #### Guideline #1 : Make Sure the Promotion System is Unassailable
 
-Replace merit pay system with promotions system.  Promotion system is a series of job grades, each with a salary range in line with industry standards and regional averages. People must be placed correctly in  a grade so that their skills and responsibilities match the job requirements of their level. Job grade and title should be public information and promotion criteria should be clear and unclassified. A management committee will review each promotion proposal. 
+Replace merit pay system with promotions system.  Promotion system is a series of job grades, each with a salary range in line with industry standards and regional averages. People must be placed correctly in  a grade so that their skills and responsibilities match the job requirements of their level. Job grade and title should be public information and promotion criteria should be clear and unclassified. A management committee will review each promotion proposal.
 
 In order to discourage people all moving into management for high salary. Company can use “Dual Ladders” that offer management-level pay scales to technical gurus.
 
@@ -67,7 +65,7 @@ If a software program creates a significant profit increase, everyone, including
 How, exactly, can rewards be based on span of influence rather than span of control? I recommend a technique called “Measure UP”. NO matter how hard you try to evaluate knowledge work or how good a scorecard you create, something will go unmeasured. Over time, the unmeasured are will be de-emphasized, and problems will arise. We have a tendency to add more measurements to the scorecard to draw attention to the neglected areas.
 However, it is a lot easier to catch everything that falls between the cracks by reducing the number of measurements and raising them to a higher level. For instance, instead of measuring software development with cost, schedule, and earned value, try creating a P&L or ROI for the project and helping the team use these tools to drive tradeoff decisions.
 
-#### Guideline #5 : Find better motivators than Money 
+#### Guideline #5 : Find better motivators than Money
 
 Treat monetary rewards like explosives because they will have a powerful impact whether you intend it or not.
-Make sure people are fairly and adequately compensated, and then move on to more effective ways to improve performance. 
+Make sure people are fairly and adequately compensated, and then move on to more effective ways to improve performance.

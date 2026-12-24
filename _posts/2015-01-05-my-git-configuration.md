@@ -26,6 +26,7 @@ git config --global color.ui true
 ```
 
 ### Alias Configuration
+
 ```bash
 git config --global [--system] alias.st status
 git config --global [--system] alias.ci commit
@@ -33,9 +34,8 @@ git config --global [--system] alias.co checkout
 git config --global [--system] alias.br branch
 ```
 
-### Check Configuration 
+### Check Configuration
 
 ```bash
 git config --list
 ```
-

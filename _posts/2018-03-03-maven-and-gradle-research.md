@@ -9,15 +9,13 @@ Apache Maven is a software project management and comprehension tool. Based on t
 
 [Maven](http://maven.apache.org/) started from 2002, Maven1 rapidly replaced **Ant**. And later Maven even refactored itsself, from Maven1 to Maven2. And Maven2 have becoming standard for more than 10 years.
 
-
-Gradle is an open source build automation system that builds upon the concepts of Apache Ant and Apache Maven and introduces a Groovy-based domain-specific language (DSL) instead of the XML form used by Apache Maven of declaring the project configuration. 
+Gradle is an open source build automation system that builds upon the concepts of Apache Ant and Apache Maven and introduces a Groovy-based domain-specific language (DSL) instead of the XML form used by Apache Maven of declaring the project configuration.
 
 [Gradle](https://gradle.org/) started around 2012, now seems like a new supper star. First impression is, it cater to the current prevalent idea, configuration is code. Developers hate XML, as we trying to use annocation replace XML in Spring, Gradle is also trying to get rid of XML.
 
-
 ## Major Features
 
-In a word, they are both **Project Management Tool**. As Maven have became a dominate standard,  it provides following features: 
+In a word, they are both **Project Management Tool**. As Maven have became a dominate standard,  it provides following features:
 
 * dependencies management
 * module management
@@ -42,7 +40,7 @@ Maven use groupId, artifactId, version to identify a dependency.
 
 Gradle learned this depency management from Maven, but rather than xml based configuration, simply it  with groovy like style.
 
-```
+```text
 dependencies {
     compile 'org.hibernate:hibernate-core:3.6.7.Final'
     testCompile ‘junit:junit:4.+'
@@ -65,7 +63,7 @@ Usually one project contains multiple sub modules.
 
 Maven must have a PARENT POM and all sub-modules will inherit from PARENT, so if we want special configuration for some of these modules, we need define them in each modules, that could bring repeat codes.
 
-While Gradle could define a configuration is gloable or just for some modules by **allprojects** or **subprojects**. So Gradle should be able to provide a much clear and consistent code, should be better to support Multi Modules configuration. 
+While Gradle could define a configuration is gloable or just for some modules by **allprojects** or **subprojects**. So Gradle should be able to provide a much clear and consistent code, should be better to support Multi Modules configuration.
 
 ### Building Phrases
 
@@ -97,31 +95,30 @@ Maven's building follows this order:
   <phase>install</phase>
   <phase>deploy</phase>
 </phases>
-``` 
+```
 
 This is a fixed workflow, we can’t change. Any maven plugin have to defined which phrase it should be.  That’s the reason Maven is a little bit slow. and some times , we can’t clearly define a plugin should go which phrase.
 
 Gradle is totally different, Gradle itself is decoupled with building phrased. To do sth, just need create a TASK and this one depends on existed TASKs.  It’s means you have to build your own building phrases.
 
-### Project Structure 
+### Project Structure
 
 No real difference
 
-###  Plugin Management
+### Plugin Management
 
-Maven probably have more stable plugins. 
+Maven probably have more stable plugins.
 
-### Performance 
+### Performance
 
 From Gradle's [official document, which](https://gradle.org/maven-vs-gradle/) compare to Maven. We can see Gradle is much faster than Maven. However, I doubt if the testing is fair. Even it's true, still need based performance on reliability.
 
-
 ## My Conclusion
 
-Maven vs Gradle, seems like we discussing about Java vs Python. 
+Maven vs Gradle, seems like we discussing about Java vs Python.
 
 Maven and Java are both verbose, making code quite redundant, but they have clear and consistent definition for concepts, that once you understand, won't make stupid mistake. That's why Java is suitable for big project which has a big development team that with different experienced programmer.
- 
+
 However, Maven is like a fixed box, you are not allowed to be too innovative to jump out the box.  We have to use what it provided.
 
 In the other hand, Gradle give you more power, you are not locked in the box, you have to build the Box, and you can create whatever as you like. That also mean, developers may create a monster that no one understand at all.
@@ -130,7 +127,7 @@ XML is verbose, but it's easy to understand even for a freshman. So even you nev
 
 As a contrast, Groovy configuraiton is compact, but hard to undertand unless you are familiar with it.  Some times, inconvenient is also a advantage.
 
-Finally, choose any one of them is ok, there's no best tool at all, who is using them decide what can tool do. 
+Finally, choose any one of them is ok, there's no best tool at all, who is using them decide what can tool do.
 
 ## Gradle like Maven
 

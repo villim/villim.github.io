@@ -34,6 +34,7 @@ author:
 <p><strong><span style="color: #800000;">2）建立连接后，客户机发送一个请求给服务器</span></strong></p>
 <p>请求方式的格式为：统一资源标识符（URL）、协议版本号，后边是MIME信息包括请求修饰符、客户机信息和可能的内容。</p>
 <p>以下时使用 Firefox 插件 <em><strong>Live HTTP Headers </strong></em>查看的内容。</p>
+
 <pre class="brush:plain">GET / HTTP/1.1
 Host: www.villim.net
 User-Agent: Mozilla/5.0 (X11; U; Linux i686; en-US; rv:1.9.2.18) Gecko/20110615 Ubuntu/10.10 (maverick) Firefox/3.6.18
@@ -45,8 +46,10 @@ Keep-Alive: 115
 Cookie: wp-settings-1=m7%3Dc%26m5%3Do%26m6%3Dc%26m0%3Dc%26m8%3Dc%26m9%3Do%26hidetb%3D1%26editor%3Dtinymce%26m3%3Dc%26m2%3Do%26m1%3Do%26m4%3Do; wp-settings-time-1=1312254428
 DNT: 1
 Connection: keep-alive</pre>
+
 <p><strong><span style="color: #800000;">3）服务器接到请求后，给予相应的响应信息</span></strong></p>
 <p>其格式为一个状态行，包括信息的协议版本号、一个成功或错误的代码，后边是MIME信息包括服务器信息、实体信息和可能的内容。</p>
+
 <pre class="brush:plain">HTTP/1.1 200 OK
 Date: Fri, 19 Aug 2011 01:17:59 GMT
 Server: Apache/2.2.19 (Unix) mod_ssl/2.2.19 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.5 Perl/v5.8.8
@@ -57,6 +60,7 @@ Keep-Alive: timeout=5, max=100
 Connection: Keep-Alive
 Transfer-Encoding: chunked
 Content-Type: text/html; charset=UTF-8</pre>
+
 <p><strong><span style="color: #800000;">4）客户端接收服务器所返回的信息通过浏览器显示在用户的显示屏上，然后客户机与服务器断开连接。</span></strong></p>
 <p>如果在以上过程中的某一步出现错误，那么产生错误的信息将返回到客户端，有显示屏输出。对于用户来说，这些过程是由HTTP自己完成的，用户只要用鼠标点击，等待信息显示就可以了。</p>
 <ul>

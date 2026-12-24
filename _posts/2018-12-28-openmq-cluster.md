@@ -13,9 +13,10 @@ To configure cluster feature, we need:
 
 Default Propeties file located at:
 
-```bash 
+```bash
 MessageQueue5.1/mq/lib/props/broker/default.properties
 ```
+
 To be able to easily change cluster vairables, we can put all of them in a separate file, with key **imq.cluster.url**, check following example:
 
 ```xml
@@ -36,7 +37,6 @@ imq.persist.store=file
 
 imq.cluster.url=file:/{your-customized-location}/imq-cluster.properties
 ```
-
 
 ## (2) Create imp-cluster.properties file
 
@@ -79,13 +79,11 @@ java.util.logging.FileHandler.count=7
 
 There are few things need pay attention:
 
-1. **imq.cluster.clusterid** must be an alphanumeric string 
+1. **imq.cluster.clusterid** must be an alphanumeric string
 2. JDBC URL should not specify username and password, encounter problem using Oracle in version 5.1
 3. Encounter problem when not configure **imq.cluster.heartbeat.hostname**
 
-
-
-## (3) Add Ojdbc jar file 
+## (3) Add Ojdbc jar file
 
 Put ojdbc jar file under lib path, like following:
 
@@ -104,7 +102,6 @@ com.sun.messaging.jmq.jmsserver.util.BrokerException: [B3024]: Failed to load JD
 
 If everything configured correctly, after you restart OpenMQ, Tables like **MQxxxxCLUSTER** will be created in database.
 
-
 ## (5) Use cluster
 
 Cluster means one Queue instance is down, messages in this instance will be transfered to others.
@@ -116,5 +113,3 @@ But to use 100% of our listeners, We can have all of them listening to node1 fir
 ```java
 props.put("imqAddressList", env.getProperty("mq://{node1}:7676,{node2}:7676"));
 ```
-
-

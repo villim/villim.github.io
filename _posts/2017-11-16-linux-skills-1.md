@@ -51,12 +51,12 @@ nmap -sT   localhost  -p 7676,8080,8090,8070
 
 ```bash
 ➜  # nslookup villim.github.com
-Server:		10.109.2.37
-Address:	10.109.2.37#53
+Server:  10.109.2.37
+Address: 10.109.2.37#53
 
 Non-authoritative answer:
-villim.github.com	canonical name = github.map.fastly.net.
-Name:	github.map.fastly.net
+villim.github.com canonical name = github.map.fastly.net.
+Name: github.map.fastly.net
 Address: 151.101.72.133
 ```
 
@@ -72,11 +72,11 @@ Address: 151.101.72.133
 ;; OPT PSEUDOSECTION:
 ; EDNS: version: 0, flags:; udp: 4000
 ;; QUESTION SECTION:
-;villim.github.com.		IN	A
+;villim.github.com.  IN A
 
 ;; ANSWER SECTION:
-villim.github.com.	30	IN	CNAME	github.map.fastly.net.
-github.map.fastly.net.	20	IN	A	151.101.72.133
+villim.github.com. 30 IN CNAME github.map.fastly.net.
+github.map.fastly.net. 20 IN A 151.101.72.133
 
 ;; Query time: 295 msec
 ;; SERVER: 10.109.2.37#53(10.109.2.37)

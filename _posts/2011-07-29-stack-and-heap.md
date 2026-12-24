@@ -34,19 +34,28 @@ author:
 <p>Stack 是从高地址往下分配。 只有 push 和 pop 两个操作，可能会碰到的问题是，当指针指向低于最小值的时候，a stack underflow occurs. 反之，如果大于乐最大地址值，a stack overflow occurs.  它的优点是速度快，有数据共享的功能。它是在对象实例化的时候分配的空间，通过 new 创建； java中不需要显示释放，由垃圾收集器自动管理。</p>
 <p>直接看例子最容易理解：<br />
 对于String这个类来说，可由两个方式建立：</p>
+
 <pre class="brush:shell">String s = new String ("ABC");</pre>
+
 <p><span class="Apple-style-span" style="font-family: Georgia, 'Times New Roman', 'Bitstream Charter', Times, serif; font-size: 13px; line-height: 19px; white-space: normal;"> “s” 在Stack里，而但"ABC" 在 Heap 中会不断地创建新的对象 </span></p>
+
 <pre class="brush:shell">String s = "ABC";
 String b = "A" + "BC";</pre>
+
 <p><span class="Apple-style-span" style="font-family: Georgia, 'Times New Roman', 'Bitstream Charter', Times, serif; font-size: 13px; line-height: 19px; white-space: normal;">"S" 和 "b"  都在 Stack 中。“ABC” ， “A” 和 “BC” 在 Constant Pool 中。然后 JVM 会把它们优化到同一个 “ABC” 。所以 S 和 B 指向同一个位置。</span></p>
 <p><span style="color: #008000;">在 JAVA 的 JVM 中，通常把 Memory 的概念简化为：</span></p>
 <p>1. <strong>Heap Memory</strong></p>
+
 <pre class="brush:plain">-Xmx&lt;size&gt; - to set the maximum Java heap size
 -Xms&lt;size&gt; - to set the initial Java heap size</pre>
+
 <p>2. <strong>Non Heap Memory</strong></p>
+
 <pre class="brush:plain">-XX:MaxPermSize=128m</pre>
+
 <p>3. <strong>Other</strong></p>
 <p><span style="color: #008000;">再来看一个C的例子：</span></p>
+
 <pre class="brush:cpp">//main.cpp
 int a = 0; 全局初始化区
 char *p1; 全局未初始化区
@@ -56,9 +65,10 @@ int b; 栈
 char s[] = "abc"; 栈
 char *p2; 栈
 char *p3 = "123456"; 123456<pre wp-pre-tag-4></pre>在常量区，p3在栈上。
+
 static int c =0； 全局（静态）初始化区
 p1 = (char *)malloc(10);
-p2 = (char *)malloc(20);
+p2 = (char*)malloc(20);
 分配得来得10和20字节的区域就在堆区。
 strcpy(p1, "123456"); 123456<pre wp-pre-tag-4></pre>放在常量区，编译器可能会将它与p3所指向的"123456"优化成一个地方。
 }</pre>

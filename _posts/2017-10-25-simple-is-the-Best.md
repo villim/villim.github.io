@@ -15,7 +15,6 @@ layout: post
 
 Alan还提到了个有趣的例子，当电话的原型在1926年由AT&T发明以后，一开始并不被商业人士看好，因为他们认为已经有了更好的解决方案：电报。因为电报抛开了华而不实的语音噱头，还能把沟通信息留下记录。当然，这种想最后被证明太天真了，电话获得了巨大成功，因为它是人类共性的放大器，任何人都几乎不用学习就可以使用。不过虽然商业上的确巨大成功，却把人类拖回了口语社会一小步，这显然是一种退步。而今天的科技发展趋势，在商业的驱使下，我们仍在寻找各种人类共性的放大器，试图把我们生活变得轻松简单的同时，也把我们拖回了更“落后”的境地之中。
 
-
 ## 效率工具
 
 <img src="http://izquotes.com/quotes-pictures/quote-we-can-t-solve-problems-by-using-the-same-kind-of-thinking-we-used-when-we-created-them-albert-einstein-56471.jpg" alt="Einstein" style="width: 600px;"/>

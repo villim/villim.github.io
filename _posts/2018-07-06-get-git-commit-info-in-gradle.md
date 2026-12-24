@@ -5,12 +5,11 @@ layout: post
 
 There is a case we want to appened Git-Commit-Id to our Jar file name or RPM file, and we may need read that information in our Application.
 
-When using Maven, we can use [**git-commit-id-plugin**](http://villim.github.io/git-commit-id-plugin), I have document it in [previous post](http://villim.github.io/git-commit-id-plugin).  Now, I have switched to Gradle, unlucky, I didn't find a mature plugin to do the same function. 
+When using Maven, we can use [**git-commit-id-plugin**](http://villim.github.io/git-commit-id-plugin), I have document it in [previous post](http://villim.github.io/git-commit-id-plugin).  Now, I have switched to Gradle, unlucky, I didn't find a mature plugin to do the same function.
 
 ## General Idea
 
 We can learn from **git-commit-id-plugin**, and try to wirte some simple task to achieve similiar function. The general idea is, generate a properties file under class path, while Maven/Gradle building process, write Git information to that properties file. Then this properties will be packaged in Jar file.
-
 
 ## Grgit
 
@@ -23,9 +22,9 @@ I defined **grgit** in my parent **build.gradle**, and store in gloable variable
 ```groovy
 buildscript {
     repositories {
-    	maven {
-      		url "https://plugins.gradle.org/m2/"
-    	}
+     maven {
+        url "https://plugins.gradle.org/m2/"
+     }
     }
 
     dependencies {
@@ -34,7 +33,7 @@ buildscript {
 }
 
 ext {
-	// Open the Git repository in the current directory.
+ // Open the Git repository in the current directory.
     git = org.ajoberstar.grgit.Grgit.open(file('.'))
     // Get commit id of HEAD.
     gitRevision = git.head().id
@@ -72,11 +71,11 @@ Haven't really familiar with Groovy, this code must be quite stupid and foolish,
 ```groovy
 task getVersions(dependsOn: processResources) {
     doLast {
-    	def separator = System.getProperty('line.separator')
+     def separator = System.getProperty('line.separator')
         def version = project.version.toString()
         boolean success = new File("$buildDir/resources/main/version.properties").delete()
         def file = new File("$buildDir/resources/main/version.properties")
-		//file.write("project.version=${version}$separator")
+  //file.write("project.version=${version}$separator")
         file << "project.version=${moduleVersion}$separator"
         file << "git.version=${gitRevision}$separator"
         file << "git.abbreviated.version=${gitAbbRevision}$separator"

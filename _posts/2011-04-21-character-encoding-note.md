@@ -37,6 +37,7 @@ author:
 <p>它是将Unicode编码规则和计算机的实际编码对应起来的一个规则。现在流行的UTF有2种：UTF-8 和 UTF-16。UTF-16和Unicode编码规则是一致的。需要看看的是UTF-8.</p>
 <h2><span style="color: #008000;">UTF-8</span></h2>
 <p>UTF-8只是Unicode的实现方法之一！！它的特点是它是变长编码。直接用图表来表示比较明显：</p>
+
 <pre class="brush:plain">Bits | Last code point| Byte 1   Byte 2   Byte 3   Byte 4   Byte 5   Byte 6
 7    |  U+007F        | 0xxxxxxx
 11   |  U+07FF        | 110xxxxx 10xxxxxx
@@ -44,6 +45,7 @@ author:
 21   |  U+1FFFFF      | 11110xxx 10xxxxxx 10xxxxxx 10xxxxxx
 26   |  U+3FFFFFF     | 111110xx 10xxxxxx 10xxxxxx 10xxxxxx 10xxxxxx
 31   |  U+7FFFFFFF    | 1111110x 10xxxxxx 10xxxxxx 10xxxxxx 10xxxxxx 10xxxxxx</pre>
+
 <p>不过到目前为止，大部分情况都只用到3个Byte。看一个例子：<br />
 已知“严”的unicode是4E25（100111000100101），根据上表，可以发现4E25处在第三行的范围内（0000 0800-0000 FFFF），因此“严”的UTF-8编码需要三个字节，即格式是“1110xxxx 10xxxxxx 10xxxxxx”。然后，从“严”的最后一个二进制位开始，依次从后向前填入格式中的x，多出的位补0。这样就得到了，“严”的UTF-8编码是 “11100100 10111000 10100101”，转换成十六进制就是E4B8A5。<br />
 可能你已经注意到了，E4B8A5 和 Unicode 的 “4E25”  并不一致，他们之间需要程序转换。</p>

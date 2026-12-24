@@ -18,67 +18,77 @@ author:
 ---
 <p>SUN这个悲剧破产过程，让一切都变得拖拖拉拉，混乱不堪，从2010年说到2011年，终于 Java7 来了。好死不死的 JAVA 也该加把火了。Oracle 是不是个好 “东家”，不是一朝一夕能够看清楚的。刚发布就出了HotSpot Loop optimizations的BUG，把JVM搞崩溃。不过还算发现即时，当然现在的 7  可能还不是开发的最佳选择，但是 Java7 到底有什么新鲜的玩意儿呢？</p>
 <h3><span style="color: #008000;"><strong>Switch 增加了对字符串的支持</strong></span></h3>
-<pre class="brush:java">	String str = "abc";
-	switch (str) {
-	case "abc":
-		System.out.println("yes");
-		break;
-	case "efg":
-		System.out.println("no");
-		break;
-	default:
-		break;
-	}</pre>
+
+<pre class="brush:java">    String str = "abc";
+    switch (str) {
+    case "abc":
+        System.out.println("yes");
+        break;
+    case "efg":
+        System.out.println("no");
+        break;
+    default:
+        break;
+    }</pre>
+
 <p>这个对代码的影响还是很大的。有很多 ELSE IF 都能得到简化。</p>
 <h3><span style="color: #008000;"><strong>Try-with-Resources</strong></span></h3>
 <p>先看一段1.6 版本里的写法：</p>
-<pre class="brush:java">	File file = new File("test.xml");
-	InputStream is = null;
 
-	try{
-		is = new FileInputStream(file);
-	}catch(FileNotFoundException e){
-		System.err.println("Missing file " + file.getAbsolutePath());
-	}catch(IOException e){
-	        System.err.println("Missing file " + file.getAbsolutePath());
+<pre class="brush:java">    File file = new File("test.xml");
+    InputStream is = null;
+
+    try{
+        is = new FileInputStream(file);
+    }catch(FileNotFoundException e){
+        System.err.println("Missing file " + file.getAbsolutePath());
+    }catch(IOException e){
+            System.err.println("Missing file " + file.getAbsolutePath());
         }finally{
-		if(is != null){
-			is.close();
-		}
-	}</pre>
+        if(is != null){
+            is.close();
+        }
+    }</pre>
+
 <p>Java7 里我们怎么做呢？</p>
-<pre class="brush:java">	File file = new File("D://test.txt");
-	try(FileInputStream is = new FileInputStream(file)){
-		//do something
-	}catch(IOException | NullPointerException e){
-		System.err.println("Missing file " + file.getAbsolutePath());
-	}</pre>
+
+<pre class="brush:java">    File file = new File("D://test.txt");
+    try(FileInputStream is = new FileInputStream(file)){
+        //do something
+    }catch(IOException | NullPointerException e){
+        System.err.println("Missing file " + file.getAbsolutePath());
+    }</pre>
+
 <p><strong>Try-with-resources</strong> 里的资源能够自动释放了，不用繁琐的写 finally 了。另外 <span style="color: #ff0000;"><strong>“|”</strong></span> 能够简化无聊的一大段拷贝代码。Sonar Check 应该很乐于看到这样的代码简化吧。</p>
 <h3><span style="color: #008000;"><strong>Rethrowing Exceptions with More Inclusive Type Checking</strong></span></h3>
 <p>在1.6 版本里，我们在方法的 throws 里面无法丢出 FirstException 和 SecondException , 如果你尝试这么做，会得到这样的错误信息 "unreported exception Exception; must be caught or declared to be thrown"。 因为catch块里捕获了 Exception。</p>
-<pre class="brush:java">	static class FirstException extends Exception {}
-	static class SecondException extends Exception {}
 
-	public void rethrowException(String exceptionName) throws Exception {
-		try {
-			if (exceptionName.equals("First")) {
-				throw new FirstException();
-			} else {
-				throw new SecondException();
-			}
-		} catch (Exception e) {
-			throw e;
-		}
-	}</pre>
+<pre class="brush:java">    static class FirstException extends Exception {}
+    static class SecondException extends Exception {}
+
+    public void rethrowException(String exceptionName) throws Exception {
+        try {
+            if (exceptionName.equals("First")) {
+                throw new FirstException();
+            } else {
+                throw new SecondException();
+            }
+        } catch (Exception e) {
+            throw e;
+        }
+    }</pre>
+
 <p>Java 7 里面，你可以无视 catch 块直接抛出 FirstException 和 SecondException：</p>
-<pre class="brush:java">	public void rethrowException(String exceptionName) throws FirstException,
-			SecondException {
-		try {
-			// ...
-		} catch (Exception e) {
-			throw e;
-		}
-	}</pre>
+
+<pre class="brush:java">    public void rethrowException(String exceptionName) throws FirstException,
+            SecondException {
+        try {
+            // ...
+        } catch (Exception e) {
+            throw e;
+        }
+    }</pre>
+
 <p>Java7 的编译器，可以辨别出 “e” 是<code>FirstException</code> 或者 <code>SecondException</code>的实例。在7和以后的版本中，当你再catch块中捕获一个或者多个异常类型，并重新抛出时，编译器会检查这些异常的类型是否满足下面的要求：</p>
 <ul>
 <li>Try 块能够抛出这些异常</li>
@@ -89,19 +99,27 @@ author:
 <p>&nbsp;</p>
 <h3><span style="color: #008000;"><strong>改善了针对泛型实例创建</strong></span></h3>
 <p>可以将：</p>
+
 <pre class="brush:java">Map&lt;String, List&lt;String&gt;&gt; anagrams = new HashMap&lt;String, List&lt;String&gt;&gt;();</pre>
+
 <p>简化成：</p>
+
 <pre class="brush:java">Map&lt;String, List&lt;String&gt;&gt; anagrams = new HashMap&lt;&gt;();</pre>
+
 <p>&nbsp;</p>
 <h3><span style="color: #008000;"><strong>数字增加了二进制表示和下划线分隔符</strong></span></h3>
 <p>先来看看二进制表示：</p>
+
 <pre class="brush:java">byte b = 0b001_00001;
 short s = 0b001001001001;
 int i = 0b001001001001001;</pre>
+
 <p>再来看看下划线：</p>
+
 <pre class="brush:java">int i = 123_3457;
 long l = 123_2983L;
 long maxLong = 0x7fff_ffff_ffff_ffffL; // 二进制表示</pre>
+
 <p>毫无疑问，下划线能够增强可读性，但是有几个不适用的地方：</p>
 <ul>
 <li>不能用在数字的开头</li>
@@ -117,10 +135,14 @@ long maxLong = 0x7fff_ffff_ffff_ffffL; // 二进制表示</pre>
 <h3><span style="color: #008000;"><strong>新的字节码指令 ： InvokeDynamic</strong></span></h3>
 <p>为了支持越来越多在 JVM 上跑的动态语言。Java SE 7使用了InvokeDynamic关键字来标记Java诞生后的首个新字节码指令。InvokeDynamic添加了一种新的调用模式和链接模式，可以通过编程支持用户定制的规范。特别是在缺乏静态类型信息的方法调用中，它能支持高效、灵活的方法执行，这大幅改善了动态语言的性能，例如运行于JVM之上的JRuby和Jython。</p>
 <p>新的 <span style="color: #666699;"><strong>invokedynamic</strong></span> 字节码指令的语法与 <strong>invokeinterface</strong> 指令类似：</p>
+
 <pre class="brush:java">invokedynamic &lt; method-specification&gt; &lt; n&gt;</pre>
+
 <p><strong>invokeinterface</strong> 字节码指令差不多是这样：</p>
+
 <pre class="brush:java">invokedynamic #10;
 //DynamicMethod java/lang/Object.lessThan：(Ljava/lang/Object;)</pre>
+
 <p><em><span style="color: #666699;">invokedynamic</span> 的区别就在于它的 &lt; method-specification&gt; 只需指定方法名称，对描述符的唯一要求是它应引用非空对象。</em>invokedynamic 字节码指令运行动态语言的实现器(implementer)将方法调用编译为字节码，而不必指定目标的类型，该目标包含了方法、调用的返回类型或方法参数类型。这些类型对于执行指令的 JVM 不必是已知的。</p>
 <p>问题来了，如果未提供接收器的类型，JVM 该如何找到该方法? 答案在于，JSR 292 还包含了一个新的动态类型语言的连接机制。JVM 使用新的连接机制获取所需的方法。</p>
 <p><span style="color: #993300;"><strong>新的动态连接机制：方法句柄(method handle)</strong></span></p>

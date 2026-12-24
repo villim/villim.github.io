@@ -18,7 +18,3 @@ layout: post
 ![Driver License Learning 2](http://villim.github.io/img/2017/driving-learning-2-2.JPG)
 
 ![Driver License Learning 3](http://villim.github.io/img/2017/driving-learning-2-3.JPG)
-
-
-
-

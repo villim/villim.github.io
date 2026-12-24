@@ -14,15 +14,15 @@ After this Lambda is introduced to Java, it really have hug impact on previous J
 
 Read a lot of documents, I found <a title="Java 8 Lambdas" href="http://www.amazon.cn/Java-8-Lambdas-Pragmatic-Functional-Programming-Warburton-Richard/dp/1449370772/" target="_blank">**Java 8 Lambdas: Pragmatic Functional Programming** </a>is a very good start to know what is Java 8 Lambda. Here's just the notes for what I learned.
 
-###What is Lambda
+### What is Lambda
 
-> (int x, int y) ->  x + y 
+> (int x, int y) ->  x + y
 
 it composed with 3 parts: **Argument List, Arrow Token and Body**. Let's see more examples:
 
-*  **() -> 42**
-*  **(String s) -> { System.out.println(s); }**
-*  **() -> { return 3.1415 };**
+* **() -> 42**
+* **(String s) -> { System.out.println(s); }**
+* **() -> { return 3.1415 };**
 
 what we can see is:
 
@@ -31,60 +31,61 @@ what we can see is:
 3. *In the expression form, the body is simply evaluated and returned. In the block form, the body is evaluated like a method body and a return statement returns control to the caller of the anonymous method.*
 4. *The break and continue keywords are illegal at the top level, but are permitted within loops. If the body produces a result, every control path must return something or throw an exception.*
 
-###Functional Interface
+### Functional Interface
+
 Let's look at  how we usually using Runnalbe Interface at first,
 
 ```java
-	// AnonymousRunnable
-	Runnable r1 = new Runnable() {
-    	@Override
-    	public void run() {			
-        	System.out.println("Helloworldone!"); 
-	    }
-	};
+ // AnonymousRunnable
+ Runnable r1 = new Runnable() {
+     @Override
+     public void run() {   
+         System.out.println("Helloworldone!"); 
+     }
+ };
 ```
 
 Runnable interface has only one abstract method which is run(), in Java8 it is defined as following
 
 ```java
-	@FunctionalInterface
-		public interface Runnable {
-    	public abstract void run();
-	}
+ @FunctionalInterface
+  public interface Runnable {
+     public abstract void run();
+ }
 ```
 
-And this kind of interface is called <span style="color: #339966;">**Functional Interface** : *A functional interface is an interface with a single abstract method that is used as the type of a lambda expression.*  </span> 
-
+And this kind of interface is called <span style="color: #339966;">**Functional Interface** : *A functional interface is an interface with a single abstract method that is used as the type of a lambda expression.*  </span>
 
 After using **@FunctionalInterface** to indicate, Java will do compile check for it. So if it's a Functional Interface, we can write the code in this way in Java8.
 
 ```java
-	//LambdaRunnable21     
-	Runnable r2 =() -> System.out.println("Helloworldtwo!");
+ //LambdaRunnable21     
+ Runnable r2 =() -> System.out.println("Helloworldtwo!");
 ```
 
 In the same way, the listener in  GWT will be greatly simplified like following
 
 ```java
-	JButton testButton = new JButton("Test Button");
-	testButton.addActionListener(
-    	new ActionListener() {
-		@Override
-		public void actionPerformed(ActionEvent ae) {
-			System.out.println("Click Detected by Anon Class");
-	     }
-	});
+ JButton testButton = new JButton("Test Button");
+ testButton.addActionListener(
+     new ActionListener() {
+  @Override
+  public void actionPerformed(ActionEvent ae) {
+   System.out.println("Click Detected by Anon Class");
+      }
+ });
 ```
 
 By using Lambda Express, it can be simplify as:
 
 ```java
-	testButton.addActionListener(e -> System.out.println("Click Detected by Lambda Listner"));
-```	
+ testButton.addActionListener(e -> System.out.println("Click Detected by Lambda Listner"));
+```
 
 We already see that we can pass a lambda express as parameter to a Method, every Java parameter has a type, but what is the Type of a Lambda?
 
-###What is the type of Lambda
+### What is the type of Lambda
+
 In java.util.function package, Java8 bring some new stuff, you should read the Javadoc carefully to see how they works.
 
 * Predicate: A property of the object passed as argument</li>
@@ -94,24 +95,23 @@ In java.util.function package, Java8 bring some new stuff, you should read the J
 * UnaryOperator: A unary operator from T -> T</li>
 * BinaryOperator: A binary operator from (T, T) -> T</li>
 
-
 Let's Just use a simple example to illustrate how predicate and Consumer works.
 
 ```java
-	public static Student updateStudentFee(Student student,
+ public static Student updateStudentFee(Student student,
       Predicate<Student> predicate,
       Consumer<Student> consumer){
 
-    	//Use the predicate to decide when to update the discount.
-    	if ( predicate.test(student)){
-      	  //Use the consumer to update the discount value.
-      	  consumer.accept(student);
-    	}
-    	return student;
-	}
-	
-	Student student1 = new Student("Villim","Wong", 9.5);
-	student1 = updateStudentFee(student1,
+     //Use the predicate to decide when to update the discount.
+     if ( predicate.test(student)){
+         //Use the consumer to update the discount value.
+         consumer.accept(student);
+     }
+     return student;
+ }
+ 
+ Student student1 = new Student("Villim","Wong", 9.5);
+ student1 = updateStudentFee(student1,
       student -> student.grade > 8.5,//Lambda expression for Predicate interface
       student -> student.feeDiscount = 30.0);//Lambda expression for Consumer inerface
 ```
@@ -119,18 +119,18 @@ Let's Just use a simple example to illustrate how predicate and Consumer works.
 When you checking the source code of Function you will find it like this
 
 ```java
-	@FunctionalInterface
-	public interface Function<T, R> {
-    	R apply(T t);
-	    default <V> Function<T, V> andThen(Function<? super R, ? extends V> after) 		{
-        	Objects.requireNonNull(after);
-	        return (T t) -> after.apply(apply(t));
-    	}
+ @FunctionalInterface
+ public interface Function<T, R> {
+     R apply(T t);
+     default <V> Function<T, V> andThen(Function<? super R, ? extends V> after)   {
+         Objects.requireNonNull(after);
+         return (T t) -> after.apply(apply(t));
+     }
 
-    	static <T> Function<T, T> identity() {
-    	    return t -> t;
-    	}
-	}
+     static <T> Function<T, T> identity() {
+         return t -> t;
+     }
+ }
 ```
 
 we can learn several things here:
@@ -141,49 +141,48 @@ we can learn several things here:
 
 * And the last but more important is , <span style="color: #008000;">methods can have **default** implementation</span> now ! This the the way, Java8 is able to compatible to previous 1-7 versions. And it also bring a new thing that break  Java principle which was advertised as a advantage concept to C++, Multiple Inheritance. And we wanna ask another question too, what's the difference with Abstract Class ?
 
-###Java8 Interfaces And Abstract Classes
+### Java8 Interfaces And Abstract Classes
 
 Both of them can have method implementation now, but It’s also pretty clear that there’s still a distinction . Interfaces give you multiple inheritance but no fields, while abstract classes let you inherit fields but you don’t get multiple inheritance.
 
 Of course, when modelling your problem domain, you need to think about this tradeoff, which wasn’t necessary in previous ver‐ sions of Java.
 
-###Multiple Inheritance
+### Multiple Inheritance
 
 Basically, Java become DANGEROUS too now, if you can't understand the language well. But you can't have your cake and eat it too. Programming is never a easy work that everybody can do. The other hand, the benefit is more valuable.
 
 When these interfaces have a same method signature method, it will becoming tricky, like this
 
 ```java
-	public interface Jukebox {
-    	public default String rock() {
-        	return "... all over the world!"; 
-     	}
-	}
+ public interface Jukebox {
+     public default String rock() {
+         return "... all over the world!"; 
+      }
+ }
 
-	public interface Carriage {
-    	public default String rock() { 
-        	return "... from side to side";
-    	}
-	}
-	
-	public class MusicalCarriage implements Carriage, Jukebox { }
+ public interface Carriage {
+     public default String rock() { 
+         return "... from side to side";
+     }
+ }
+ 
+ public class MusicalCarriage implements Carriage, Jukebox { }
 ```
 
 Java compiler won't know which one should be invoked, and will give Error. You can solve it in this way:
 
 ```java
-	public class MusicalCarriage implements Carriage, Jukebox {
-		@Override
-		public String rock() {
-    	   	return Carriage.super.rock();
-		} 
-	}
+ public class MusicalCarriage implements Carriage, Jukebox {
+  @Override
+  public String rock() {
+         return Carriage.super.rock();
+  } 
+ }
 ```
 
-####Three Rules  to Remember
+#### Three Rules  to Remember
 
 If you’re ever unsure of what will happen with default methods or with multiple in‐ heritance of behavior, there are three simple rules for handling conflicts:
-
 
 1. Any class wins over any interface. So if there’s a method with a body, or an abstract declaration, in the superclass chain, we can ignore the interfaces completely.
 
@@ -193,35 +192,34 @@ If you’re ever unsure of what will happen with default methods or with multipl
 
 **Rule 1 is what brings us compatibility with old code.**
 
-
-###Lambda use Value
+### Lambda use Value
 
 one last thing is when Lambda manipulate value, we need be careful
 
 ```java
-	String name = getUserName();
-	button.addActionListener(event -> System.out.println("hi " + name));
+ String name = getUserName();
+ button.addActionListener(event -> System.out.println("hi " + name));
 
-	String name = getUserName();
-	name = formatUserName(name);
-	// will throw Exception
-	button.addActionListener(event -> System.out.println("hi " + name));
+ String name = getUserName();
+ name = formatUserName(name);
+ // will throw Exception
+ button.addActionListener(event -> System.out.println("hi " + name));
 ```
 
 local variables referenced from a lambda expression must be final or effectively final. Java didn't force use to announce it final just for friendly.
 
-###Method Reference
+### Method Reference
 
 A common idiom you may have noticed is the creation of a lambda expression that calls a method on its parameter. If we want a lambda expression that gets the name of an artist, we would write the following:
 
 ```java
-	artist -> artist.getName()
+ artist -> artist.getName()
 ```
 
 This is such a common idiom that there’s actually an abbreviated syntax for this that lets you reuse an existing method, called a method reference. If we were to write the previous lambda expression using a method reference, it would look like this:
 
 ```java
-	Artist::getName
+ Artist::getName
 ```
 
 As Lambda coming, it greatly changed how we use Collection. And Collection is another big part of Java8. It's such a monster, let's make another note later.

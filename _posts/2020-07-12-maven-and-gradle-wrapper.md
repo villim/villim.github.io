@@ -9,10 +9,9 @@ Maven seems too old and too verbal, Gradle is much faster and flexible. Once a w
 
 ![Gradle vs Maven](http://villim.github.io/img/2020/gradle-vs-maven.png)
 
-But infact, Maven still have better Plugins support and more important, as we can specify ``` <parent> ``` tag, we can define much more flexible projects structure. That's really helpful when working on some common libraries like Spring. 
+But infact, Maven still have better Plugins support and more important, as we can specify ``` <parent> ``` tag, we can define much more flexible projects structure. That's really helpful when working on some common libraries like Spring.
 
 The differences deserves another post. But it would be better to keep eyes on both of them. Here just want to document an important feature both provided **Wrapper**.
-
 
 ## Wrapper
 
@@ -32,19 +31,17 @@ We should provide this for all our projects.
 ## Creating Gradle Wrapper
 
 ```bash
-$ cd project-root-folder
-$ gradle wrapper --gradle-version 5.6.4 --distribution-type all
-``` 
-
+cd project-root-folder
+gradle wrapper --gradle-version 5.6.4 --distribution-type all
+```
 
 ## Creating Maven Wrapper
 
 The easiest way is using Maven Wrapper Plugin.
 
-```
-$ cd project-root-folder
-$ mvn -N io.takari:maven:wrapper -Dmaven=3.6.1
+```text
+cd project-root-folder
+mvn -N io.takari:maven:wrapper -Dmaven=3.6.1
 ```
 
 **-N** means **–non-recursive** so that the wrapper will only be applied to the main project of the current directory, not in any submodules.
-

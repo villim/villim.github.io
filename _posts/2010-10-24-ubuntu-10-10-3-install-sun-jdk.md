@@ -20,15 +20,21 @@ author:
 ---
 <p>和大多数Linux一样，一般默认安装的Open JDK，如果你只是个上网本，看看电影娱乐啥的，那肯定不用劳神了，不过如果要用JAVA来开发，还是老老实实的安装Sun JDK。还好的是，在Ubuntu 9.04以后，Sun JDK 安装已经越来越简单了。</p>
 <p>1. 安装JDK</p>
+
 <pre class="brush:shell">sudo add-apt-repository ppa:sun-java-community-team/sun-java6
 sudo apt-get update
 sudo apt-get install sun-java6-jdk</pre>
+
 <p>2. 可以在 /etc/jvm 查看默认的 JVM, 或者</p>
+
 <pre class="brush:shell">update-java-alternatives -s java-6-sun</pre>
+
 <p>3. 添加环境变量 在 /etc/enviroment 中添加环境变量 ：</p>
+
 <pre class="brush:plain">PATH="/usr/lib/jvm/java-6-sun/bin:$PATH"
 CLASSPATH="/usr/lib/jvm/java-6-sun/lib"
 JAVA_HOME="/usr/lib/jvm/java-6-sun"</pre>
+
 <p><strong>顺便提一下Ubuntu10.10 里面的环境配置文件</strong>：</p>
 <p>（1）/etc/enviroment 是系统的环境变量。</p>
 <p>（2）/etc/profile： 是所有用户的环境变量。当用户第一次登录时,该文件被执行. 并从/etc/profile.d目录的配置文件中搜集shell的设置。</p>

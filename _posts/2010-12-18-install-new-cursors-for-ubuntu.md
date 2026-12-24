@@ -24,7 +24,10 @@ author:
 <p>可以在这个网站下载到：<a href="http://gnome-look.org/">http://gnome-look.org/</a> 这个网站提供Gnome界面下的 icons,desktop, icons and cursors etc.</p>
 <p>比如下载到 ComixCursors-0.5.0.tar.bz2，安装有两种方式：</p>
 <p>1. 解压到 icons</p>
+
 <pre class="brush:shell">tar jxvf ComixCursors-0.5.0.tar.bz2  ~/.icons/</pre>
+
 <p>2. 让Ubuntu自己安装</p>
-<pre class="brush:shell">Menu “System” -&gt; “Preferences” -&gt; “Appearence” 
+
+<pre class="brush:shell">Menu “System” -&gt; “Preferences” -&gt; “Appearence”
 -&gt; "Install" -&gt; Select file “ComixCursors-0.5.0.tar.bz2”</pre>

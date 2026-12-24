@@ -57,6 +57,7 @@ ThreadLocal 最要的方法就是 set(T) 和 get()，它们做的其实很简单
      }
     
 ```
+
 这里有一点要注意的就是，ThreadLocalMap的Key，并不是Thread本身，而是ThreadLocal.threadLocalHashCode,就是说key和ThreadLocal的instance相关。
 
 ```java
@@ -65,7 +66,7 @@ ThreadLocal 最要的方法就是 set(T) 和 get()，它们做的其实很简单
 private final int threadLocalHashCode = nextHashCode();
 private static AtomicInteger nextHashCode = new AtomicInteger();
 private static int nextHashCode() {
-	return nextHashCode.getAndAdd(HASH_INCREMENT);
+ return nextHashCode.getAndAdd(HASH_INCREMENT);
 }
 
 ```
@@ -83,4 +84,3 @@ private static int nextHashCode() {
 还有一个尝尝被忽略的问题，我们不断地往ThreadLocalMap里面塞东西，塞进去的又都是强引用，如果Thread不被销毁，Map里面的东西也无法被回收，会占用非常大的空间, 可能最终导致内存溢出。
 
 要做的事情，也很简单，对于每个ThreadLocal的使用，都及时调用 remove() 清掉不需要的数据，强制释放内存。
-

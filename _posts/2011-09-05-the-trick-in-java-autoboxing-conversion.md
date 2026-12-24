@@ -18,15 +18,17 @@ author:
   last_name: Wong
 ---
 <p>Java 的 Boxing 是一个很基本的东西，一开始学习 Java 的数据类型就能接触到。比如， boolean 的 wrapper:Boolean; byte 的 wrapper:Byte ... ... 但凡看过Java介绍的估计没有人不知道。J2SE5开始又加入了自动包装的概念 （AutoBoxing），有些东西就变得诡异起来了。来看看下面这段代码，你能正确说出结果吗？</p>
-<pre class="brush:java">		int integer = 127;
-		Integer obj1 = integer;
-		Integer obj2 = integer;
-		System.out.println(obj1 == obj2);
 
-		integer = 128;
-		Integer obj3 = integer;
-		Integer obj4 = integer;
-		System.out.println(obj3 == obj4);</pre>
+<pre class="brush:java">        int integer = 127;
+        Integer obj1 = integer;
+        Integer obj2 = integer;
+        System.out.println(obj1 == obj2);
+
+        integer = 128;
+        Integer obj3 = integer;
+        Integer obj4 = integer;
+        System.out.println(obj3 == obj4);</pre>
+
 <p>==================请先自己思考一下==================</p>
 <p>结果是否出乎意料？ 第一个输出是 True；第二个输出是 False。仅仅从127变成128,怎么会有这样的区别？</p>
 <p>原因可以从 <a title="Java Language Specification 3rd Ed" href="http://java.sun.com/docs/books/jls/third_edition/html/j3TOC.html" target="_blank"><strong><em>The Java Language Specification, Third Edition </em></strong></a>中找到：</p>

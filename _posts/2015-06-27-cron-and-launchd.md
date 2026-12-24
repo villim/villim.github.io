@@ -10,7 +10,7 @@ It's quite usefull when want to run scripts under given date and time. At this m
 ### Create Cron Job
 
 ```bash
-$ crontab -e
+crontab -e
 ```
 
 You can add one line like folliwng:
@@ -18,6 +18,7 @@ You can add one line like folliwng:
 ```bash
 1 2 3 4 5 /path/to/command.sh arg1 arg2
 ```
+
 or
 
 ```bash
@@ -30,7 +31,7 @@ This means to run command.sh with parameter or not.
 
 The most sophiscated stuff is the cron expression, like previous "1 2 3 4 5 " what does it means?
 
-```
+```text
 * * * * * command to be executed
 - - - - -
 | | | | |
@@ -42,18 +43,19 @@ The most sophiscated stuff is the cron expression, like previous "1 2 3 4 5 " wh
 ```
 
 ### Special String
+
 And there's special string for simplify configuration:
 
-| Special String 	| Meaning |
-| ------------  	| ------------ | 
-| @reboot	      	| Run once, at startup. |
-| @yearly			| Run once a year, "0 0 1 1 *". |
-| @annually		| (same as @yearly) |
-| @monthly		| Run once a month, "0 0 1 * *". |
-| @weekly			| Run once a week, "0 0 * * 0". |
-| @daily	    	| Run once a day, "0 0 * * *". |
-| @midnight		| (same as @daily) |
-| @hourly			| Run once an hour, "0 * * * *". |
+| Special String | Meaning |
+| ------------ | ------------ |
+| @reboot | Run once, at startup. |
+| @yearly | Run once a year, "0 0 1 1 *". |
+| @annually | (same as @yearly) |
+| @monthly | Run once a month, "0 0 1 **". |
+| @weekly | Run once a week, "0 0 ** 0". |
+| @daily | Run once a day, "0 0 ** *". |
+| @midnight | (same as @daily) |
+| @hourly | Run once an hour, "0 ****". |
 
 This means, you can wirte like this:
 
@@ -64,17 +66,14 @@ This means, you can wirte like this:
 ### List Cron Jobs
 
 ```bash
-$ crontab -l
-$ crontab -u username -l
+crontab -l
+crontab -u username -l
 ```
-
 
 ## Lauchd and Launchctl
 
-Instead of simple commands, OSX's alternative tool is really urgly. 
+Instead of simple commands, OSX's alternative tool is really urgly.
 
 You need to create XML .... -_-||
 
 Whatever, if later have to use it. Here's a pretty good documentation. [Schedule jobs using launchd](http://nathangrigg.net/2012/07/schedule-jobs-using-launchd/)
-
-

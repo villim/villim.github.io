@@ -1,36 +1,31 @@
+---
+title: Spring Boot Thin Jar
+layout: post
+---
+
 ## SpringBoot Thin Jar
 
 Don't Put Fat Jars in Docker Images
-https://phauer.com/2019/no-fat-jar-in-docker-image/
+<https://phauer.com/2019/no-fat-jar-in-docker-image/>
 
 hin JARs with Spring Boot
-https://www.baeldung.com/spring-boot-thin-jar
+<https://www.baeldung.com/spring-boot-thin-jar>
 
 Official: Spring Boot Thin Launcher
-https://github.com/spring-projects-experimental/spring-boot-thin-launcher
-
-
+<https://github.com/spring-projects-experimental/spring-boot-thin-launcher>
 
 mvn org.springframework.boot.experimental:spring-boot-thin-maven-plugin:properties -Dthin.output=.
-
-
 
 java -Dthin.dryrun=true -jar ps-api-file-importer-rest-app/target/ps-api-file-importer-rest-app-4.00.00-SNAPSHOT-f6915e3.jar
 
 java -Dthin.root=/Users/williamw/.m2 -jar ps-api-file-importer-rest-app/target/ps-api-file-importer-rest-app-4.00.00-SNAPSHOT-f6915e3.jar
 java -Dthin.root=. -jar ps-api-file-importer-rest-app/target/ps-api-file-importer-rest-app-4.00.00-SNAPSHOT-ca16771.jar
 
-
 java -Dthin.root=/Users/williamw/.m2 -jar ps-api-file-importer-rest-app/target/ps-api-file-importer-rest-app-4.00.00-SNAPSHOT-f6915e3.jar --thin.dryrun
 
 java -Dthin.root=. -jar ps-api-file-importer-rest-app/target/ps-api-file-importer-rest-app-4.00.00-SNAPSHOT-f6915e3.jar --thin.dryrun
 
-
-
-
-
-
-# How to Use Fat and Thin Jar
+## How to Use Fat and Thin Jar
 
 ## What is Fat and Thin Jar
 
@@ -87,4 +82,3 @@ You can run with:
 > cd ps-api-file-importer-rest-app/target/thin/root/
 > java -Dthin.root=. -jar ps-api-file-importer-rest-app-4.00.00-SNAPSHOT-1a350ad.jar
 ```
-

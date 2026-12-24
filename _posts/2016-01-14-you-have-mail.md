@@ -28,37 +28,38 @@ Mail version 8.1 6/6/93.  Type ? for help.
 
 搜索了好一会儿，没看到什么靠谱的东西有用的信息。静下心来，突然反问自己为什么没有看 mannual 呢？明明命令行已经提醒的很清楚了 **Mail version 8.1 6/6/93.  Type ? for help.**!
 
-## Read the FxxKing mannual ! Jackass 
+## Read the FxxKing mannual ! Jackass
 
 用 help 看一下，一切都很清晰了，就不需要解释了
 
-```bash 
+```bash
 $ help
     Mail   Commands
-t <message list>		type messages
-n				goto and type next message
-e <message list>		edit messages
-f <message list>		give head lines of messages
-d <message list>		delete messages
-s <message list> file		append messages to file
-u <message list>		undelete messages
-R <message list>		reply to message senders
-r <message list>		reply to message senders and all recipients
-pre <message list>		make messages go back to /var/mail
-m <user list>			mail to specific users
-q				quit, saving unresolved messages in mbox
-x				quit, do not remove system mailbox
-h				print out active message headers
-!				shell escape
-cd [directory]			chdir to directory or home if none given
+t <message list>  type messages
+n    goto and type next message
+e <message list>  edit messages
+f <message list>  give head lines of messages
+d <message list>  delete messages
+s <message list> file  append messages to file
+u <message list>  undelete messages
+R <message list>  reply to message senders
+r <message list>  reply to message senders and all recipients
+pre <message list>  make messages go back to /var/mail
+m <user list>   mail to specific users
+q    quit, saving unresolved messages in mbox
+x    quit, do not remove system mailbox
+h    print out active message headers
+!    shell escape
+cd [directory]   chdir to directory or home if none given
 ```
 
 如果你要禁用 Mail，添加配置
+
 ```bash
-$ vim ~/.zshrc  -- Add this line "unset MAILCHECK" 
+vim ~/.zshrc  -- Add this line "unset MAILCHECK" 
 ```
 
-## The Pain of Google 
+## The Pain of Google
 
 Internet is not just a message carrier anymore, in some way, it's already a living life. And it's continue evoluting. Right now it's already much much much more smarter than human. You almost can find any knowledge you want to know on IT.
 
@@ -67,7 +68,3 @@ As we becoming more and more dependent on IT, our thinking partern changed. Prev
 Sharing knowledge is MUST, and infact it's human's best invention. But as a individual, gradually losing the ablity to think is terrifing.
 
 Take today's case for example, the problem which I just need spent 5 mins to learn. However, I directly choose Google without a thought, that's really a bad sighn! Have to bear it in mind from now on, to be a more valualbe individual is more appealling for me.
-
-
-
-

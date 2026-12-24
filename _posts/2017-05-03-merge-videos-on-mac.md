@@ -9,7 +9,7 @@ layout: post
 
 顺带提一下，下载使用 [youtube-dl](https://rg3.github.io/youtube-dl/) 真是相当方便，看它名字就知道是给Youtube准备的，不过[很多视频网站](https://rg3.github.io/youtube-dl/supportedsites.html)都是支持的。除了Mac版本，Windows也是支持的，使用非常方便：
 
-```bash 
+```bash
 ## install youtube-dl
 $ brew install youtube-dl
 
@@ -34,6 +34,6 @@ $ youtube-dl -f h5 [videos_url]
 2. Edit -> Add Clip to End -> 2nd video part
 3. Edit -> Insert Clip After Selection -> 3rd video part
 4. ( ... repeat aciton 3 )
-5. File -> Export 
+5. File -> Export
 
 使用Quicktime的问题是，仅支持Mp4。如果要想支持更多格式，可以安装 [Perian](http://perian.org/)，不过对我来说mp4已经足够好了。

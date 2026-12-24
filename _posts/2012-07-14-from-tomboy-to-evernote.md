@@ -39,6 +39,7 @@ author:
 <p><em>Could be a little slowly. But mainly , I don't like to use wine to install such kind of frequently used tool.</em></p>
 <p><strong>3. Install NixNote</strong></p>
 <p><em>NixNote is not developed by EverNote, but can synchronize with EverNote. KDE style , not elegant and a little slow.</em></p>
+
 <pre class="brush:shell">sudo add-apt-repository ppa:vincent-c/nevernote
 sudo apt-get update
 sudo apt-get install nixnoet</pre>

@@ -43,11 +43,8 @@ Here's my cofiguration:
     </build>
 ```
 
-
 The only problem is , the genrated toString() not readable at all. Luck, we can create our own toStringStrategy.
- 
- 
- 
+
 ```java
  package io.github.villim;
 
@@ -63,7 +60,7 @@ public class MyToStringStrategy implements ToStringStrategy {
         return stringBuilder;
     }
 
-   	... ...
+    ... ...
 
     @Override
     public StringBuilder appendEnd(final ObjectLocator objectLocator, final Object object, final StringBuilder stringBuilder) {

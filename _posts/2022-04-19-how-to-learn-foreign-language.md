@@ -21,17 +21,18 @@ layout: post
 
 语言学习目的是为了沟通和使用！它是为了描述世界，而世界的本质是相同的，不同的语言只是不同的路径。母语是外语习得的基石，没有良好母语的支撑，也不能学好外语。
 
-1.  语言习得中，相当一部分是需要建立在对输入信息的处理上，输入可以是有意的，也可能是无意识的。
+1. 语言习得中，相当一部分是需要建立在对输入信息的处理上，输入可以是有意的，也可能是无意识的。
 2. 语言习得中，有意识地学习有以下作用：
-	*  能检查所说的话语是否正确
-	*  能帮助学习者通过自动化的模式，把知识转化为实际的应用
-	*  能注意到平时忽略的内容，促进（1 ）的自然习得
 
-##  5 个基本原则
+* 能检查所说的话语是否正确
+* 能帮助学习者通过自动化的模式，把知识转化为实际的应用
+* 能注意到平时忽略的内容，促进（1 ）的自然习得
+
+## 5 个基本原则
 
 从基本规律，我们大概能总结这样5个基本原则：
 
-*  <span style="color:orange">Principle 1: Focus on language content that is relevent to you. </span> We master tools by using tools, we learn tools fastest when they are relevant.
+* <span style="color:orange">Principle 1: Focus on language content that is relevent to you. </span> We master tools by using tools, we learn tools fastest when they are relevant.
 
 * <span style="color:orange">Principle 2: Use your new language as a tool to communicate ... from day one. </span>
 
@@ -41,18 +42,15 @@ layout: post
 
 * <span style="color:orange">Principle 5: Psychophysiological STATE Matters !! </span> Very important ide is that you must learn to tolerate Ambiguity.
 
+## 行动方案！Action
 
-## 行动方案！Action ！
-
-
-### Action 1: Listen a lot ! Read more !!
+### Action 1: Listen a lot ! Read more
 
 泡脑子 brain soaking ! 必须通过大量的「听」和「读」去寻找语感。对成年人来说，还可以从分利用更强大的记忆力，将精力用来「背诵」大量的「对话」，在对话中记单词，语法和练习发音。
 
 另外在读写的时候，优先选择自己感兴趣的资料，提升学习的动机。以理解为目标而不是盯住每一个单词的含义。
 
-
-### Action 2: Use it everyday ! 
+### Action 2: Use it everyday
 
 坚持每天做一点输出：比如日记，微博，和人对话 ... 考虑先掌握能够造句的基本语法，如果没有也没有关系，可以模仿婴儿的学习方法，直接把词语用起来就行，不用特别考虑正确性。
 
@@ -66,9 +64,7 @@ layout: post
 
 如果能找到一个好的「语言老师」或者「语言家长」来指导能加速学习。他需是像小Baby的家长一样：耐心的，能理解学习者的表达，用学习者能懂的词汇来交流且并不急着指出错误。
 
-
-
-P.S. 
+P.S.
 
 * [元学习](https://villim.github.io/learning-to-learn)
 * [Review 万万没想到](https://villim.github.io/review-of-wwmxd)

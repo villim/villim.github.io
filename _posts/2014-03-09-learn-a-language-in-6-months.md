@@ -9,7 +9,7 @@ tags:
 ---
 TED 这个 <a title="How to learn a language in 6 months" href="http://v.youku.com/v_show/id_XNjY4NjE1OTQ4.html?firsttime=1" target="_blank">如何在6个月内学会任何一种外语</a> 的视频真的很不错。大家学习都各有套路，可真要自己总结出这个东西，就不容易了。简单的列一下它提出的 "**5 Principles of Rapid Language Acquisition**"
 
-###5 Principles for Rapic Language Acquisition
+### 5 Principles for Rapic Language Acquisition
 
 >
 1. Focus on language content that is relevant to you </strong>we master tools by using tools, we learn tools fastest when they are relevant
@@ -18,8 +18,7 @@ TED 这个 <a title="How to learn a language in 6 months" href="http://v.youku.
 4. Physiological Training</strong>  Language learning is also kind of physical training, when your FACE HURTS, you are doing it RIGHT
 5. **Psycho-physiological STATE Matters!!** Never try to understand every word, learn to tolerate Ambiguity and don't be perfert
 
-
-###7 Actions for Rapic Language Acquisition
+### 7 Actions for Rapic Language Acquisition
 
 >
 1. **Listen A LOT!** Even you don't understand the meanning, do Brain Soaking
@@ -29,7 +28,6 @@ TED 这个 <a title="How to learn a language in 6 months" href="http://v.youku.
 5. **Get a Language Parent**
 6. **Copy the Face**
 7. **"Direct Connect to Mental Images"**
-
 
 关于外语学习，按照这个实践去做，应当真的会学得很快，是不是6个月就不知道了。因为这还取决于 Principles #1 到底有多少相关性，虽然1万小时理论可能不是那么绝对，但是大量的时间却是少不了的。
 

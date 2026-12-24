@@ -1,6 +1,6 @@
 ---
 title: Install SQLPlus
-layout: post 
+layout: post
 ---
 
 My current MacOS version is Mojave. And Using Oracle version 12.
@@ -9,24 +9,23 @@ Caused our DBA don't use any Oracle Client Tools. In order to make sure every SQ
 
 ## (1) Software Download
 
-As Oracle version is 12, so Download: 
+As Oracle version is 12, so Download:
 
 Windows from [here](https://www.oracle.com/technetwork/topics/winx64soft-089540.html)
 
 1. instantclient-basiclite-windows.x64-12.2.0.1.0.zip
-2. instantclient-sqlplus-windows.x64-12.2.0.1.0.zip 
+2. instantclient-sqlplus-windows.x64-12.2.0.1.0.zip
 
 MacOs from [here](https://www.oracle.com/technetwork/topics/intel-macsoft-096467.html)
 
 1. instantclient-basic-macos.x64-12.2.0.1.0-2.zip
-2. instantclient-sqlplus-macos.x64-12.2.0.1.0-2.zip 
-
+2. instantclient-sqlplus-macos.x64-12.2.0.1.0-2.zip
 
 ## (2.1) Install Steps for Windows
 
 ### step 2.1.1 Install Software
 
-```
+```text
 Unzip 
 instantclient-basiclite-windows.x64-12.2.0.1.0.zip
 instantclient-sqlplus-windows.x64-12.2.0.1.0.zip  
@@ -37,23 +36,23 @@ to C:\Program Files\instantclient_12_2
 
 Modify PATH ( System Variables ) with following folders
 
-```
+```text
 * C:\Program Files\instantclient_12_2\;
 * C:\Program Files\instantclient_12_2\sdk;
 ```
 
 ### step 2.1.3 Add Two more System Variables
 
-```
+```text
 * TNS_ADMIN=C:\Program Files\instantclient_12_2
 * NLS_LANG=AMERICAN_AMERICA.UTF8
 ```
 
-### step 2.1.4 tnsnames.ora file 
+### step 2.1.4 tnsnames.ora file
 
 create tnsnames.ora file under C:\Program Files\instantclient_12_2\ with following content:
 
-```
+```text
 TEST-DB =
  (DESCRIPTION =
     (ADDRESS_LIST =
@@ -75,7 +74,7 @@ unzip instantclient-basic-macos.x64-12.2.0.1.0-2.zip
 unzip instantclient-sqlplus-macos.x64-12.2.0.1.0-2.zip
 ```
 
-After done, all files will be extracted to 
+After done, all files will be extracted to
 
 ```bash
 ~/instantclient_12_2
@@ -126,12 +125,11 @@ echo "TEST-DB =
 
 tnsnames.ora is the place we maintain our DB connections
 
-
 ## (3) Login Oracle
 
 ### 3.1 Windows
 
-```
+```text
 RUN -> CMD
 $ cd C:\Program Files\instantclient_12_2\
 $ sqlplus YourUserName@TEST-DB
@@ -156,7 +154,6 @@ Oracle Database 12c Enterprise Edition Release 12.2.0.1.0 - 64bit Production
 SQL>
 ```
 
-
 ## (4) Execute SQL file
 
 ```bash
@@ -167,20 +164,19 @@ SQL > @{path}{file}
 
 * ORA-24454: client host name is not set
 
-```
+```text
 Missing STEP 5
 ```
 
-
 * ORA-12154:TNS:could not resolve the connect identifier specified
 
-```
+```text
 create file NETWORK/ADMIN/tnsnames.ora
 ```
 
 * ORA-12162: TNS:net service name is incorrectly specified
 
-```
+```text
 1. check There’s SPACES before “ TEST-DB =“  in tnsnames.ora
 2. check NETWORK/ADMIN/tnsnames.ora excited
 3. try copy tnsnames.ora to ~/instantclient_12_2/tnsnames.ora

@@ -11,12 +11,11 @@ layout: post
 
 不幸的是，好日子到头了。最近被迫要关注一个lagacy project，项目太老代码太复杂就不吐槽了。不给Eclipse分配至少2G，根本就跑不起来，还动不动跑着跑着就死机了！WTF！每天要重启几次，便要手动关一大堆随机启动的Apps，真心痛苦了 -_-||
 
-
-##  Unchck还是Delete？
+## Unchck还是Delete？
 
 和Johnson做事时顺便问了一下这个开机启动的问题。他说以前也是老是关不了，后来不知怎么，有次删掉重起就行了。好吧，显然他只是模糊的印象，没有实质的建议。不过提到这个“删除”，还是让我有看到火花的感觉。
 
-为什么我之前在Login Items里面，是Uncheck而不是删掉呢？重新把 Login Items调出来看了一下，眼睛都要掉下来 (ｰ ｰ;) 
+为什么我之前在Login Items里面，是Uncheck而不是删掉呢？重新把 Login Items调出来看了一下，眼睛都要掉下来 (ｰ ｰ;)
 
 ![OSX Login Items](http://villim.github.io/img/2017/login-items-settings.png)
 
@@ -24,7 +23,7 @@ layout: post
 
 于是马上尝试直接删掉 ... 世界立刻就清净了。
 
-##  经验主义的误区
+## 经验主义的误区
 
 害死你的往往不是你陌生的，而是你熟悉的东西。
 
@@ -33,7 +32,3 @@ layout: post
 道理总是那么简单，想记住也不花时间，可找死却仍然是那么容易。毫无疑问，我又傻X了一次。啊啊啊啊啊啊啊啊啊啊 ～ 打脸啊打脸
 
 ![打脸啊打脸](http://farm3.static.flickr.com/2713/4518743336_4ac445bd9d_o.gif)
-
-
-
-

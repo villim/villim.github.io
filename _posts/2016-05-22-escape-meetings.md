@@ -11,13 +11,14 @@ If these meetings are just meetups, with music, food and beer, everybody chating
 
 ## First, let's see why meetings are Bad?
 
-To have a meeting, you need two stuff: 
+To have a meeting, you need two stuff:
+
 1. People
 2. Time
 
 Let's say we will have 8 people join a meeing for an hour, what will happen? It cost infact 8 hours. Even we only have 2 meetings per week, it require 16 hours in total. And the truth is, usually there are far more than 2 meetings. Guess what can we achive in 16 hours? it's 2 days!
 
-Ofcourse, You may say, a beard well lathered is half shaved. It's neccessary to do it. Yes, I agree, we have that need some times. But what really happen in meeting is, we can't make sure everyone always focus on the same topics, the more people join, the more difficult to make sure everyone accept same information as we want them to understand. 
+Ofcourse, You may say, a beard well lathered is half shaved. It's neccessary to do it. Yes, I agree, we have that need some times. But what really happen in meeting is, we can't make sure everyone always focus on the same topics, the more people join, the more difficult to make sure everyone accept same information as we want them to understand.
 
 In my experience, always some people won't really get what you said, and they just boring and wanna finish the meeting ASAP, so they won't bother to ask any question. This means you need much more time to follow up, the work never done when meeting finished.
 
@@ -29,9 +30,9 @@ It's the best, we can finish the general topic first, and then ask uncorrelated 
 
 **Less people make meeting better.**
 
-You may say, what about brain storming? that need everyone to participate in. Really? brain storing infact doesn't say we must sit in the same room at the same time. 
+You may say, what about brain storming? that need everyone to participate in. Really? brain storing infact doesn't say we must sit in the same room at the same time.
 
-Does a timer help stimulating imagination and creativity? Noooooo ~ Never. Imagination and creativitis are random collisions. You can never control them. Some one may prefer thinking by interact with others, but some one may enjoying to be quiet and alone. 
+Does a timer help stimulating imagination and creativity? Noooooo ~ Never. Imagination and creativitis are random collisions. You can never control them. Some one may prefer thinking by interact with others, but some one may enjoying to be quiet and alone.
 
 Want to come out some kind of idea from a time fixed meeting, it's wrong from the beginning. You never get a idea, but some scrub solutions.
 

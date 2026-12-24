@@ -11,14 +11,13 @@ For example, when using [spring-data-jpa-datatables](https://github.com/darrache
 
 Yet，Eclipse is blind. It will complain about with error message:
 
-```
+```text
 The import domain.model.transaction.Transaction_ cannot be resolved
 ```
 
 **Transaction_** is the generated Class under **target/generated-sources/java**
 
 This is understandable, Eclipse is not designed to depends on generated classes.
-
 
 ## Solution
 
@@ -32,7 +31,7 @@ Under my sub-project, I can see **Referenced Libraries** && **Maven Dependencies
 
 So M2Eclipse is not able to see the Classes under target folder, but we can ask help from [m2e-apt](https://marketplace.eclipse.org/content/m2e-apt).
 
-**m2e-apt** aims at providing automatic Annotation Processing configuration in Eclipse, based on your project's pom.xml and its classpath dependencies (Requires Java >= 1.6). 
+**m2e-apt** aims at providing automatic Annotation Processing configuration in Eclipse, based on your project's pom.xml and its classpath dependencies (Requires Java >= 1.6).
 
 We can install in from **Eclipse Marketplace**.
 
@@ -62,4 +61,4 @@ Now we configure domain module to expose generated Classes.
 </plugin>
 ```
 
-Eclipse should be satisfied now (￣▽￣) 
+Eclipse should be satisfied now (￣▽￣)

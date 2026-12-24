@@ -18,8 +18,11 @@ author:
 ---
 <p>Window 提供了一些 toy 工具，能够简单的使用，其实Linux也有, 比如下面的：</p>
 <p>右键中添加 <strong>"在终端中打开"</strong> :</p>
+
 <pre class="brush:shell">sudo apt-get install nautilus-open-terminal</pre>
+
 <p>右键中添加 <strong>“以管理员的身份打开”</strong> ：</p>
+
 <pre class="brush:shell">sudo apt-get install nautilus-gksu
 
 </pre>

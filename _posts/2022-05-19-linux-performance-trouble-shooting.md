@@ -7,7 +7,7 @@ layout: post
 
 原文是 [linux CPU 过高，怎么排查问题](https://mp.weixin.qq.com/s/Y2-so8CFfXv5bM4sN4aJSw)，修改后保留作为备份。
 
-## 1. CPU 问题 
+## 1. CPU 问题
 
 ### 1.1 CPU 平均负载
 
@@ -17,32 +17,31 @@ layout: post
 $ uptime
  10:54:52 up 1124 days, 16:31,  6 users,  load average: 3.67, 2.13, 1.79
  ```
-	* 10:54:52 是当前时间；up 1124 days, 
-	* 16:31 是系统运行时间；
-	* 6 users 则是正在登录用户数。
-	* 最后三个数字依次是过去 1 分钟、5 分钟、15 分钟的平均负载（Load Average）。平均负载是指单位时间内，系统处于可运行状态和不可中断状态的平均进程数
-	
+
+* 10:54:52 是当前时间；up 1124 days,
+* 16:31 是系统运行时间；
+* 6 users 则是正在登录用户数。
+* 最后三个数字依次是过去 1 分钟、5 分钟、15 分钟的平均负载（Load Average）。平均负载是指单位时间内，系统处于可运行状态和不可中断状态的平均进程数
+
 * 当平均负载高于 CPU 数量 70% 的时候，就应该分析排查负载高的问题。一旦负载过高，就可能导致进程响应变慢，进而影响服务的正常功能
 * 平均负载与 CPU 使用率关系:
-	- CPU 密集型进程，使用大量 CPU 会导致平均负载升高，此时这两者是一致的
-	- I/O 密集型进程，等待 I/O 也会导致平均负载升高，但 CPU 使用率不一定很高
-	- 大量等待 CPU 的进程调度也会导致平均负载升高，此时的 CPU 使用率也会比较高
-
-    
+  * CPU 密集型进程，使用大量 CPU 会导致平均负载升高，此时这两者是一致的
+  * I/O 密集型进程，等待 I/O 也会导致平均负载升高，但 CPU 使用率不一定很高
+  * 大量等待 CPU 的进程调度也会导致平均负载升高，此时的 CPU 使用率也会比较高
 
 ### 1.2 CPU 上下文切换
 
- *  进程上下文切换：
- 	- 进程的运行空间可以分为内核空间和用户空间，当代码发生系统调用时（访问受限制的资源），CPU 会发生上下文切换，系统调用结束时，CPU 则再从内核空间换回用户空间。一次系统调用，两次 CPU 上下文切换
-     - 系统平时会按一定的策略调用进程，会导致进程上下文切换
-     - 进程在阻塞等到访问资源时，也会发生上下文切换
-     - 进程通过睡眠函数挂起，会发生上下文切换
-     - 当有优先级更高的进程运行时，为了保证高优先级进程的运行，当前进程会被挂起
-  * 线程上下文切换：
-      - 同一进程里的线程，它们共享相同的虚拟内存和全局变量资源，线程上下文切换时，这些资源不变
-      - 线程自己的私有数据，比如栈和寄存器等，需要在上下文切换时保存切换
-  * 中断上下文切换：
-      - 为了快速响应硬件的事件，中断处理会打断进程的正常调度和执行，转而调用中断处理程序，响应设备事件
+* 进程上下文切换：
+  * 进程的运行空间可以分为内核空间和用户空间，当代码发生系统调用时（访问受限制的资源），CPU 会发生上下文切换，系统调用结束时，CPU 则再从内核空间换回用户空间。一次系统调用，两次 CPU 上下文切换
+  * 系统平时会按一定的策略调用进程，会导致进程上下文切换
+  * 进程在阻塞等到访问资源时，也会发生上下文切换
+  * 进程通过睡眠函数挂起，会发生上下文切换
+  * 当有优先级更高的进程运行时，为了保证高优先级进程的运行，当前进程会被挂起
+* 线程上下文切换：
+  * 同一进程里的线程，它们共享相同的虚拟内存和全局变量资源，线程上下文切换时，这些资源不变
+  * 线程自己的私有数据，比如栈和寄存器等，需要在上下文切换时保存切换
+* 中断上下文切换：
+  * 为了快速响应硬件的事件，中断处理会打断进程的正常调度和执行，转而调用中断处理程序，响应设备事件
 
 可以使用 vmstat 和 pidstat 查看系统上下文切换的情况。vmvmstat 可查看系统总体的指标，pidstat则详细到每一个进程服务的指标
 
@@ -52,10 +51,11 @@ procs --------memory--------- --swap-- --io--- -system-- ----cpu-----
 r b swpd free    buff   cache  si so  bi bo in cs us sy id wa st 
 1 0    0 3498472 315836 3819540 0 0   0  1  2  0  3  1  96 0  0
 ```
-	* cs（context switch）是每秒上下文切换的次数
-	* in（interrupt）则是每秒中断的次数
-	* r（Running or Runnable）是就绪队列的长度，也就是正在运行和等待 CPU 的进程数.当这个值超过了CPU数目，就会出现CPU瓶颈
-	* b（Blocked）则是处于不可中断睡眠状态的进程数
+
+* cs（context switch）是每秒上下文切换的次数
+* in（interrupt）则是每秒中断的次数
+* r（Running or Runnable）是就绪队列的长度，也就是正在运行和等待 CPU 的进程数.当这个值超过了CPU数目，就会出现CPU瓶颈
+* b（Blocked）则是处于不可中断睡眠状态的进程数
 
 ```bash
 $ pidstat -w
@@ -66,11 +66,11 @@ Linux 3.10.0-862.el7.x86_64 (8f57ec39327b)      07/11/2021      _x86_64_        
 06:43:23 PM     0       102      0.00      0.00  bash
 06:43:23 PM     0       150      0.00      0.00  pidstat
 ```
-	* PID       进程id
-	* Cswch/s   每秒主动任务上下文切换数量
-	* Nvcswch/s 每秒被动任务上下文切换数量。大量进程都在争抢 CPU 时，就容易发生非自愿上下文切换
-	* Command   进程执行命令
 
+* PID       进程id
+* Cswch/s   每秒主动任务上下文切换数量
+* Nvcswch/s 每秒被动任务上下文切换数量。大量进程都在争抢 CPU 时，就容易发生非自愿上下文切换
+* Command   进程执行命令
 
 ### 1.3 CPU 使用率
 
@@ -94,45 +94,51 @@ PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
 1260 root      20   0 7933492 1.173g  14004 S 0.333 3.753  58:20.74 java   
 1520 daemon    20   0  358140   3980    776 S 0.333 0.012   6:19.55 httpd    
 1503 root      20   0   69172   2240   1412 S 0.333 0.007   0:48.05 httpd           
-```            
-                   
+```
+
 第一行统计信息区:
 
-	* 18:20:27                     当前时间
-	* up 25 days, 17:29             系统运行时间，格式为时:分 
-	* 1 user                     当前登录用户数
-	* load average: 0.04, 0.09, 0.13  系统负载，三个数值分别为 1分钟、5分钟、15分钟前到现在的平均值
+* 18:20:27                     当前时间
+* up 25 days, 17:29             系统运行时间，格式为时:分
+* 1 user                     当前登录用户数
+* load average: 0.04, 0.09, 0.13  系统负载，三个数值分别为 1分钟、5分钟、15分钟前到现在的平均值
 
 Tasks：进程相关信息:
 
-    * running   正在运行的进程数
-    * sleeping  睡眠的进程数
-    * stopped   停止的进程数
-    * zombie    僵尸进程数
-    
+```text
+* running   正在运行的进程数
+* sleeping  睡眠的进程数
+* stopped   停止的进程数
+* zombie    僵尸进程数
+```
+
 Cpu(s)：CPU相关信息:
 
-    * %us：表示用户空间程序的cpu使用率（没有通过nice调度）
-    * %sy：表示系统空间的cpu使用率，主要是内核程序
-    * %ni：表示用户空间且通过nice调度过的程序的cpu使用率
-    * %id：空闲cpu
-    * %wa：cpu运行时在等待io的时间
-    * %hi：cpu处理硬中断的数量
-    * %si：cpu处理软中断的数量
-    
+```text
+* %us：表示用户空间程序的cpu使用率（没有通过nice调度）
+* %sy：表示系统空间的cpu使用率，主要是内核程序
+* %ni：表示用户空间且通过nice调度过的程序的cpu使用率
+* %id：空闲cpu
+* %wa：cpu运行时在等待io的时间
+* %hi：cpu处理硬中断的数量
+* %si：cpu处理软中断的数量
+```
+
 Mem  内存信息:
 
-	* total 物理内存总量
-    * used 使用的物理内存总量
-    * free 空闲内存总量
-    * buffers 用作内核缓存的内存量
-    
+* total 物理内存总量
+  * used 使用的物理内存总量
+  * free 空闲内存总量
+  * buffers 用作内核缓存的内存量
+
 Swap 内存信息:
   
-    * total 交换区总量
-    * used 使用的交换区总量
-    * free 空闲交换区总量
-    * cached 缓冲的交换区总量
+```text
+* total 交换区总量
+* used 使用的交换区总量
+* free 空闲交换区总量
+* cached 缓冲的交换区总量
+```
 
 <font color="orange">找到相关进程后，我们则可以使用 **top -Hp (pid)** 或 **pidstat -t -p (pid)** 命令查看进程具体线程使用 CPU 情况，从而找到具体的导致 CPU 高的线程。</font>
 
@@ -160,7 +166,7 @@ PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
 1260 root      20   0 7933492 1.173g  14004 S 0.333 3.753  58:20.74 java       
 ```
 
-```
+```text
 $ free -m 
                 total used   free   shared  buffers  cached 
 Mem:            32107 30414  1692   0       1962     8489 
@@ -171,7 +177,7 @@ Swap:               0     0     0
 * shared 是共享内存的大小, 一般系统不会用到，总是0
 * buffers/cache 是缓存和缓冲区的大小，buffers 是对原始磁盘块的缓存，cache 是从磁盘读取文件系统里文件的页缓存
 * available 是新进程可用内存的大小
-    
+
 另外，bcc-tools 软件包里的 cachestat 和 cachetop、memleak。
 
 * achestat 可查看整个系统缓存的读写命中情况
@@ -183,12 +189,12 @@ Swap:               0     0     0
 Swap 是把一块磁盘空间或者一个本地文件，当成内存来使用。swap 换出，把进程暂时不用的内存数据存储到磁盘中，并释放这些数据占用的内存。swap 换入，在进程再次访问这些内存的时候，把它们从磁盘读到内存中来。
 
 * swap 和 内存回收的机制
-	* 内存的回收既包括了文件页（内存映射获取磁盘文件的页）又包括了匿名页（进程动态分配的内存）
-	* 对文件页的回收，可以直接回收缓存，或者把脏页写回磁盘后再回收
-    * 而对匿名页的回收，其实就是通过 Swap 机制，把它们写入磁盘后再释放内存
+  * 内存的回收既包括了文件页（内存映射获取磁盘文件的页）又包括了匿名页（进程动态分配的内存）
+  * 对文件页的回收，可以直接回收缓存，或者把脏页写回磁盘后再回收
+  * 而对匿名页的回收，其实就是通过 Swap 机制，把它们写入磁盘后再释放内存
 * swap 过高会造成严重的性能问题，页失效会导致频繁的页面在内存和磁盘之间交换
-	* 一般线上的服务器的内存都很大，可以禁用 swap
-	* 可以设置 /proc/sys/vm/min_free_kbytes，来调整系统定期回收内存的阈值，也可以设置 /proc/sys/vm/swappiness，来调整文件页和匿名页的回收倾向
+  * 一般线上的服务器的内存都很大，可以禁用 swap
+  * 可以设置 /proc/sys/vm/min_free_kbytes，来调整系统定期回收内存的阈值，也可以设置 /proc/sys/vm/swappiness，来调整文件页和匿名页的回收倾向
 
 ## 3. Linux 磁盘和I/O 问题
 
@@ -243,6 +249,7 @@ Linux 3.10.0-862.el7.x86_64 (8f57ec39327b)      07/11/2021      _x86_64_        
 06:42:35 PM     0         1      1.05      0.00      0.00  java
 06:42:35 PM     0       102      0.04      0.05      0.00  bash
 ```
+
 * kB_rd/s   每秒从磁盘读取的KB
 * kB_wr/s   每秒写入磁盘KB
 * kB_ccwr/s 任务取消的写入磁盘的KB。当任务截断脏的pagecache的时候会发生
@@ -265,6 +272,7 @@ munmap(0x7f0f7aee9000, 314576896)       = 0
 close(3)                                = 0 
 stat("/tmp/logtest.txt.1", {st_mode=S_IFREG|0644, st_size=943718535, ...}) = 0 
 ```
+
 * strace 命令输出可以看到进程18940 正在往文件 /tmp/logtest.txt.1 写入300m
 
 ```bash
@@ -275,6 +283,7 @@ java  18940 root  cwd    DIR   0,50      4096 1549389 /
 java  18940 root    2u   CHR  136,0       0t0       3 /dev/pts/0 
 java  18940 root    3w   REG    8,1 117944320     303 /tmp/logtest.txt 
 ```
+
 * FD 表示文件描述符号，TYPE 表示文件类型，NODE NAME 表示文件路径
 * lsof 也可以看出进程18940 以每次 300MB 的速度往 /tmp/logtest.txt 写入
 
@@ -309,6 +318,7 @@ em1       Link encap:Ethernet  HWaddr 80:18:44:EB:18:98
           RX bytes:1661766458875 (1584783.9 Mb)  TX bytes:1356093926505 (1293271.9 Mb)
           Interrupt:83
 ```
+
 * TX 和 RX 部分的 errors、dropped、overruns、carrier 以及 collisions 等指标不为 0 时，
 通常表示出现了网络 I/O 问题。
 * errors 表示发生错误的数据包数，比如校验错误、帧同步错误等
@@ -329,6 +339,7 @@ Linux 4.4.73-5-default (ceshi44)        2022年03月31日  _x86_64_        (40 C
 15时39分41秒       em3      0.00      0.00      0.00      0.00      0.00      0.00      0.00      0.00
 15时39分41秒       em2     26.00     20.00      6.63      8.80      0.00      0.00      0.00      0.01
 ```
+
 * rxpck/s 和 txpck/s 分别是接收和发送的 PPS，单位为包 / 秒
 * rxkB/s 和 txkB/s 分别是接收和发送的吞吐量，单位是 KB/ 秒
 * rxcmp/s 和 txcmp/s 分别是接收和发送的压缩数据包数，单位是包 / 秒
@@ -362,6 +373,7 @@ State 1
 SYN-SENT 2
 TIME-WAIT 660
 ```
+
 ```bash
 [root@root ~]$>#netstat -n | awk '/^tcp/ {++S[$NF]} END {for(a in S) print a, S[a]}'
 CLOSE_WAIT 530
@@ -373,18 +385,21 @@ TIME_WAIT 809
 #### 3.4.7 网络请求变慢，怎么调优?
 
 1. 高并发下 TCP 请求变多，会有大量处于 TIME_WAIT 状态的连接，它们会占用大量内存和端口资源。此时可以优化与 TIME_WAIT 状态相关的内核选项
-	* 增大处于 TIME_WAIT 状态的连接数量 net.ipv4.tcp_max_tw_buckets ，并增大连接跟踪表的大小 net.netfilter.nf_conntrack_max
-	* 减小 net.ipv4.tcp_fin_timeout 和 net.netfilter.nf_conntrack_tcp_timeout_time_wait ，让系统尽快释放它们所占用的资源
-	* 开启端口复用 net.ipv4.tcp_tw_reuse。这样，被 TIME_WAIT 状态占用的端口，还能用到新建的连接中
-	* 增大本地端口的范围 net.ipv4.ip_local_port_range 。这样就可以支持更多连接，提高整体的并发能力
-	* 增加最大文件描述符的数量。可以使用 fs.nr_open 和 fs.file-max ，分别增大进程和系统的最大文件描述符数
-2. SYN FLOOD 攻击，利用 TCP 协议特点进行攻击而引发的性能问题，可以考虑优化与 SYN 状态相关的内核选项
-	* 增大 TCP 半连接的最大数量 net.ipv4.tcp_max_syn_backlog ，或者开启 TCP SYN Cookies net.ipv4.tcp_syncookies ，来绕开半连接数量限制的问题
-	* 减少 SYN_RECV 状态的连接重传 SYN+ACK 包的次数 net.ipv4.tcp_synack_retries
-	* 加快 TCP 长连接的回收，优化与 Keepalive 相关的内核选项
-	* 缩短最后一次数据包到 Keepalive 探测包的间隔时间 net.ipv4.tcp_keepalive_time
-	* 缩短发送 Keepalive 探测包的间隔时间 net.ipv4.tcp_keepalive_intvl
-	* 减少 Keepalive 探测失败后，一直到通知应用程序前的重试次数 net.ipv4.tcp_keepalive_probes
+
+* 增大处于 TIME_WAIT 状态的连接数量 net.ipv4.tcp_max_tw_buckets ，并增大连接跟踪表的大小 net.netfilter.nf_conntrack_max
+* 减小 net.ipv4.tcp_fin_timeout 和 net.netfilter.nf_conntrack_tcp_timeout_time_wait ，让系统尽快释放它们所占用的资源
+* 开启端口复用 net.ipv4.tcp_tw_reuse。这样，被 TIME_WAIT 状态占用的端口，还能用到新建的连接中
+* 增大本地端口的范围 net.ipv4.ip_local_port_range 。这样就可以支持更多连接，提高整体的并发能力
+* 增加最大文件描述符的数量。可以使用 fs.nr_open 和 fs.file-max ，分别增大进程和系统的最大文件描述符数
+
+1. SYN FLOOD 攻击，利用 TCP 协议特点进行攻击而引发的性能问题，可以考虑优化与 SYN 状态相关的内核选项
+
+* 增大 TCP 半连接的最大数量 net.ipv4.tcp_max_syn_backlog ，或者开启 TCP SYN Cookies net.ipv4.tcp_syncookies ，来绕开半连接数量限制的问题
+* 减少 SYN_RECV 状态的连接重传 SYN+ACK 包的次数 net.ipv4.tcp_synack_retries
+* 加快 TCP 长连接的回收，优化与 Keepalive 相关的内核选项
+* 缩短最后一次数据包到 Keepalive 探测包的间隔时间 net.ipv4.tcp_keepalive_time
+* 缩短发送 Keepalive 探测包的间隔时间 net.ipv4.tcp_keepalive_intvl
+* 减少 Keepalive 探测失败后，一直到通知应用程序前的重试次数 net.ipv4.tcp_keepalive_probes
 
 ## 4. Java 应用内存泄漏和频繁 GC
 
@@ -392,13 +407,15 @@ TIME_WAIT 809
 
 * 内存泄漏：内存被申请后始终无法释放，导致内存无法被回收使用，造成内存空间浪费
 * 内存溢出：指内存申请时，内存空间不足:
-	1. 内存上限过小
-	2. 内存加载数据太多
-	3. 分配太多内存没有回收，出现内存泄漏
+
+ 1. 内存上限过小
+ 2. 内存加载数据太多
+ 3. 分配太多内存没有回收，出现内存泄漏
+
 * 内存逃逸：是指程序运行时的数据，本应在栈上分配，但需要在堆上分配，称为内存逃逸
-	* java中的对象都是在堆上分配的，而垃圾回收机制会回收堆中不再使用的对象，但是筛选可回收对象，回收对象还有整理内存都需要消耗时间。如果能够通过逃逸分析确定对象不会逃出方法之外，那就可以让这个对象在栈上分配内存，对象所占用的内存就可以随栈帧出栈而销毁，就减轻了垃圾回收的压力
-	* 线程同步本身比较耗时，如果确定一个变量不会逃逸出线程，无法被其它线程访问到，那这个变量的读写就不会存在竞争，对这个变量的同步措施可以清除
-	* java 虚拟机中的原始数据类型(int，long及reference类型等) 都不能再进一步分解，它们称为标量。如果一个数据可以继续分解，那它称为聚合量，java 中最典型的聚合量是对象。如果逃逸分析证明一个对象不会被外部访问，并且这个对象是可分解的，那程序运行时可能不创建该对象，而改为直接创建它的若干个被方法使用到的成员变量来代替。拆散后的变量便可以被单独分析与优化，可以各自分别在栈帧或寄存器上分配空间，原本的对象就无需整体分配空间
+  * java中的对象都是在堆上分配的，而垃圾回收机制会回收堆中不再使用的对象，但是筛选可回收对象，回收对象还有整理内存都需要消耗时间。如果能够通过逃逸分析确定对象不会逃出方法之外，那就可以让这个对象在栈上分配内存，对象所占用的内存就可以随栈帧出栈而销毁，就减轻了垃圾回收的压力
+  * 线程同步本身比较耗时，如果确定一个变量不会逃逸出线程，无法被其它线程访问到，那这个变量的读写就不会存在竞争，对这个变量的同步措施可以清除
+  * java 虚拟机中的原始数据类型(int，long及reference类型等) 都不能再进一步分解，它们称为标量。如果一个数据可以继续分解，那它称为聚合量，java 中最典型的聚合量是对象。如果逃逸分析证明一个对象不会被外部访问，并且这个对象是可分解的，那程序运行时可能不创建该对象，而改为直接创建它的若干个被方法使用到的成员变量来代替。拆散后的变量便可以被单独分析与优化，可以各自分别在栈帧或寄存器上分配空间，原本的对象就无需整体分配空间
 
 ### 4.2  内存泄漏，该如何定位和处理
 
@@ -413,10 +430,10 @@ java 线程状态：
 * NEW：对应没有 Started 的线程，对应新生态
 * RUNNABLE：对于就绪态和运行态的合称
 * BLOCKED，WAITING，TIMED_WAITING：三个都是阻塞态
-	* sleep 和 join 称为WAITING
-	* sleep 和 join 方法设置了超时时间的，则是 TIMED_WAITING
-	* wait 和 IO 流阻塞称为BLOCKED
-	* TERMINATED：死亡态
+  * sleep 和 join 称为WAITING
+  * sleep 和 join 方法设置了超时时间的，则是 TIMED_WAITING
+  * wait 和 IO 流阻塞称为BLOCKED
+  * TERMINATED：死亡态
 
 线程出现死锁或者被阻塞
 
@@ -481,20 +498,21 @@ Found 1 deadlock.
 * -XX:SurvivorRatio=4 设置年轻代中Eden区与Survivor区的大小比值。设置为4，则两个Survivor区与一个Eden区的比值为2:4，一个Survivor区占整个年轻代的1/6
 * -XX:MaxTenuringThreshold=0 设置垃圾最大年龄。如果设置为0的话，则年轻代对象不经过Survivor区，直接进入年老代。对于年老代比较多的应用，可以提高效率。如果将此值设置为一个较大值，则年轻代对象会在Survivor区进行多次复制，这样可以增加对象再年轻代的存活时间，增加在年轻代即被回收的概率
 
+## 5. P.S
 
+### 5.1 查看 CPU 硬件信息，Linux 可以用
 
-## 5. P.S.
-
-### 5.1 查看 CPU 硬件信息，Linux 可以用:
-```
+```text
 cat /proc/cpuinfo
 ```
 
  macOS 可以使用:
-```
+
+```text
 sysctl machdep.cpu
 ```
 
-### 5.2 
+### 5.2
+
 [Linux Performance](https://www.brendangregg.com/linuxperf.html)
 [Linux Performance Observability Tools](https://www.brendangregg.com/Perf/linux_observability_tools.png)

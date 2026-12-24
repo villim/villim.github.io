@@ -26,11 +26,19 @@ author:
 <p>安装文档写得很详细，按照 <a title="ScrumWorks Install Guide" href="http://danube.com/docs/scrumworks/pro/latest/readme.html" target="_blank">官方安装文档</a> 一步步做就好了。</p>
 <p>需要注意的是需要提前准备好Mysql 的数据库，和一个数据库实例：</p>
 <p>1. Connect to mysql:</p>
+
 <pre class="brush:shell">mysql -u root -p</pre>
+
 <p>2. Create xplanner database:</p>
+
 <pre class="brush:shell">CREATE DATABASE scrumworks CHARACTER SET UTF8 COLLATE utf8_general_ci</pre>
+
 <p>3. Create scrumworks user:</p>
+
 <pre class="brush:shell">GRANT ALL PRIVILEGES ON scrumworks.* TO 'scrumworks'@'localhost' IDENTIFIED BY 'scrumworks' WITH GRANT OPTION;</pre>
+
 <p>4. Exit out of mysql:</p>
+
 <pre class="brush:shell">quit;</pre>
+
 <p>安装完后，访问 http://localhost:8080/scrumworks/ 即可访问，注意初始管理员帐号密码是： administrator/password</p>

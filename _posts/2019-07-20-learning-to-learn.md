@@ -59,7 +59,6 @@ Anders 告诉我们，「天才」是训练的产物，在自己行业达到巅�
 
 对于难题或者科学上的概念，我们要首先进入专注模式，当感觉疲惫精力涣散时，就应该去做点更换心情，切换大脑工作的其他事情。譬如音乐，运动，语言学习什么的... 让大脑能切换到发散模式继续思考。但是要注意，仅靠发散模式是不可能解决问题的。而意志力和专注力很强的人，常常无法切换思维模式，这个时候需要有意地提醒自己去进入发散模式。
 
-
 ### 4. Mental Representations
 
 Mental Representations (MR) 是指一种与我们大脑正在思考的某个物体、每个观点、某些信息或者其他任何事物相对应的心理结构，或具体或抽象。简单来说，比如说到蒙娜丽莎大家都能在脑海里「看到」那幅油画，可每个人看到的细节却不一样。这些存储在长期记忆里的MR,可以有效的帮助我们处理大量信息，杰出的人就是经过年复一年的训练，改变了大脑中的神经回路，以创建高度专业的MR。
@@ -85,11 +84,9 @@ Mental Representations (MR) 是指一种与我们大脑正在思考的某个物�
 
 冥想不是一种宗教，不过它也是各种宗教的一部分。简单的说，要做到的就是 do，observe and correct。更多如何冥想看看[这里](https://zh.wikihow.com/冥想)。值得尝试！
 
-
-
 ## 学习中的障碍
 
-### 1. 没有兴趣!
+### 1. 没有兴趣
 
 最好的动力，自然是「兴趣」。被迫学习是绝对不可能持久的，必须要来自内在的激励，才能让自己跨越学习中的各个路障。
 
@@ -111,7 +108,7 @@ Mental Representations (MR) 是指一种与我们大脑正在思考的某个物�
 
 我们能做的，首先是对自己诚实，不要为了虚荣作假，人都是为自己而活的。然后还是要把关注点放回到过程中来。没有能快速掌握学习材料的重点，不要灰心。常常让人惊讶的是，「学得慢」的人能更好的抓住根本问题。真正了解前因后果能让你从更深层次理解问题。
 
-### 4. 拖延症!!
+### 4. 拖延症
 
 毫无疑问拖延症是所有问题里，最棘手的，估计也是绝大多数人的噩梦。
 
@@ -143,9 +140,9 @@ P.S. 参考资料
 * [《万万没想道》](https://book.douban.com/subject/25986341/)万维钢
 * [《专注力》](https://book.douban.com/subject/24298931/)Jurgen Wolff
 * [《如何高效学习》](https://book.douban.com/subject/25783654/)Scott Young
-*  [《习惯的力量》](https://book.douban.com/subject/20507212/) Charles Duhigg 
-* [《拖拉一点也无妨》](https://book.douban.com/subject/24839553/) John Perry 
-* [《番茄工作法图解》](https://book.douban.com/subject/5916234/) Staffan Nöteberg 
+* [《习惯的力量》](https://book.douban.com/subject/20507212/) Charles Duhigg
+* [《拖拉一点也无妨》](https://book.douban.com/subject/24839553/) John Perry
+* [《番茄工作法图解》](https://book.douban.com/subject/5916234/) Staffan Nöteberg
 * [《关键20小时》](https://book.douban.com/subject/26670648/)Josh Kaufman
 * [《学习之道》](https://book.douban.com/subject/27047949/)Josh Waitzkin - 《 The Art of Learning 》
 * [《禅与摩托车维修艺术》](https://book.douban.com/subject/6811366/)  Robert Maynard Pirsig

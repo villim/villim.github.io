@@ -1,4 +1,3 @@
-
 ---
 title: Alfred Workflow Rename Ebook
 layout: post
@@ -10,7 +9,7 @@ layout: post
 
 **用 [] 分割信息，方便直观看，也方便设置分隔符；用 . 取代空格，避免命令行时尴尬。** 比如：
 
-```
+```text
 [Modern.Java.Recipes][Simple.Solutions.to.Difficult.Problems.in.Java.8.and.9][9781491973172][2017][EN].pdf
 ```
 
@@ -24,7 +23,7 @@ In a word，写起来真不是有趣的事情，还好最后拼凑了个能用�
 
 ![Rename Ebook with Alfred](http://villim.github.io/img/2020/rename-ebook-demo.png)
 
-```
+```text
 [Learn.AppleScript][9781430223610][2010][EN].pdf
 ```
 
@@ -33,4 +32,4 @@ In a word，写起来真不是有趣的事情，还好最后拼凑了个能用�
 P.S.
 
 1. Source and Alread workflow can be download from [Github](https://github.com/villim/alfred-workflow-rename-ebook)
-2. Another Alfred Workflow for [Unit Convertor](http://villim.github.io/alfred3-workflow-unitconvertor) 
+2. Another Alfred Workflow for [Unit Convertor](http://villim.github.io/alfred3-workflow-unitconvertor)

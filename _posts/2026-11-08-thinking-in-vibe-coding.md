@@ -50,10 +50,10 @@ Vibe Coding 是指用人类自然语言的方式输入需求，通过 AI Agent �
 * The overloaded prompt  - Asking the AI to do too many things at once, the remedy is to split the tasks.
 * Missing the question - Always include a clear ask
 * Vague success criteria - The fix: quantify or qualify the improvement
-* Ignoring AI’s clarification or output 
+* Ignoring AI’s clarification or output
 * Inconsistency - ignore is missing an opportunity to improve the prompt
 * Inconsistency - mixing different requirements can confuse the model
-* Vague references like “the above code” - 
+* Vague references like “the above code” -
 
 虽然 LLM 能够一步到位完成一个完成的项目了，但是这样操作是没有可能做到恰当的 Code Review 了，未来或许我们会将所有的功能开发和代码质量检查都是交给 AI 自动完成，人类只需要控制好交付测试部分即可。但目前在真实项目中，或者说我们需要的是提高自己，那么采用可控的交互方式还是：typical iterative refinement 更加合理。
 
@@ -63,6 +63,3 @@ Vibe Coding 是指用人类自然语言的方式输入需求，通过 AI Agent �
 * Step 2: Review and run the code
 * Step 3: Refine your prompts
 * Step 4: Rinse and repeat
-
-
-

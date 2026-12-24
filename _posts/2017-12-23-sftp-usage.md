@@ -1,5 +1,5 @@
 ---
-titile: SFTP Usage
+title: SFTP Usage
 layout: post
 ---
 
@@ -11,8 +11,7 @@ SFTP, It's easy to guess stands for Secure File Transfer Protocol. Most of the t
 
 Althoguht there's plenty of GUI tools, but infact the commandline is also quite handy and powerful.
 
-
-##Connect & Disconnnect
+## Connect & Disconnnect
 
 ```bash
 # sftp username@remote_hostname_or_ip
@@ -24,7 +23,7 @@ sftp> exit
 
 ## Navigating
 
-###  on SFTP Server
+### on SFTP Server
 
 ```bash
 sftp> pwd
@@ -48,6 +47,7 @@ sftp> lcd
 sftp> put localFile
 sftp> put -r localDirectory 
 ```
+
 ### donwload from SFTP
 
 ```bash
@@ -73,7 +73,7 @@ Filesystem                   Size   Used  Avail Capacity iused
 devfs                       332Ki  332Ki    0Bi   100%    1150                   
 /dev/disk1s4                234Gi  4.0Gi   28Gi    13%       6 
 ... ...                   
-``` 
+```
 
 ### CHMOD - Change permissions of file
 
@@ -88,9 +88,7 @@ sftp> !chmod 644 somefile
 There are more commands we can use : CHGRP, CHOWN, RENAME ... try to find more description from help document.
 
 ### Help Document
+
 ```bash
 sftp> help
 ```
-
-
-

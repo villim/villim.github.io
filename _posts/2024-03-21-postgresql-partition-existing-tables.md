@@ -55,9 +55,7 @@ COMMIT;
 * Using bigserial will automatically create sequence ( **payments_payment_id_seq** ) and index ( **payments_pkey** )
 * Change the date of generate_series will control amount of testing data
 
-
-
-## 2. Migarate to Partition 
+## 2. Migarate to Partition
 
 In PostgreSQL we cannot transforma regular table into partitioned, but it allows to attach regular table to a partitioned one. Thus, the plan is:
 
@@ -92,7 +90,7 @@ CREATE TABLE IF NOT EXISTS payments
 * Primary key ( **payments_pkey** ) cannot be payment_id alone anymore, must be ( **payment_id and created** )
 * created is part of primary key, thus must be NOT NULL
 
-```
+```text
 [0A000] ERROR: unique constraint on partitioned table must include all partitioning columns Detail:
 PRIMARY KEY constraint on table "payments" lacks column "created" which is part of the partition key.
 ```
@@ -108,6 +106,7 @@ CREATE TABLE IF NOT EXISTS payments
         ...
 }PARTITION BY RANGE (created);
 ```
+
 Need Rename the auto created sequence and sync the value:
 
 ```sql
@@ -115,10 +114,9 @@ ALTER SEQUENCE payments_payment_id_seq RENAME TO payments_payment_id_old_seq; --
 SELECT setval('payments_payment_id_seq', nextval('payments_payment_id_old_seq'), true);
 ```
 
-
 ### 2.3 Attach Old Data as Partition
 
-#### 2.3.1 Manually 
+#### 2.3.1 Manually
 
 Extract data of 2024-03-01 to 2024-04-01 from old table, and attach as partition.
 
@@ -185,7 +183,7 @@ WHERE parent_table = 'public.payments';
 SELECT cron.schedule('@hourly', $$CALL partman.run_maintenance_proc()$$);
 ```
 
-## 4. Appendixes:
+## 4. Appendixes
 
 * [Postgres Partition Conversion: minimal downtime](https://www.kylehailey.com/post/postgres-partition-conversion-minimal-downtime)
 * [Partition an existing table on PostgreSQL](https://rodoq.medium.com/partition-an-existing-table-on-postgresql-480b84582e8d)
@@ -193,8 +191,3 @@ SELECT cron.schedule('@hourly', $$CALL partman.run_maintenance_proc()$$);
 * [pg_partman official site](https://github.com/pgpartman/pg_partman?tab=readme-ov-file#postgresql-partition-manager)
 * [AWS: Managing PostgreSQL partitions with the pg_partman extension](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/PostgreSQL_Partitions.html)
 * [PostgreSQL Partitioning Made Easy Using pg_partman](https://www.percona.com/blog/postgresql-partitioning-made-easy-using-pg_partman-timebased/)
-
-
-
-
-

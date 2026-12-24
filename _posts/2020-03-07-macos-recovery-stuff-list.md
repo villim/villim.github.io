@@ -3,10 +3,9 @@ title: MacOS Recovery Stuff List
 layout: post
 ---
 
-MacOS is Great for many things, such as **Time Machine**. But unluky, it's not always reliable. 
+MacOS is Great for many things, such as **Time Machine**. But unluky, it's not always reliable.
 
 I only have one SSD for recovery, and the most trustless thing is I never tested the backup. And it's impossible to test for every week's backup  -_- so when the backup file damaged ... The only way is reinstall from scratch.
-
 
 ## Recovery MacOS
 
@@ -23,7 +22,7 @@ Apple provide document: [About macOS Recovery](https://support.apple.com/en-us/H
 
 [Disable system integrity protection](http://villim.github.io/user-bin-is-forbidden-in-macos)
 
-## Try VPN Applicatin first !!!
+## Try VPN Applicatin first
 
 If VPN application not working new current MacOS, we must solve it first before continue !!
 
@@ -34,10 +33,9 @@ Probably the best Mac Power User Tool
 1. Sync Dropbox Alfred.sync folder
 2. Alfred Preference -> Advanced -> Set preference folder
 
-
 ## iTerm & ZSH
 
-[ZSH Configuration](http://villim.github.io/replace-bash-with-zsh) 
+[ZSH Configuration](http://villim.github.io/replace-bash-with-zsh)
 
 ## Homebrew
 
@@ -59,6 +57,7 @@ Install with Homebrew is most easiest way, but sometime, manually installed is a
 vim ~/.zshrc
 source ~/.zshrc
 ```
+
 with contents:
 
 ``` text
@@ -76,13 +75,13 @@ When installing Java, if encounter ```Could not find tools.jar``` problem, check
 
 ## XCode Command Line tool
 
-```
+```text
 xcode-select --install
 ```
 
 if encounter problem, try:
 
-```
+```text
 sudo xcode-select -switch /
 ```
 
@@ -93,16 +92,16 @@ sudo xcode-select -switch /
 
 ## Required Apps
 
-###  Programming Tools
+### Programming Tools
 
 * [Beyond Compare](https://scootersoftware.com)
 * Dark Mode for Safari
 * [Dash](https://kapeli.com/dash)
-* [Docker](https://www.docker.com/products/docker-desktop) 
+* [Docker](https://www.docker.com/products/docker-desktop)
 * [GIMP](https://www.gimp.org)
 * [Go2Shell](https://zipzapmac.com/Go2Shell)
-* [Jetbrain Toolbox](https://www.jetbrains.com/toolbox-app/) 
-* Java JDK 
+* [Jetbrain Toolbox](https://www.jetbrains.com/toolbox-app/)
+* Java JDK
 * [Monodraw](https://monodraw.helftone.com)
 * MindNode Pro
 * Microsoft Remote Desktop Beta
@@ -129,7 +128,7 @@ sudo xcode-select -switch /
 * Microsoft Office
 * [Pocket](https://getpocket.com)
 * [Reeder](https://www.reederapp.com) ( RSS reader )
-* [Simple Comic](https://simple-comic.en.softonic.com/mac) 
+* [Simple Comic](https://simple-comic.en.softonic.com/mac)
 * [Typora](https://typora.io) （ Markdown Writting )
 
 ### System Tools
@@ -138,7 +137,7 @@ sudo xcode-select -switch /
 * [Shadowsocks](https://github.com/shadowsocks) ( Network )
 * [Alfred](https://www.alfredapp.com) ( Productive Tool )
 * [Avira Security](https://www.avira.com)  ( Anti-Virus )
-* Amphetamine ( keeping screen alive ) 
+* Amphetamine ( keeping screen alive )
 * [AppCleaner](http://freemacsoft.net/appcleaner/) ( App Uninstaller )
 * [BaiduPan](http://pan.baidu.com/download#pan)
 * [Dropbox](https://www.dropbox.com)
@@ -154,8 +153,8 @@ sudo xcode-select -switch /
 * [The Unarchiver](https://macpaw.com/the-unarchiver) ( Compress Tool )
 * [Tweetbot](https://www.tapbots.com/tweetbot/mac/) ( Tweet MacOS Client )
 * [Tickeys](http://www.yingdev.com/projects/tickeys) ( 免费开源的键盘音效软件 )
-* [Motrix](https://motrix.app/) ( Download Manager with Torrent Support ) 
+* [Motrix](https://motrix.app/) ( Download Manager with Torrent Support )
 
-## Backup !!!!
+## Backup
 
 When everything is done, don'f forget to backup system with TimeMachine !!!!

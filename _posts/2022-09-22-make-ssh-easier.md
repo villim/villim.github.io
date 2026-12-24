@@ -15,7 +15,6 @@ layout: post
 
 Termius 试用了一下，功能强大，设计也美观简单。不过类似 [Bastion 的高功能](https://www.facebook.com/termius/videos/connecting-via-bastion-host-in-termius/256034761810916/)是需要付费的，而且算得上特别贵了！简单来说，除了贵没有缺点。鉴于我的需求，实属牛刀了，不过手机上倒是可以用用。
 
-
 ## 2. Royal TSX
 
 [Royal TSX](https://www.royalapps.com/ts/mac/features) 也是一款强大的集成客户端，和 Terminus 差不多，[也能很好的支持 Bastion](https://sabor413blog.wordpress.com/2019/10/04/using-royal-ts-to-connect-to-a-bastion-server-and-tunnel-into-other-systems/)。
@@ -23,7 +22,6 @@ Termius 试用了一下，功能强大，设计也美观简单。不过类似 [B
 ![Royal TSX](http://villim.github.io/img/2022/ssh-royaltsx.png)
 
 [比较起来这两款的话](https://www.saashub.com/compare-royal-ts-vs-termius)，都满足我 SSH Clients 的需要，Royal 价格也在可以接受的范围，40$ 一次购买。不过 UI 设计真是喜欢不起来 QwQ
-
 
 ## 3. iTerm2
 
@@ -60,7 +58,7 @@ Host bastion-server-alias
 ### The Object Server
 Host object-server-alias
   HostName xxx.xxx.xxx.xxx
-  User	login-user
+  User login-user
   ProxyJump bastion-server-alias
   ProxyCommand ssh bastion-server-alias -W %h:%p
 
@@ -68,7 +66,7 @@ Host object-server-alias
 
 * ProxyCommand directives which tell the SSH client how to connect to a remote server via an intermediary server.
 
-### 3.3 Configure  Passphrase-less SSH key 
+### 3.3 Configure  Passphrase-less SSH key
 
 目前我使用的 Jump Server 无法保留SSH 配置，导致必须使用密码，但是如果有足够权限控制 Bastion Server，那么可以配置 RSA Key，跳过密码输入。
 
@@ -115,6 +113,7 @@ Your public key has been saved in /home/username/.ssh/id_rsa.pub.
 ```bash
 ssh object-server-alias
 ```
+
 简单多了，不过比起直接使用 GUI 来说，还是要稍微过过脑子，需要记一下服务器的别名。但是能统一所有操作到 iTerm 里面还是非常棒的体验。
 
 对我我的情况，由于权限限制还是需要输入密码。最后还有一个问题是，毕竟有这么多机器，也会出现同时访问多台机器的时候，要保持每台的连结又能快速切换，还要避免开大量窗口 ....  还好我们还有其他工具，比如 Tmux。

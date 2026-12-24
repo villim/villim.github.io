@@ -9,9 +9,9 @@ Company's VPN using Cisco VPN, for client we are using Cisco AnyConnect Secure C
 
 You have to fill in VPN URL, then provide username, password, second username and second password. The second password is a Token you need get from [SecurId App](https://apps.apple.com/us/app/securid/id318038618), so you need open your phone at the same time.  It's not a big issue, if you just need login in the morning.
 
-However, after switching to AWS, VPN connecting becoming a nightmare ! Frist, not only one VPN anymore, and then these different VPNs can access to different resources ... When you have to switch frequently between them ... Ahhhhhh 
+However, after switching to AWS, VPN connecting becoming a nightmare ! Frist, not only one VPN anymore, and then these different VPNs can access to different resources ... When you have to switch frequently between them ... Ahhhhhh
 
-Must find a way to reduce the pain, Lucky not only I'm thinking in this way. Thanks for all the colleagues's amazing help. 
+Must find a way to reduce the pain, Lucky not only I'm thinking in this way. Thanks for all the colleagues's amazing help.
 
 BTW,  I'm working on MacOS. And this article is based on Cisco AnyConnect Version 4.
 
@@ -23,7 +23,8 @@ First of first, learned from @Neil, we can create a Profile to fix the configura
 /opt/cisco/anyconnect/profile
 ```
 
-New version location changed to: 
+New version location changed to:
+
 ```bash
 /opt/cisco/secureclient/vpn/profile
 ```
@@ -41,16 +42,19 @@ with XML file as:
 </ServerList>
 </AnyConnectProfile>
 ```
+
 Now you dont need fill in VPN URL anymore, life is easier, but how about those username and password ?
 
 ## Idea Two: OpenConnect Solution
 
-@Felix mentioned we can try connect with OpenConnect from CLI. That's really a good idea! To do this we need 2 tools: [stoken](https://github.com/cernekee/stoken) for RSA SecurID Token, and [OpenConnect](https://man.archlinux.org/man/openconnect.8) as VPN client. 
+@Felix mentioned we can try connect with OpenConnect from CLI. That's really a good idea! To do this we need 2 tools: [stoken](https://github.com/cernekee/stoken) for RSA SecurID Token, and [OpenConnect](https://man.archlinux.org/man/openconnect.8) as VPN client.
 
 ### 2.1 install OpenConnect & stoken
+
 ```bash
 brew install openconnect stoken
 ```
+
 ### 2.2 Import stoken
 
 We need import a token from a raw string or an "sdtid" XML file:
@@ -59,12 +63,14 @@ We need import a token from a raw string or an "sdtid" XML file:
 stoken import --token com.rsa.securid://ctf?ctfData=2000727046 ...
 stoken import --file mytoken.sdtid
 ```
+
 ### 2.3 now you should get Token from CLI
 
 ```bash
 $ stoken
 86791598
 ```
+
 ### 2.4 Connect  VPN with OpenConnect
 
 ```bash
@@ -90,7 +96,6 @@ It's albe to auto connect now !! But there is a problem, OpenConnect will contin
 
 But this is probably a good solution when we need working on Linux servers.
 
-
 ## Idea Three: AnyConnect CLI Solution
 
 @Sam mentioned Cisco AnyConnect App provide CLI tool by its self ! Let's see.
@@ -101,7 +106,7 @@ Create Profile file as @Idea one: Cisco AnyConnect Profile
 
 ### 3.2 Install Stoken
 
-we still need install Stoken mentioned in @2.1 @2.2 @2.3 
+we still need install Stoken mentioned in @2.1 @2.2 @2.3
 
 ### 3.3  Generte response.txt
 
@@ -172,7 +177,7 @@ else
 fi
 ```
 
-Cisco CLI is working smoothly ~ Wow ~ that's One-click ... not really one-click, still need go to Terminal and  type: **sh vpn_connect.sh **
+Cisco CLI is working smoothly ~ Wow ~ that's One-click ... not really one-click, still need go to Terminal and  type: **sh vpn_connect.sh**
 
 We can add the script folder to $PATH, that will reduce some work, but any better and lazy way to do it  ?
 
@@ -184,8 +189,6 @@ Sure, we can use Alfred, just setup a simple workflow ...
 
 Finally ... Quiet and Peace ....
 
-
-
 Related Articles:
 
 * [Alfred Workflow Rename Ebook](https://villim.github.io/alfred-workflow-rename-ebook)
@@ -194,15 +197,18 @@ Related Articles:
 P.S.
 
 This article is based on Cisco VPN Tool Version 4, after updated to version 5, the application structure has chagned:
+
 * Version 4 named : Cisco AnyConnect
 * Version 5 named: Cisco Secure Client
 
 For V5, the profile xml is under:
+
 ```bash
 /opt/cisco/secureclient/vpn/profile/
 ```
 
 And CLI tools is under:
+
 ```bash
 /opt/cisco/secureclient/bin/vpn
 ```

@@ -27,7 +27,7 @@ org.hibernate.exception.GenericJDBCException: Cannot release connection
         at org.springframework.orm.hibernate3.LocalDataSourceConnectionProvider.closeConnection(LocalDataSourceConnectionProvider.java:100)
 ```
 
-先看了一下我们使用的 DBCP1.4，真是吓了一跳，已经是 2010-2-14 发布的老家伙了。Check detail at :[DBCP Release Note](http://commons.apache.org/proper/commons-dbcp/changes-report.html). 大概应该就是从这儿开始，DBCP被骂得很厉害，网上各个地方都在爆发关于 connection pool 的讨论，出现了一大堆被不断提到的项目，C3P0、Proxool、BoneCP、HikariCP ... 就像[这篇贴子](http://stackoverflow.com/questions/520585/connection-pooling-options-with-jdbc-dbcp-vs-c3p0) 
+先看了一下我们使用的 DBCP1.4，真是吓了一跳，已经是 2010-2-14 发布的老家伙了。Check detail at :[DBCP Release Note](http://commons.apache.org/proper/commons-dbcp/changes-report.html). 大概应该就是从这儿开始，DBCP被骂得很厉害，网上各个地方都在爆发关于 connection pool 的讨论，出现了一大堆被不断提到的项目，C3P0、Proxool、BoneCP、HikariCP ... 就像[这篇贴子](http://stackoverflow.com/questions/520585/connection-pooling-options-with-jdbc-dbcp-vs-c3p0)
 
 公司层面选Framework当然不能因为效率高就冲上去，项目的稳定性，持续开发能力和背后支持的团体、公司都是很重要的考量。
 
@@ -50,6 +50,3 @@ References:
 * [DBCP Configuration Parameters](http://commons.apache.org/proper/commons-dbcp/configuration.html)  
 * [C3P0 Configuration Properties](http://www.mchange.com/projects/c3p0/#configuration_properties)
 * [Battle of the Connection Pools](http://blog.trustiv.co.uk/2014/06/battle-connection-pools)
-
-
-                                                                                                                      

@@ -38,6 +38,7 @@ author:
 </ul>
 <p><span style="color: #808080;">** <em>Think of DN as the full file path and RDN as relative filename (e.g. /var/tmp/myfile.txt is DN, myfile.txt is RDN)</em></span></p>
 <p><em>Let's see a example data:</em></p>
+
 <pre class="brush:plain"> dn: cn=John Doe,ou=people,dc=example,dc=com
  cn: John Doe
  givenName: John
@@ -50,8 +51,10 @@ author:
  objectClass: organizationalPerson
  objectClass: person
  objectClass: top</pre>
+
 <p>The <strong>dn</strong> just like a primary key, <strong>cn</strong>,<strong> givenName</strong>,<strong> sn, telephoneNumber</strong>,<strong> mail</strong>,<strong> manager </strong>are attributes. These attributes are defined in objectClass, like <strong>inetOrgPerson</strong>, <strong>organizationalPerson</strong>, <strong>person</strong>, <strong>top</strong>. These objectClass are referring to their schemas.</p>
 <p>Here, the DN is "cn=John Doe, ou=people,dc=example, dc=com". what's <em><strong>ou=people,</strong><strong>dc=example, dc=com </strong>? </em>LDAP is directory, in nowadays we usually organise directory by DNS name. so the directory tree is like following:</p>
+
 <pre>        dc=com
             |
         dc=example
@@ -59,6 +62,7 @@ author:
  ou=people     ou=groups
   /
 cn=John Doe</pre>
+
 <p>dc means <strong>Domain Component</strong>. In fact, this DN is not good enough. we say DN is distinguished Name, but the name "John Doe" may encounter a lot of duplication of names. Usually in real situation we use <strong>uid </strong>as the key, so DN is some thing like "uid=123456, ou=people,dc=example, dc=com".</p>
 <p>&nbsp;</p>
 <h4><span style="color: #008000;">Operations on LDAP</span></h4>
@@ -74,6 +78,7 @@ cn=John Doe</pre>
 <p><em>for example, "ou=people,dc=example, dc=com" this directory we defined as can be accessed as Anonymous , the use is to authenticate user, and "ou=group,dc=example, dc=com" will be defined as accessed by authenticated user. so when researching, we have to bind or user to "ou=people,dc=example, dc=com" at first to be able to do real search.</em></p>
 <p><span style="color: #808080;"><em>** for how to configure these directory rules, you have to read later "<strong>OpenLdap using OLC (cn=config)</strong>"</em></span></p>
 <h4><span style="line-height: 1.6em; color: #008000;">Using LDAPSearch</span></h4>
+
 <pre><a href="http://www.openldap.org/software/man.cgi?query=ldapsearch&amp;apropos=0&amp;sektion=0&amp;manpath=OpenLDAP+2.0-Release&amp;format=html#end" name="NAME"><b>NAME</b></a>
        ldapsearch - LDAP search tool
 
@@ -86,14 +91,19 @@ cn=John Doe</pre>
        [<b>-Z[Z]</b>] <i>filter</i> [<i>attrs...</i>]
 <a href="http://www.openldap.org/software/man.cgi?query=ldapsearch&amp;apropos=0&amp;sektion=0&amp;manpath=OpenLDAP+2.0-Release&amp;format=html#end" name="DESCRIPTION"><b>
 </b></a></pre>
+
 <p>The parameter we have to aware is <strong>-b</strong>, <strong>-D</strong> and <strong>-x</strong>. if we don't use -x, then ldapsearch will use SASL.</p>
 <p>Let's see some exaples :</p>
 <p><strong>Search with Bind :</strong></p>
+
 <pre class="brush:shell">ldapsearch -H ldaps://xxx.xxx.dev:636 -b "ou=whitepages,dc=example,dc=com" -D "uid=123456,ou=people,dc=example,dc=com" -w JW3p497s -x "uid=*"</pre>
+
 <p><strong>Using filter:</strong></p>
+
 <pre class="brush:shell">ldapsearch -LLL -s one -b "c=US" "(o=University*)" o description
 
 ldapsearch -x -h 10.2.250.100 -b o=spm -LLL "(&amp;(objectclass=inetorgperson)(mail=*))" mail | grep 'mail:'</pre>
+
 <p>There's really too many to talk about search, I dont want to write down here, just remember to use shell manual. want to know more, please read more at <a title="using ldapsearch" href="http://www.centos.org/docs/5/html/CDS/ag/8.0/Finding_Directory_Entries-Using_ldapsearch.html#Using_ldapsearch-Using_Special_Characters" target="_blank">using ldapsearch</a></p>
 <h4><span style="color: #008000;">OpenLDAP using OLC (cn=config)</span></h4>
 <p>When checking OpenLDAP configuration, I was confused about it. Later I found it using OLC. OLC is introduced after openladp 2.3, means online configuration. So we can do real deployment without restart.</p>

@@ -1,12 +1,12 @@
 ---
-title: Integrate Changes in Git 
+title: Integrate Changes in Git
 layout: post
 ---
 在Git里，“合并”不同分支里的变化，主要有三个命令：merge, rebase and cherry-pick。
 
 对于前两个，Atlassian有很不错的图文详解 [Merging vs. Rebasing](https://www.atlassian.com/git/tutorials/merging-vs-rebasing)。其中 [The Golden Rule of Rebasing](https://www.atlassian.com/git/tutorials/merging-vs-rebasing#the-golden-rule-of-rebasing) 非常重要。总的来说，已经非常详尽和明白了，不过这里再稍微归纳一下。
 
-## cherry-pick 
+## cherry-pick
 
 **cherry-pick** 很易理解，单独拎出某一个提交，并重新把它提交到其他某分支上。在多个长生命周期的分支管理时，非常好用。[更多查看之前的文章： Git Cherry Pick](http://villim.github.io/git-cherry-pick)
 
@@ -22,6 +22,7 @@ Merge是最安全，最常用，不带任何破坏性的合并手段。它把合
 git checkout master
 git merge branch
 ```
+
 用不带参数的merge命令时，Git会默认选择快速合并，直接把HEAD指针指向branch所在的版本。
 
 ### Non Fast-forward
@@ -43,10 +44,10 @@ git merge –no-ff test
 git checkout master
 git merge –squash branch
 ```
+
 指定参数**squash**的时候，和 -no-ff 是类似的，会额外的生产一个新的commit，但是区别在于，现在不会保留之前branch的引用，导致无法追溯branch上的commit历史记录。从效果看起来，就像是把branch上的多个commit整合为了一个commit。
 
 很显然 squash 的目的就是消除不必要commit日志，让日志看了起来更清爽一些。譬如以branch为基础的开发流程里，一般情况下，我们合并branch到master的时候，并没有必要保留程序员在branch里面琐碎的日志记录，只需要一条简单的日志告诉我们，这个commit完成了什么功能即可。
-
 
 ## Rebase
 
@@ -70,7 +71,6 @@ git push --force # Be very careful with this command!
 ```
 
 即使这样强行push成功了，因为改变了master的历史记录，还是会让其他感到莫名其妙，不清楚到底发生了什么。
-
 
 ## When to Merge & Rebase
 

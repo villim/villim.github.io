@@ -16,22 +16,27 @@ layout: post
 ## Advance Learning Skill
 
 书里的东西还是太多，这里只是总结一下关于如何学习的内容。要做到高阶的有效率的主动学习，有三个问题我们需要解决：
-	
-* Better ways to deliberately read and summarize written material 
-* Using mind maps to explore and find patterns and relationships * Learning by teaching
+
+* Better ways to deliberately read and summarize written material
+* Using mind maps to explore and find patterns and relationships
+* Learning by teaching
 
 ### Better ways to deliberately read
 
 简单来说，记住 SQ3R 方法。
 
-This technique of studying a book or other printed matter is known as SQ3R; that’s an acronym for the steps you need to take.	
-*  Survey  : Scan the table of contents and chapter summaries for an overview.*  Question: Note any questions you have.*  Read    : Read in its entirety.*  Recite  : Summarize, take notes, and put in your own words.*  Review  : Reread, expand notes, and discuss with colleagues.
- 
+This technique of studying a book or other printed matter is known as SQ3R; that’s an acronym for the steps you need to take.
+
+* Survey  : Scan the table of contents and chapter summaries for an overview.
+* Question: Note any questions you have.
+* Read    : Read in its entirety.
+* Recite  : Summarize, take notes, and put in your own words.
+* Review  : Reread, expand notes, and discuss with colleagues.
+
 其实就是之前我们说的，读书和打仗差不多，先得有“地图”，然后带着问题去学习，并做好归纳，总结和回顾。但是要注意回顾时的时间安排。
 
 For example, you might plan on retesting yourself along a 2-2- 2-6 schedule: retest after two hours, two days, two weeks, and six months.
 
- 
 ### Using mind maps
 
 显而易见，不需要多解释了。
@@ -46,7 +51,6 @@ Inner Game是一个新鲜的提法，它教我们，要找到正确的关注点�
 
 The inner game theory has the solution: instead of issuing a stream of instructions to the student, the idea is to teach the student awareness and to use that awareness to correct their performance. Awareness is an important tool in becoming more than a novice.
 
- 
 This is a key aspect to playing the inner game: don’t focus on cor- recting individual details, but just be aware. Accept what is as a first step, and just be aware of it. Don’t judge, don’t rush in with a solution, don’t criticize.
 
 ## Tips
@@ -79,7 +83,8 @@ This is a key aspect to playing the inner game: don’t focus on cor- recting in
 * Tip 24: Trust intuition, but verify.
 * Tip 25: Create SMART objectives to reach your goals.
 * Tip 26: Plan your investment in learning deliberately.
-* Tip 27: Discover how you learn best.* Tip 28: Form study groups to learn and teach.
+* Tip 27: Discover how you learn best.
+* Tip 28: Form study groups to learn and teach.
 * Tip 29: Read deliberately.
 * Tip 30: Take notes with both R-mode and L-mode.
 * Tip 31: Write on: documenting is more important than documen- tation.
@@ -99,4 +104,4 @@ This is a key aspect to playing the inner game: don’t focus on cor- recting in
 * Tip 45: Mask interrupts to maintain focus.
 * Tip 46: Use multiple monitors to avoid context switching.
 * Tip 47: Optimize your personal workflow to maximize context.
-* Tip 48: Grab the wheel. You can’t steer on autopilot.
+* Tip 48: Grab the wheel. You can’t steer on autopilot.

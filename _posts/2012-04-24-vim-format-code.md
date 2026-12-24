@@ -31,7 +31,7 @@ gg=G
 
 ## 格式化选择区
 
-选择指定的一些代码来格式化: 
+选择指定的一些代码来格式化:
 
 ```bash
 v [jk] =
@@ -49,7 +49,7 @@ v [jk] =
 
 ```bash
 =}        # format until }
-={	       # format from {
+={        # format from {
 ```
 
 要特别注意的是，当你的代码在{}里有多个代码块的时候，却并不能这样格式化所有的内容，比如有下面的代码：
@@ -61,7 +61,7 @@ protected Session getImapSession() {
 
         return Session.getInstance(props); // block 2
     }
-``` 
+```
 
 因为空行的关系，这个方法有2个代码块，这个时候 **=}** 或者 **={** 都不能格式化所有的东西。这个时候你需要指定**格式化代码块**：
 
@@ -70,15 +70,16 @@ protected Session getImapSession() {
 =i{   //从当前行格式化到{
 ```
 
-### 格式化 Json 
+### 格式化 Json
 
 为了让 Json 格式的数据便于显示，可以 简单的使用下面的命令:
 
 ```bash
 :%!python -m json.tool
 ```
+
 如果还想更简化操作，可以在 ~/.vim/vimrc 文件里定义一个快捷键:
 
-```
+```text
 nmap <F4> :%!python -m json.tool
 ```

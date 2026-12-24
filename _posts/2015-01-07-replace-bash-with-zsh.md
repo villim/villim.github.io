@@ -5,7 +5,7 @@ tags: Bash, Zsh
 
 ---
 
-Have been using Zsh for a while, I do recommend you swith to it. 
+Have been using Zsh for a while, I do recommend you swith to it.
 
 But if you ask why? I can just say, Zsh is far far better than Bash, the advantage is everywhere, in all kinds of small details. Just try! and you will findout. 谁用谁知道！
 
@@ -13,8 +13,7 @@ But if you ask why? I can just say, Zsh is far far better than Bash, the advanta
 
 On mac, if you wanna switch to Zsh. You can do:
 
-`Terminal -> Preferences -> Startup -> Shell open with -> check *Command (Complete path)* -> Input ***/bin/zsh***
-`
+`Terminal -> Preferences -> Startup -> Shell open with -> check *Command (Complete path)* -> Input ***/bin/zsh***`
 
 But the best is to replace default shell with:
 
@@ -36,9 +35,8 @@ export JAVA_HOME=`/usr/libexec/java_home`
 <br/>
 ## ZSH Configure
 
-By the way, */usr/libexec/java_home* is the best way to refer to JDK as Apple recommended. If you installed multi JDK, you can easily swith by 
+By the way, */usr/libexec/java_home* is the best way to refer to JDK as Apple recommended. If you installed multi JDK, you can easily swith by
 
 ```bash
 export JAVA_HOME=`/usr/libexec/java_home -v 1.6`
 ```
-

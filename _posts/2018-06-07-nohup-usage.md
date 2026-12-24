@@ -40,8 +40,6 @@ we can see a alert message **appending output to nohup.out**, in which is contin
 
 Althoug we can't input anything while **nohup** is running, we can close current terminal. From nohup.out file, we can see test.sh is still running. But now if we want to exit the script, we have to findout PID and Kill it instead.
 
-
-
 ### Run nohup with &
 
 In order not blocking terminal, we can use **nohup** with **&** together:
@@ -56,7 +54,6 @@ appending output to nohup.out
 ```
 
 This time, **CTRL_C** is not working anymore, we have to **Kill [PID]** to exit test.sh.
-
 
 ### Run nohup with logging
 
@@ -78,12 +75,7 @@ Now there's no **nohup.out** file anymore, all the logs goes to **test.log** fil
 ➜  ~
 ```
 
-
 * **/dev/null** is a emply black hole, anything throw into it will just dispear.
 * **1>logfile** means print STDOUT to logfile
 * **2>logfile** means print STDERR to logfile
 * **2>&1** means redirect STDERR to STDOUT, we cant use **1>logfile 2>logfile**, cause that will logfile be opened twice, and STDOUT and STDERR will compete to write.
-
-
-
-

@@ -6,7 +6,7 @@ layout: post
 ![LocalStack](http://villim.github.io/img/2024/localstack.png)
 
 In case we want to use AWS SQS locally, we can try with [LocalStack](https://github.com/localstack/localstack).
- 
+
 LocalStack is a cloud software development framework to develop and test your AWS applications locally. But we need notice that, LocalStack just mimic AWS features, cannot guarantee exactly the same function.
 
 ## 1. Install Localstack
@@ -41,11 +41,10 @@ Change configuration in ~/.config/lstk/config.toml.
 ✔︎ Created LocalStack profile in ~/.aws/config
 ```
 
-
 ## 2. Install  AWS-CLI or AWSCLI-LOCAL
 
-Install AWS-CLI [from Amazon ](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
-or  can choose [AWSCLI-LOCAL ](https://github.com/localstack/awscli-local) which is a thin wrapper around the aws command line interface for use with LocalStack.
+Install AWS-CLI [from Amazon](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
+or  can choose [AWSCLI-LOCAL](https://github.com/localstack/awscli-local) which is a thin wrapper around the aws command line interface for use with LocalStack.
 
 Here we just need using SQS, AWS-CLI is satisfied and prefered.
 
@@ -67,6 +66,7 @@ Make sure following 2 configuration files are correct:
  aws_access_key_id = test
  aws_secret_access_key = test
 ```
+
 * [localstack] means we need pass parameter **--profile localstack**
 * Change [localstack] to [default] to get rid of --profile parameter
 
@@ -77,11 +77,13 @@ Make sure following 2 configuration files are correct:
 ```bash
 aws sqs create-queue --queue-name localstack-sqs-test-queue --profile localstack
 ```
+
 ### 3.2 View Queues
 
 ```bash
 aws sqs list-queues --profile localstack
 ```
+
 should see response as:
 
 ```json

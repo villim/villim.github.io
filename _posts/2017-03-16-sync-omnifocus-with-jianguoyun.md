@@ -13,7 +13,7 @@ But native privider will be better, as we know most of cloud disk providers have
 
 [WebDAV](https://en.wikipedia.org/wiki/WebDAV) is short for **Web Distributed Authoring and Versioning**. It is an extension of the Hypertext Transfer Protocol (HTTP) that allows clients to perform remote Web content authoring operations.
 
-Why we need WebDAV? 
+Why we need WebDAV?
 
 * we can directly operate files throught HTTP
 * we can easily encript everything
@@ -23,10 +23,11 @@ Why we need WebDAV?
 
 * Regist in [Jianguoyun](https://www.jianguoyun.com/d/signup)
 * Third-party Applications Management
-	1. Settings -> Security -> Add App auth
-	2. Name is as Omnifocus, Will generate a Application Password
-* Go Jianguoyun **Files**, create folder **omnifocus** under root fold
 
+ 1. Settings -> Security -> Add App auth
+ 2. Name is as Omnifocus, Will generate a Application Password
+
+* Go Jianguoyun **Files**, create folder **omnifocus** under root fold
 
 ## Steps to configure OmniFocus
 
@@ -34,5 +35,3 @@ Why we need WebDAV?
 * Check **Advanced(WebDAV)**
 * Address with: ```https://dav.jianguoyun.com/dav/omnifocus/```
 * Fill in previous generated Application Password
-
-

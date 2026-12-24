@@ -37,26 +37,32 @@ author:
 <p>2.6 接下来一路输入YES，直到你看到---the vmware team就可关闭窗口，然后重新启</p>
 <p>也可以参考 <a href="http://edu.kafan.cn/html/xuniji/vmware/11272.html">这里</a></p>
 <h3>Ubuntu 10.10 在安装的时候目前会碰到几个问题：</h3>
+
 <pre class="brush:plain">What is the location of the directory of C header files that match your running
 
 kernel? [/usr/src/linux/include] &lt;直接按 Enter&gt;
 
-
 The path "/usr/src/linux/include" is not an existing directory.</pre>
+
 <p> </p>
 <p>由于 Kernel 版本是 APT 抓下來的最新版，所以会需要输入 “/usr/src/linux-headers-2.6.35-22-generic/include “ </p>
 <p>要注意的是，VMWare Tools 安装时会询问目前系统使用的 Kernel header，所以如果 /usr/src 下有多个 Kernel header 目录，最好先执行 “uname -r“ 指令，确认应该使用那个本版。另外可以不直接使用 “/usr/src/linux-headers-2.6.35-22-generic/include” ，先 “<strong>sudo ln -s  /usr/src/linux-headers-2.6.35-22-generic  /usr/src/linux</strong>”</p>
+
 <pre class="brush:plain">What is the location of the directory of C header files that match your running
 
 kernel? [/usr/src/linux/include] /usr/src/linux-headers-2.6.35-22-generic/include</pre>
+
 <p>按回车以后，还是报错说，指定的Kernel headers喝当前系统使用的版本不匹配。</p>
+
 <pre class="brush:plain">The directory of kernel headers (version @@VMWARE@@ UTS_RELEASE) does not match
 
 your running kernel (version 2.6.35-22-generic). Even if the module were to
 
 compile successfully, it would not load into the running kernel.</pre>
+
 <p>但事实并不是不匹配，而是 Kernel 中有一个变量 UTS_RELEASE 的不存在了。以前这个定义放在 /usr/src/linux-headers-2.6.35-22-generic/include/linux/version.h ，而现在已经移到了/usr/src/linux-headers-2.6.35-22-generic/include/linux/utsrelease.h。所以简单的方法，我们只需要在<strong>version.h</strong>中添加 <strong>#define UTS_RELEASE "2.6.35-22-generic"</strong> （具体值使用 “uname -r“ 查看）</p>
 <p> 接下来继续，又会有新的错误提示!! -_-|| 找不到 autoconf.h 原因是因为 autoconf.h 不再VMware tools 安装程序预设的寻址目录中。</p>
+
 <pre class="brush:plain">The path "/usr/src/linux-headers-2.6.35-22-generic/include" is a kernel header
 
 file directory, but it does not contain the file "linux/autoconf.h" as
@@ -66,10 +72,12 @@ expected. This can happen if the kernel has never been built, or if you have
 invoked the "make mrproper" command in your kernel directory. In any case, you
 
 may want to rebuild your kernel.</pre>
+
 <p>可以简单的把它链接过来：</p>
+
 <pre class="brush:shell">cd /usr/src/linux-headers-2.6.35-22-generic/include/linux
 
-
 sudo ln -s ../generated/autoconf.h ./</pre>
+
 <p> </p>
 <p>然后应该能顺利完成安装了。</p>

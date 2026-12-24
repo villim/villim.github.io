@@ -32,23 +32,37 @@ author:
 <p>&nbsp;</p>
 <p>The source code is store at <a title="EAL-No-Spell-Check Project" href="https://github.com/villim/EAL-No-Spell-Check" target="_blank">GitHub EAL-No-Spell-Check project</a></p>
 <h4><span style="color: #993300;"><strong>How to Install</strong></span></h4>
+
 <pre>I working with Tomboy 1.8.0 in Ubuntu 11.10 successfully.</pre>
+
 <pre>Download <strong>EALNoSpellCheck.dll </strong>at <a title="115 download" href="http://115.com/file/cl3h3a22#" target="_blank">Here</a>.</pre>
+
 <pre>move DLL to :</pre>
+
 <pre><em><strong>/usr/lib/tomboy/addins/</strong></em></pre>
+
 <pre>configure tomboy :</pre>
+
 <pre><em><strong>Preferrences -&gt; Add-ins -&gt; Tools -&gt; Enable 'EAL No Spell Check'</strong></em></pre>
+
 <pre></pre>
+
 <p>&nbsp;</p>
 <h4><span style="color: #993300;"><strong>How to Build</strong></span></h4>
 <p>If you are not able to download DLL , you can generate by yourself. Please download source code first and run following bash script :</p>
+
 <pre class="brush:shell">gmcs -debug -out:EALNoSpellCheck.dll -target:library -pkg:gtk-sharp-2.0 -pkg:tomboy-addins -r:Mono.Posix EALNoSpellCheck.cs -resource:EALNoSpellCheck.addin.xml</pre>
+
 <h4></h4>
 <h4></h4>
 <h4></h4>
 <h4><span style="color: #993300;"><strong>How to Development</strong></span></h4>
 <p>About how to create Tomboy add-in , please refer to official website<span class="Apple-style-span" style="font-family: Consolas, Monaco, monospace; font-size: 12px; line-height: 18px; white-space: pre;"> "<strong><a title="Developing a note add-in" href="http://live.gnome.org/Tomboy/HowToCreateAddins#The_metadata_file" target="_blank">Developing a note add-in</a></strong>"</span></p>
+
 <pre>About configure Dot Net developing environment on Ubuntu 11.10,Please refer to "<strong><a title="Tomboy Addin – Developing with MonoDevelop" href="http://mohangk.org/blog/2009/10/tomboy-addin-monodevelop/" target="_blank">Tomboy Addin – Developing with MonoDevelop</a></strong>"</pre>
+
 <pre>And you have to download Tomboy source at <a title="tomboy source code" href="http://git.gnome.org/browse/tomboy" target="_blank">Here</a>.following <a title="build tomboy source code" href="https://live.gnome.org/Tomboy/Developers" target="_blank">these steps</a> to build source code.</pre>
+
 <pre>For me, after build all things, I have to add <strong>gtk-sharp.dll</strong> to my EALNoSpellCheck project manually.</pre>
+
 <pre><strong>gtk-sharp.dll </strong>is under <em><strong>/usr/lib/mono/gac/gtk-sharp/</strong></em></pre>

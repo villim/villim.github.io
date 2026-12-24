@@ -5,12 +5,13 @@ layout: post
 
 Upgrade to MacOS Mojave, I want to build RPM packages in Eclipse.
 
-## First, I install RPM with Brew:
+## First, I install RPM with Brew
 
 ```bash
-$ brew install rpm
+brew install rpm
 ```
-However, when I want to use it in Eclipse for building RPM packages, it failed with error: 
+
+However, when I want to use it in Eclipse for building RPM packages, it failed with error:
 
 ```bash
 [ERROR] Failed to execute goal org.codehaus.mojo:rpm-maven-plugin:2.1.5:rpm (generate-rpm) on project ps-api: Unable to query for default vendor from RPM: Error while executing process. Cannot run program "rpm": error=2, No such file or directory -> [Help 1]
@@ -18,11 +19,11 @@ However, when I want to use it in Eclipse for building RPM packages, it failed w
 
 ## Link to /user/bin/
 
-ok, it means can not find RPM, let's link to /usr/bin/ 
+ok, it means can not find RPM, let's link to /usr/bin/
 
 ```bash
-$ sudo ln -sf /usr/local/Cellar/rpm/4.14.1_1/bin/rpm /usr/bin/rpm
-$ sudo ln -sf /usr/local/Cellar/rpm/4.14.1_1/bin/rpmbuild /usr/bin/rpmbuild
+sudo ln -sf /usr/local/Cellar/rpm/4.14.1_1/bin/rpm /usr/bin/rpm
+sudo ln -sf /usr/local/Cellar/rpm/4.14.1_1/bin/rpmbuild /usr/bin/rpmbuild
 ```
 
 Strangly, it failed again with error:
@@ -51,13 +52,13 @@ To disable it, we have to use a tool named: **csrutil**
 $ csrutil status
 System Integrity Protection status: enabled.
 ```
+
 (4) Disable with
 
-```
+```text
 csrutil disable
 ```
 
 (5) Reboot is required
-
 
 ![macos-disable-system-integrity-protection.jpg](http://villim.github.io/img/2018/macos-disable-system-integrity-protection.jpg)

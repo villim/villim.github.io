@@ -14,18 +14,18 @@ tags:
 
 相对来说记录一下 **Eclipse 常用插件** 反而有意义一些：
 
-1. Findbugs - http://findbugs.cs.umd.edu/eclipse/
-2. PMD for Eclipse4 - https://dl.bintray.com/pmd/pmd-eclipse-plugin/updates/
-3. Subclipse - http://subclipse.tigris.org/update_1.6.x
-4. Eclipse Notepad - http://eclipsenotepad.sourceforge.net/updates/
-5. EclEmma - http://update.eclemma.org/
-6. Jodeclipse - http://www.technoetic.com/eclipse/update
+1. Findbugs - <http://findbugs.cs.umd.edu/eclipse/>
+2. PMD for Eclipse4 - <https://dl.bintray.com/pmd/pmd-eclipse-plugin/updates/>
+3. Subclipse - <http://subclipse.tigris.org/update_1.6.x>
+4. Eclipse Notepad - <http://eclipsenotepad.sourceforge.net/updates/>
+5. EclEmma - <http://update.eclemma.org/>
+6. Jodeclipse - <http://www.technoetic.com/eclipse/update>
 7. Jadeclipse
-8. JD-Ecompiler - http://java.decompiler.free.fr/jd-eclipse/update
-9. Metrics - http://metrics.sourceforge.net/update
-10. Pydev - http://pydev.org/updates
-11. ExploreFS - http://www.junginger.biz/eclipse/
-12. Checkstyle - http://eclipse-cs.sourceforge.net/update
-13. Metrics - http://metrics.sourceforge.net/update
-14. Memory Analyzer - http://download.eclipse.org/mat/1.6/update-site/ 
-15. Vrapper - http://vrapper.sourceforge.net/update-site/stable/
+8. JD-Ecompiler - <http://java.decompiler.free.fr/jd-eclipse/update>
+9. Metrics - <http://metrics.sourceforge.net/update>
+10. Pydev - <http://pydev.org/updates>
+11. ExploreFS - <http://www.junginger.biz/eclipse/>
+12. Checkstyle - <http://eclipse-cs.sourceforge.net/update>
+13. Metrics - <http://metrics.sourceforge.net/update>
+14. Memory Analyzer - <http://download.eclipse.org/mat/1.6/update-site/>
+15. Vrapper - <http://vrapper.sourceforge.net/update-site/stable/>

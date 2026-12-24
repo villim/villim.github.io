@@ -5,7 +5,7 @@ tags: Java
 
 ---
 
-When creating Socket in Java, we have to specify PORT NUMBER. 
+When creating Socket in Java, we have to specify PORT NUMBER.
 
 ```java
 Socket(InetAddress address, int port)
@@ -14,9 +14,9 @@ Socket(InetAddress address, int port)
 
 But, what's the maximum number of port ? Just find myself not clear about it.
 
-From the interface, it seems clear, cause port is a INT. So that's 65535. 
+From the interface, it seems clear, cause port is a INT. So that's 65535.
 
-Sockets have two major modes of operation: connection-oriented (TCP) and connectionless (UDP). 
+Sockets have two major modes of operation: connection-oriented (TCP) and connectionless (UDP).
 
 After check TCP protocal we can know, port is an unsigned 16-bit integer, so again 65535.
 

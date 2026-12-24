@@ -12,7 +12,7 @@ Ofcourse you can download RAR by yourself, but strongly suggest using Homebrew f
 Then you can install rar with:
 
 ```bash
-$ brew install rar
+brew install rar
 ```
 
 ## Using RAR
@@ -20,13 +20,13 @@ $ brew install rar
 As RAR installed, you can alwasy easy to extract rar file in Shell as:
 
 ```bash
-$ rar x some-rar-file.rar
+rar x some-rar-file.rar
 ```
 
 By the way, you can open shell and go to the file directory easily with [Go2Shell](http://zipzapmac.com/Go2Shell) , Go2Shell can also be install with Homebrew liek :
 
 ```bash
-$ brew install go2shell
+brew install go2shell
 ```
 
 ## Integrate with Automater

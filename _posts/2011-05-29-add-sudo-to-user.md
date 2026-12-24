@@ -19,8 +19,11 @@ author:
 ---
 <p>Ubuntu don't allow you to operation system directly using "root" user in the safe's sake.</p>
 <p>Thus, you need use "SUDO" command, to act like operating with root rights. And don't have to change to root user. This is definitely a brilliant idea. You can check the sudo list by using command :</p>
+
 <pre class="brush:shell">less  /etc/sudoers</pre>
+
 <p>The file looks like following :</p>
+
 <pre class="brush:plain"># /etc/sudoers
 #
 # This file MUST be edited with the 'visudo' command as root.
@@ -48,15 +51,23 @@ root    ALL=(ALL) ALL
 
 # Members of the admin group may gain root privileges
 %admin ALL=(ALL) ALL</pre>
+
 <p>As the comment you can see,  must use visudo command as root user to modify this file :</p>
+
 <pre class="brush:shell">sudo visudo</pre>
+
 <p>We can see following line, what does it mean?</p>
+
 <pre class="brush:shell"># User privilege specification
 root    ALL=(ALL) ALL</pre>
+
 <p>It means user root can execute from ALL terminals, acting as ALL (any) users, and run ALL (any) command.</p>
 <p>So the format is :</p>
+
 <pre class="brush:plain">[user]  [terminal that use sudo]= ( [as which user he may act] ) [commands he may run]</pre>
+
 <p>Some examples :</p>
+
 <pre class="brush:shell">rhoneldo ALL=(OP) ALL
 # The user rhoneldo can run any command from any terminal as any user in the OP group (root or operator).
 

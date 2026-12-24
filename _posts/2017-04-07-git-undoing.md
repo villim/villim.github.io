@@ -10,6 +10,7 @@ layout: post
 ## (1) Discard Working Directy Files
 
 ### 1.1 New file
+
 如果是一个新文件，要撤销，直接删掉就好了。
 
 ```bash
@@ -17,6 +18,7 @@ rm new_file.txt
 ```
 
 ### 1.2 Git managed files
+
 如果是修改的，已经被版本控制的文件。
 
 ```bash
@@ -56,7 +58,7 @@ Revert 类似一个 anti-commit，它不会直接从 commit history 里删掉记
 
 ```bash
 git revert [hash_commit_id]
-``` 
+```
 
 ## (4) reset, revert & checkout 区别
 
@@ -72,7 +74,7 @@ revert只能接受commit作为参数，而不能作用在单独的文件上。�
 
 reset不会改变分支，reset的初衷是用来更改HEAD reference。但是当使用hard参数的时候，工作目录也会改变。当撤销某个commit的时候，可以使用下面三个参数。
 
-Option|HEAD change|Index Change| Working Directory Change
+Option|HEAD change|Index Change|Working Directory Change
 ---|---|---|-
 --soft|Yes|No|No
 --mixed|Yes|Yes|No
@@ -86,7 +88,6 @@ Option|HEAD change|Index Change| Working Directory Change
 * 使用 mixed 执行(1)(2)，会将 Commit A 的变化放到 Index
 * 使用 hard 执行(1)(2)(3)，会将 Commit A 的变化再放到 working directory
 
-
 <font color=red>mixed 是 reset默认使用的参数。</font>
 
 一个小技巧是，当使用soft的时候，staged 的文件状态并不会变，所以可以用来改变commit message。
@@ -96,14 +97,13 @@ Option|HEAD change|Index Change| Working Directory Change
 ```bash
 git reset --soft release
 ```
+
 这会导致，你的 working directory 还是 master，可是 HEAD reference 却跑到release分支去了。需要特别注意，发生奇怪的文件状态。也需要特别注意相对路径，比如HEAD^或者HEAD~,一定要提醒自己HEAD ref到底在什么位置。
 
 当 reset 针对文件，soft、mixed和hard就不起作用了。因为这时，INDEX(stared status)总是会改变，而working directory永远都不会变。
-
 
 ## (5) 参考
 
 Jon Loeliger- [Version control with Git](https://book.douban.com/subject/5311565/)
 
 Atlassian - [Reset, Checkout, and Revert](https://www.atlassian.com/git/tutorials/resetting-checking-out-and-reverting)
-

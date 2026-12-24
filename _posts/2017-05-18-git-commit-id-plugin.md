@@ -13,7 +13,7 @@ How to use it?
 
 ## git-commit-id-plugin conf example
 
-```
+```text
 <plugin>
     <groupId>pl.project13.maven</groupId>
     <artifactId>git-commit-id-plugin</artifactId>
@@ -53,14 +53,15 @@ How to use it?
 
 In previous configuration, we can see it will save reversion infos into a git.properties file.
 
-```
+```text
 <generateGitPropertiesFilename>${project.build.outputDirectory}/git.properties</generateGitPropertiesFilename>
 ```
+
 We need create this file under:
 
 {project-folder}/src/main/resources/git.properties
 
-```
+```text
 git.tags=${git.tags}
 git.branch=${git.branch}
 git.dirty=${git.dirty}
@@ -91,7 +92,7 @@ These keys in git.properties file, can be refered during whole Maven building li
 
 For example, we can append {git.commit.id.abbrev} to file name when repackaging.
 
-```
+```text
 <plugin>
   <groupId>org.springframework.boot</groupId>
   <artifactId>spring-boot-maven-plugin</artifactId>

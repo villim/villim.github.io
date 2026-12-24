@@ -14,8 +14,9 @@ layout: post
 ## 人机交互的易用性
 
 关于人机交互的易用性 (Usability)，专家 Jakob Nielsen 与 Ben Shneiderman 提出了以下[五大原则](https://en.wikipedia.org/wiki/Usability#Definition)：
+
 * Learnability (可學習性)： How easy is it for users to accomplish basic tasks the first time they encounter the design?
-* Efficiency (效率)： Once users have learned the design, how quickly can they perform tasks? 
+* Efficiency (效率)： Once users have learned the design, how quickly can they perform tasks?
 * Memorability (可记忆性)：When users return to the design after a period of not using it, how easily can they re-establish proficiency?
 * Errors (不易犯错)：How many errors do users make, how severe are these errors, and how easily can they recover from the errors?
 * Satisfaction (满意度)：How pleasant is it to use the design?

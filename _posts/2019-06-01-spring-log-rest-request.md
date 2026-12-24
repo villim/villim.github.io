@@ -3,13 +3,13 @@ title: Log REST Request in SpringBoot2
 layout: post
 ---
 
-When building REST APIs, if we are able to see incoming request, the raw headers and payload info will help to solve integration testing. 
+When building REST APIs, if we are able to see incoming request, the raw headers and payload info will help to solve integration testing.
 
 What I'm tring to do, is printing the raw request, to see what client is sending.
 
 ## Background
 
-I'm working with: 
+I'm working with:
 
 * SpringBoot 2.0.1.RELEASE
 * Spring 5.0.5.RELEASE
@@ -33,32 +33,32 @@ Where can we get request information? First object come to mind is **HttpServlet
 ```java
 @RestController
 public class DemoRestController {
-		...
+  ...
     @RequestMapping(method = RequestMethod.POST, value = "/v1/foo", consumes = "application/json", produces = "application/json")
     public FooResponse postFooMessage(HttpServletRequest httpRequest, @Valid @RequestBody FooRequest fooRequest) {
         FooResponse fooResponse = new SmsResponse();
         ...
         return smsResponse;
     }
-		...
+  ...
 }
-``` 
+```
 
 After debugging we can see, Spring won't read payload, until it trying to convert payload to FooRequest object.  This converting happens in RequestResponseBodyMethodProcessor.java
 
-```
+```text
 public class RequestResponseBodyMethodProcessor extends AbstractMessageConverterMethodProcessor {
 ...
-	@Override
-	public Object resolveArgument(MethodParameter parameter, @Nullable ModelAndViewContainer mavContainer,
-			NativeWebRequest webRequest, @Nullable WebDataBinderFactory binderFactory) throws Exception {
-		parameter = parameter.nestedIfOptional();
-		Object arg = readWithMessageConverters(webRequest, parameter, parameter.getNestedGenericParameterType());
-	  //  We can print payload here
-	  //  LOG.debug("Origin Raw Payload is [{}]", arg.toString());
+ @Override
+ public Object resolveArgument(MethodParameter parameter, @Nullable ModelAndViewContainer mavContainer,
+   NativeWebRequest webRequest, @Nullable WebDataBinderFactory binderFactory) throws Exception {
+  parameter = parameter.nestedIfOptional();
+  Object arg = readWithMessageConverters(webRequest, parameter, parameter.getNestedGenericParameterType());
+   //  We can print payload here
+   //  LOG.debug("Origin Raw Payload is [{}]", arg.toString());
     
-		...
-		}
+  ...
+  }
 }
 ```
 
@@ -66,17 +66,17 @@ So if we can customize our own **RequestResponseBodyMethodProcessor**, and injec
 
 And **RequestMappingHandlerAdapter** do allow to customize argument resolvers with **setCustomArgumentResolvers** method.
 
-```java 
+```java
 public class RequestMappingHandlerAdapter extends AbstractHandlerMethodAdapter
-		implements BeanFactoryAware, InitializingBean {
-	/**
-	 * Provide resolvers for custom argument types. Custom resolvers are ordered
-	 * after built-in ones. To override the built-in support for argument
-	 * resolution use {@link #setArgumentResolvers} instead.
-	 */
-	public void setCustomArgumentResolvers(@Nullable List<HandlerMethodArgumentResolver> argumentResolvers) {
-		this.customArgumentResolvers = argumentResolvers;
-	}
+  implements BeanFactoryAware, InitializingBean {
+ /**
+  * Provide resolvers for custom argument types. Custom resolvers are ordered
+  * after built-in ones. To override the built-in support for argument
+  * resolution use {@link #setArgumentResolvers} instead.
+  */
+ public void setCustomArgumentResolvers(@Nullable List<HandlerMethodArgumentResolver> argumentResolvers) {
+  this.customArgumentResolvers = argumentResolvers;
+ }
  ...
 }
 ```  
@@ -85,26 +85,25 @@ But unfortunately, it would not change default resolvers, it only append our cus
 
 ```java
 public interface WebMvcConfigurer {
-	/**
-	 * Add resolvers to support custom controller method argument types.
-	 * <p>This does not override the built-in support for resolving handler
-	 * method arguments. To customize the built-in support for argument
-	 * resolution, configure {@link RequestMappingHandlerAdapter} directly.
-	 * @param resolvers initially an empty list
-	 */
-	default void addArgumentResolvers(List<HandlerMethodArgumentResolver> resolvers) {
-	}
+ /**
+  * Add resolvers to support custom controller method argument types.
+  * <p>This does not override the built-in support for resolving handler
+  * method arguments. To customize the built-in support for argument
+  * resolution, configure {@link RequestMappingHandlerAdapter} directly.
+  * @param resolvers initially an empty list
+  */
+ default void addArgumentResolvers(List<HandlerMethodArgumentResolver> resolvers) {
+ }
 }
 ```
 
-Solution is clear now, however, customize **RequestMappingHandlerAdapter** is not that easy. 
+Solution is clear now, however, customize **RequestMappingHandlerAdapter** is not that easy.
 
 Omit Detailed trials, in a word, you will find, to do it, we have to change quite many Spring code, no just **RequestMappingHandlerAdapter** itself. Caused by **protected** method, we have to customize quite a lot Spring classes.
 
 That made me uncomfortable at all. If we doing this way, it will be not easy to upgrade Spring version in the future, and have to spend quite many time to maintain these customized code. Noooo ~
 
 P.S. If trying to customize **RequestMappingHandlerAdapter**, need know this issue [Issue: Unable to have custom RequestMappingHandlerMapping](https://github.com/spring-projects/spring-boot/issues/5004)
-
 
 SO if we not able to print RAW incoming request with headers and payload, we can do 2 things to make error more visible.
 
@@ -120,7 +119,7 @@ Althought Spring won't print REST raw request info, we are still able to see err
 
 Embedded Jetty can print all incoming request, no matter it is valid or not, like following format:
 
-```
+```text
 123.4.5.6 - - [20/Jul/2016:10:16:17 +0000]
   "GET /jetty/tut/XmlConfiguration.html HTTP/1.1"
   200 76793 "http://localhost:8080/jetty/tut/logging.html"
@@ -224,8 +223,8 @@ Third, inject our customized interceptor:
 @SpringBootApplication
 public class ServiceRestApplication {
 
-		... ...
-		
+  ... ...
+  
     @Bean(name = DispatcherServletAutoConfiguration.DEFAULT_DISPATCHER_SERVLET_BEAN_NAME)
     public DispatcherServlet dispatcherServlet() {
         return new LoggableDispatcherServlet();
@@ -255,6 +254,3 @@ public class ServiceRestApplication {
 There is an other more elegant way to do it. It will only print the request for APIs we need monitoring.
 
 Create a customized annotation, then we can log only for the APIs that needed : [Logging Spring REST APIs with Annotation](https://dzone.com/articles/logging-spring-rest-apis).  
-
-
-
