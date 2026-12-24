@@ -16,6 +16,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>除了Ubuntu外，看到 Federo 也开始申明说将支持 <span style="font-family: Georgia, 'Bitstream Charter', serif; color: #333333;"><a href="http://wowubuntu.com/unity-on-wayland.html">Wayland X-Server</a>。</span></p>
 <p>不能不对这个据说能够深刻震撼 Linux 图形界面，可能改变Linux 未来的东东有了点兴趣。</p>
 <p>本来想写点什么，不过网上已经有了很好的文章介绍 (发现他家网站文章可能会访问不到，转一下)：</p>

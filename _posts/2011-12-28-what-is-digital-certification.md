@@ -20,6 +20,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>之前做 Knowledge Share 的时候，整理了一下关于证书的东西，再精简一个文字版放这儿归档。</p>
 <p>要说证书是什么似乎是太常见了，之前说  <a title="A Little HTTP" href="http://www.from0to1.net/a-little-http/" target="_blank">A Little HTTP</a> 的时候提到的 HTTPS; 还有说起 <a title="SSH Proxy" href="http://www.from0to1.net/ssh-proxy/" target="_blank">SSH</a> 也少不了证书。IE 里面的 "证书管理器" 估计你多少都曾经看到过了。可是要说证书是什么，明白肯定明白，不过似乎又有些说不清，道不明的样子。整理清楚什么是证书先需要先从 Key 说起。</p>
 <h4><strong><span style="color: #993300;">Public Key &amp; Private Key</span></strong></h4>

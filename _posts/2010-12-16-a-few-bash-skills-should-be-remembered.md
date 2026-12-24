@@ -16,6 +16,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <h3><span style="color: #008000;">1. sudo !!</span></h3>
 <div id="_mcePaste">How to recall the previous command? This is the one the most cool way.</div>
 <div id="_mcePaste">The "!!" is a special feature which called event designators. And it equals  "!-1" , so it means you can also use "!-2","!-50","!-250" ... Usually, system will store 500 latest used commands in ~/bash_history.</div>

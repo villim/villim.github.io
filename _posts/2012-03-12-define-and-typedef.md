@@ -17,6 +17,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p><strong>在</strong>C语<strong>言里，<span style="color: #000000;">#define</span></strong> 与 <span style="color: #000000;"><strong>typedef</strong></span> 看起来是挺接近的东西。我们可以让他们达到相同的效果，比如：</p>
 
 <pre class="brush:cpp">#define MY_TYPE int

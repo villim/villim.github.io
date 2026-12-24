@@ -16,6 +16,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>每天都在折腾新玩意儿，AJAX，REST，WebService ... 可是却没怎么认真关心过互联网兴起的基础: HTTP。或许应该仔细地看看这个熟悉的陌生人了。</p>
 <h3><span style="color: #008000;"><strong>HTTP 简介</strong></span></h3>
 <p>HTTP 是 <strong>Hyper Text Transfer Protocol</strong> 的缩写。它是基于应用层的通信规范。虽然通常提到HTTP都是指上网浏览网页，但是其实HTTP本身只是个协议，可不是只能用到浏览器上的。HTTP协议是由 <strong>W</strong>orld <strong>W</strong>ide <strong>W</strong>eb <strong>C</strong>onsortium 和 <strong>I</strong>nternet <strong>E</strong>ngineering <strong>T</strong>ask <strong>F</strong>orce 合作定义的。最出名的是目前普遍使用的 HTTP 1.1 (<a title="RFC 2616" href="http://tools.ietf.org/html/rfc2616" target="_blank">RFC 2616</a>) .</p>

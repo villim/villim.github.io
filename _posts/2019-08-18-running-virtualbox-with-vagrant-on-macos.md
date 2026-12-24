@@ -117,13 +117,13 @@ vagrant up
 
 ## Appendixs: Install Java on CentOS
 
-Download Oracle JDK from [here](https://www.oracle.com/technetwork/java/javase/downloads/java-archive-javase8-2177648.html).
+Download Oracle JDK from [Oracle JDK 8 archive](https://www.oracle.com/technetwork/java/javase/downloads/java-archive-javase8-2177648.html).
 
 ```text
 sudo yum localinstall jdk-8u102-linux-x64.rpm
 ```
 
-More detailed steps can read from [here](https://www.mkyong.com/java/how-to-install-oracle-jdk-8-on-centos/).
+More detailed steps can read from [mkyong JDK 8 install guide](https://www.mkyong.com/java/how-to-install-oracle-jdk-8-on-centos/).
 
 ## Appendixs: Install Maven on CentOS
 
@@ -133,7 +133,7 @@ The easiest way is just:
 sudo yum install maven
 ```
 
-However, this won't install latest Maven. If need latest version, we can first download from [here](https://maven.apache.org/download.cgi).
+However, this won't install latest Maven. If need latest version, we can first download from [Maven download page](https://maven.apache.org/download.cgi).
 
 ```text
 sudo tar xf /tmp/apache-maven-3.6.1.tar.gz -C /opt

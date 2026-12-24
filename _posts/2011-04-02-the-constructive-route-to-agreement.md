@@ -16,6 +16,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>When you wanna make a agreement with partners, what can you do ? Here's some suggestions for you.</p>
 <h3><span style="color: #008000;"><strong>1. Listen Actively</strong></span></h3>
 <p>Show them you understand :</p>

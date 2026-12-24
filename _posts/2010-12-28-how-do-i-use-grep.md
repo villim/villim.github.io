@@ -17,6 +17,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>如果要使用Linux来做软件开发，不使用Grep基本就是自废武功，用好了自然也能事半功倍。<br />
 重要性当然是极其明了，不过我现在也只是入门而已，还谈不上什么奇技淫巧，大概记录一下目前的使用方法。</p>
 <h2><span style="color: #008000;">1. 在单个文件中查找</span></h2>

@@ -17,6 +17,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>话说本来觉得 Chrome 翻墙什么的没必要，因为确实没有啥必须要用 Chrome 来做的，Firefox 有更多喜欢的插件，已经足够好用了，而且 AutoProxy 的配置特别容易。但最近觉得有几个 Chrome 的专属 Plugin 特别好用，比如 PostRank、Fawave ...  让人不能不花点时间来看看飞跃疯人院的问题。</p>
 <p>其实 Chrome 的配置仍然是相当简单的，只是有一些诡异的问题。</p>
 <h4><span style="color: #993300;"><strong>1. 建立SSH连接</strong></span></h4>

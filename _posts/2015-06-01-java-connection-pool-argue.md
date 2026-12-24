@@ -1,7 +1,6 @@
 ---
 title: Java Database Connection Pool Framework
 layout: post
-
 ---
 
 Connection Pool 是个老东西了，不过之前重来没有认真关注过。因为一般都被搞得妥妥的了。

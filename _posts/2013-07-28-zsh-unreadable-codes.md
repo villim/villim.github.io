@@ -17,6 +17,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>Mac X 目前默认的 Zsh 的版本是 4.3.11 。如果你也跟我一样是从 Oh－my－zsh 获得的配置zshrc配置</p>
 
 <pre class="brush:shell">git clone git://github.com/robbyrussell/oh-my-zsh.git ~/.oh-my-zsh

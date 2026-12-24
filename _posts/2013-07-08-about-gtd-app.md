@@ -21,6 +21,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>知道了 Yahoo！收购了Astrid的消息后，一直处在相当焦虑的状态 (-"-)</p>
 <p>官方的申明说得并不清楚，不过大多媒体都解释为90天后就要关停了，至少它已经不再接受新的premium用户了。</p>
 <p>GTD (Getting Things Done) 对我来说是很有用的应用, 能定期的执行任务，能看到自己的延迟，是相当有力的推动力。这几天又试了好多个GTD Apps，真的是没有一个满足需要。</p>

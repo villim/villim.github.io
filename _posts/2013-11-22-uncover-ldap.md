@@ -17,6 +17,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>Already knowing about LDAP for some years, but never really understand it. This week, I spent some time to get more familiar with it, there's more stuff than expected to really  master it. So, I just record some simple and plain understanding here at first.</p>
 <h4><span style="color: #008000;">What is <strong>LDAP</strong> short for ?</span></h4>
 <p><strong>LDAP</strong> means <strong>L</strong>ightweight <strong>D</strong>irectory <strong>A</strong>ccess <strong>P</strong>rotocol.  So it's just a LIGHTWEIGHT <strong>DAP</strong>, then new question would be :</p>

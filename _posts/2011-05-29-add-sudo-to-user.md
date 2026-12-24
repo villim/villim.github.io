@@ -17,6 +17,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>Ubuntu don't allow you to operation system directly using "root" user in the safe's sake.</p>
 <p>Thus, you need use "SUDO" command, to act like operating with root rights. And don't have to change to root user. This is definitely a brilliant idea. You can check the sudo list by using command :</p>
 

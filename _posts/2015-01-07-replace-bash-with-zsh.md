@@ -1,8 +1,9 @@
 ---
 layout: post
 title: Replace Bash with Zsh
-tags: Bash, Zsh
-
+tags:
+- Bash
+- Zsh
 ---
 
 Have been using Zsh for a while, I do recommend you swith to it.

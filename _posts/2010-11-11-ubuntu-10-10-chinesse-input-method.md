@@ -17,6 +17,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>IBus 输入法，在Ubuntu 10.10似乎特别容易死掉。再Chrome浏览器里常常挂掉。图标也莫名其妙变成一个红叉，没有仔细看为什么，总之相当不美观。看了看大家都在推荐 Fcitx 输入法，试了一下果然不错，挺好用的。</p>
 <p><img src="assets/fcitx-dark.png" alt="" /></p>
 <p>安装可以直接下载安装包： <a title="Fcitx 4.0 RC1" href="http://code.google.com/p/fcitx/downloads/list" target="_blank">Fcitx 4.0 RC1 </a></p>

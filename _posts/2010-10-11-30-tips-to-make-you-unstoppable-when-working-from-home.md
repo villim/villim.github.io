@@ -17,6 +17,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>These tips are great for freelancers, telecommuters, and students but many will transfer over to people who work in traditional offices.</p>
 <div>
 <h2><img title="Workspace" src="assets/workspace.jpg" alt="" width="250" height="188" /></h2>

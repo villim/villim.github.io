@@ -18,6 +18,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>如果有SSH账户，可以很自由的飞跃长城。手机上也可以做到。比起 VPN 来，SSH的非全局代理让我感觉更舒服一些。</p>
 <p>我目前使用的手机是 <strong>LePhone 3GC101, Android 2.2.1</strong> 系统。LePhone的系统是定制的，割版系统，想要飞跃长城。</p>
 <h3><span style="color: #008000;">1. 首先要做的是必须获得ROOT权限</span></h3>

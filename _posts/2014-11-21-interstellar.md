@@ -3,8 +3,8 @@ title: Interstellar
 layout: post
 tags:
 - Movie
-
 ---
+
 打着 Christopher Nolan 旗帜的作品，毫无疑问是品质的保证。这块金字招牌的头衔也真是硬得不行，到目前为止，他作为导演的作品真没有一部烂片。
 
 诺兰对自己的评价是，“我是克里斯托弗·诺兰，一个典型的英国人，像我的前辈希区柯克那样，不仅是一个导演，也是一个拥有奇想能力的人。” 事实也是如此。每一次都让人惊艳到不行，《Memento》、《Insomnia》、《The Prestige》、《Batman》、《Inception》，奇思妙想一个接一个，他的灵感总是来得比别人更猛烈一些，更赞故事还讲的妙。

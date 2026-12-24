@@ -1,7 +1,6 @@
 ---
 layout: post
 title: Agile Gains and Losings in Enovation
-
 ---
 
 As I already said in previously post, it was a nice try of Aigle in ENovation.

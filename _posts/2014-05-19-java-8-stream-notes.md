@@ -6,8 +6,8 @@ categories:
 tags:
 - Java8
 - Stream
-
 ---
+
 <p>We have seen <a title="Java 8 Lambda Learning Notes" href="http://www.from0to1.net/java-8-lambda-learning-notes/" target="_blank">How the Java8 Lambda working</a>.</p>
 <p>And another big new stuff  is the Steam Interface. When they co-operate with each other, will be much more powerful.</p>
 

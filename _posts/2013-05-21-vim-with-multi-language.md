@@ -20,6 +20,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>因为最近同时在看几个语言，不能不考虑一下IDE的问题，实在不想装上一大堆莫名其妙的东西，浪费空间又得不停夏吓折腾。于是考虑还是 Vim，不拿它来写代码，感觉也没机会烂熟于心，Good Chance ~</p>
 <p>&nbsp;</p>
 <h5><span style="color: #993300;"><strong>不过首先有两个问题要解决：</strong></span></h5>

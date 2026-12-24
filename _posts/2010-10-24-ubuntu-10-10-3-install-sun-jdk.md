@@ -18,6 +18,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>和大多数Linux一样，一般默认安装的Open JDK，如果你只是个上网本，看看电影娱乐啥的，那肯定不用劳神了，不过如果要用JAVA来开发，还是老老实实的安装Sun JDK。还好的是，在Ubuntu 9.04以后，Sun JDK 安装已经越来越简单了。</p>
 <p>1. 安装JDK</p>
 

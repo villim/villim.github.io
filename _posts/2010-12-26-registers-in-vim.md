@@ -17,6 +17,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>When using Vim and GVim, it's really disturbing that the copied text with Ctrl+C can't be pasted into Vim with "p" . What's the XXX hell happened?</p>
 <p>This command is able to show the details in registers:</p>
 

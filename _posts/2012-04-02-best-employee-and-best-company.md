@@ -19,6 +19,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>今天看到 @Fenng 写的 “<a href="http://www.dbanotes.net/startup/Challenge_and_Grow_up.html" target="_blank">创业团队成员的「挑战」以及「成长」的问题</a>” ，很是应景，和最近让我吐槽不止的一些问题和想法挺相似。我也顺便整理整理自己的想法。</p>
 <h4><strong><span style="color: #993300;"><strong>公司和员工是对立的统一</strong></span></strong><br />
 <strong></strong></h4>

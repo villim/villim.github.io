@@ -17,6 +17,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>在 Ubuntu 中使用SSH，还有一个不错的图形界面工具: <a href="http://sourceforge.net/projects/gstm/">gSTM</a>.</p>
 <p>安装很简单：</p>
 

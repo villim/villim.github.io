@@ -1,8 +1,8 @@
 ---
 layout: post
 title: My Git Configuration
-tags: Git
-
+tags:
+- Git
 ---
 
 Configure Git isn't difficult, but it's qutie annoying to recall memory each time. This post is just for me to repeat easily next time.

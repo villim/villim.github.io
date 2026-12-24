@@ -18,6 +18,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>这周把公司的物理工作区换了换位置，不知怎么回事竟然影响到了 Ubuntu 那台开发机的分辨率，好好的1280x1024却被弄得只有1024x768，而且配置里根本没有 1024 以上的选项，怎么也改不回来。现在回想起来，刚搬回来的时候，错误的把显示器插在了主板的VGA口上，而不是显卡的VGA口，但是!! 如果这就是元凶的话，也真够 Stupid 的 !!</p>
 <p>好了，郁闷没有用需，还是要解决问题。首先怀疑是驱动问题，因为 Nvidia 的显卡，出问题也是挺正常的，Windows 下都弱爆了，更不要说 Linux。先到 “ <strong>Additional Drivers</strong> ” 里查看一下，显卡驱动正常。然后想查看 /etc/X11/xorg.conf ， 可是竟然没有，没弄懂 Ubuntu 把东西写道哪儿去了。但是可以通过下面的命令来实现配置。</p>
 <p><span style="color: #993300;"><strong>查看当前的分辨率设置：</strong></span></p>

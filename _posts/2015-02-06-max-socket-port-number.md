@@ -1,8 +1,8 @@
 ---
 layout: post
 title: Max Socket Port Number
-tags: Java
-
+tags:
+- Java
 ---
 
 When creating Socket in Java, we have to specify PORT NUMBER.

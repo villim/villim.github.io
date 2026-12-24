@@ -17,6 +17,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>Trying to migrate 32bit Zimbra Mailbox to 64bit Zimbra. You can migrate LDAP data first which including all the accounts and then migrate Mailbox which including messages, calendars ... etc</p>
 <p>I assume you using the same version of Zimbra with both 32 bit and 64  bit. But it should be able to work for all version &gt; 6.0</p>
 <h3><span style="color: #ff0000;"><strong>Migrate LDAP Data</strong></span></h3>

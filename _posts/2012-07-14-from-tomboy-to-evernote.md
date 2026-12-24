@@ -18,6 +18,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>Using <span style="color: #993300;"><strong>Tomboy</strong></span> as a simple Note tool already for a while,  I quite liked it not long ago.</p>
 <p>But when I found it is written by C# ... -_-||  and recently it didn't work that well .  First, my Windows XP is replaced by  Windows7 in office;  Second, Macbook Pro replaced Ubuntu Notebook at home. Some  unexpected things happened:</p>
 <ul>

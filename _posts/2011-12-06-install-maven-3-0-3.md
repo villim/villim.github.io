@@ -17,6 +17,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>Our EMS project already change to use Maven 3.0.3  .  But the problem thing is other project still using Maven 2 ... However the good new is Maven 3.0.3 is compatible for Maven 2 project.</p>
 <p>It's quite easy to install it on Windows and Ubuntu. Take Ubuntu for example, just run following commands :</p>
 <p><strong>Install Maven 3.0.3 in Ubuntu 10.10</strong></p>

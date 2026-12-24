@@ -6,8 +6,8 @@ categories:
 tags:
 - Java8
 - Lambda
-
 ---
+
 Java8 could be the most interesting  release during these years,  it will definitely change the way people writing code, and it also need some effort for the older Java developers to familiar the new style.
 
 After this Lambda is introduced to Java, it really have hug impact on previous Java Philosophy. Not only the FUNCTIONAL PROGRAMMING style, in order to accomplish this also making Java able to do Multiple Inheritance! That's something! But in this page, let's look at Lambda itself first.

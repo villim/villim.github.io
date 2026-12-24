@@ -16,6 +16,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <h2><span style="color: #008000;">1. Prepare the software you want</span></h2>
 <p>e.g. I download spring development tool suit</p>
 <h2><span style="color: #008000;">2. Make it able to run in bash</span></h2>

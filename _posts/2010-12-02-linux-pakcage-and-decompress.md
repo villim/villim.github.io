@@ -18,6 +18,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <div id="_mcePaste">与 Windows 大家已经习以为常的 RAR 压缩相比，Linux里面的包和压缩格式看起来是一团乱码，还是整理一下相关概念。</div>
 <div><span style="color: #008000;"><strong>RPM (Redhat Package Manager)</strong></span></div>
 <div id="_mcePaste">最初是Red Hat Linux提供的一种二进制包封装格式,后缀为.rpm,基本是Red Hat 系列的Linux发行版本的标准使用.</div>

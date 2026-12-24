@@ -5,8 +5,8 @@ categories:
 - NOTES
 tags:
 - language
-
 ---
+
 TED 这个 <a title="How to learn a language in 6 months" href="http://v.youku.com/v_show/id_XNjY4NjE1OTQ4.html?firsttime=1" target="_blank">如何在6个月内学会任何一种外语</a> 的视频真的很不错。大家学习都各有套路，可真要自己总结出这个东西，就不容易了。简单的列一下它提出的 "**5 Principles of Rapid Language Acquisition**"
 
 ### 5 Principles for Rapic Language Acquisition

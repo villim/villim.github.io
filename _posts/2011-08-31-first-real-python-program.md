@@ -18,6 +18,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>Python 上手还真的是很快，虽然偶尔看到一些关于 Python 的文章，但是真要说写个像样能用的东西，这是好像这是第一次在工作里用。东西很简单，留个纪念 ^_^。</p>
 <p>本来的代码，是要做系统里的多线程并发的性能测试。 不方便贴出来，这里把它改成简单的并发 Telnet 测试。（结构没啥变化，不过代码看起来有点怪怪的了）</p>
 <p><strong>MutiThreadPerformaceTest.py</strong></p>

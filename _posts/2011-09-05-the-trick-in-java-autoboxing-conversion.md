@@ -17,6 +17,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>Java 的 Boxing 是一个很基本的东西，一开始学习 Java 的数据类型就能接触到。比如， boolean 的 wrapper:Boolean; byte 的 wrapper:Byte ... ... 但凡看过Java介绍的估计没有人不知道。J2SE5开始又加入了自动包装的概念 （AutoBoxing），有些东西就变得诡异起来了。来看看下面这段代码，你能正确说出结果吗？</p>
 
 <pre class="brush:java">        int integer = 127;

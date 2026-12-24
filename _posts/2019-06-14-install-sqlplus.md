@@ -11,12 +11,12 @@ Caused our DBA don't use any Oracle Client Tools. In order to make sure every SQ
 
 As Oracle version is 12, so Download:
 
-Windows from [here](https://www.oracle.com/technetwork/topics/winx64soft-089540.html)
+Windows from [Oracle Windows download page](https://www.oracle.com/technetwork/topics/winx64soft-089540.html)
 
 1. instantclient-basiclite-windows.x64-12.2.0.1.0.zip
 2. instantclient-sqlplus-windows.x64-12.2.0.1.0.zip
 
-MacOs from [here](https://www.oracle.com/technetwork/topics/intel-macsoft-096467.html)
+MacOs from [Oracle macOS download page](https://www.oracle.com/technetwork/topics/intel-macsoft-096467.html)
 
 1. instantclient-basic-macos.x64-12.2.0.1.0-2.zip
 2. instantclient-sqlplus-macos.x64-12.2.0.1.0-2.zip

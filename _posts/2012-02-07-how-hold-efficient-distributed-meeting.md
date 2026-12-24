@@ -19,6 +19,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>If you ever working in a distributed Team, even the team is called as 'Agile Team', It would be quite difficult to hold efficient meetings which have to communicate through IM tools such as Skype. Constantly loosing time is quite annoy, but it seems not too much you can do. However, as our experiences, there's still some practises that can make it more efficient. Maybe you can have a try.</p>
 <p><strong><em><span style="color: #808000;">Our practice experiences are :</span></em></strong></p>
 <h4><span style="color: #993300;"><strong>Remove Unnecessary Meetings</strong></span></h4>

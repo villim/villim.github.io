@@ -1,7 +1,6 @@
 ---
 title: Spring Certificate Authentication
 layout: post
-
 ---
 
 ## Outline
@@ -23,7 +22,7 @@ In order to do Certificate Authentication, we have to make sure your Application
 
 We can using Keytool or Openssl to generate certificates. Here I will use Openssl.
 
-Want to know more Keytool commands, you can read more at [HERE](https://www.sslshopper.com/article-most-common-java-keytool-keystore-commands.html)
+Want to know more Keytool commands, you can read more at [SSL Shopper keytool guide](https://www.sslshopper.com/article-most-common-java-keytool-keystore-commands.html)
 
 For using Openssl, read more at [How to create a self-signed SSL Certificate](http://www.akadia.com/services/ssh_test_certificate.html)
 

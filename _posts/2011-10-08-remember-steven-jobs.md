@@ -16,6 +16,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>Steve Jobs 走了, 最好的纪念是记住他教给我们的经验和教训, 用同样执着的信念走下去.</p>
 <p><span style="color: #993300;"><strong>"Even people who want to go to heaven don't want to die to get there."</strong></span></p>
 <p><span style="color: #808000;"><em>没人想死的. 所以当然应当好好保护好自己的身体. 身体是革命的本钱, 没有身体什么也做不了的. 英年早逝, 并不是急流勇退, 没有什么值得骄傲的.</em></span></p>

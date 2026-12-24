@@ -16,6 +16,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <h3>1. 安装 Virtual Machine</h3>
 <p>1.1 通过VMware Infrastructure Web Access登陆vmware</p>
 <p>1.2 选择Virtual Machines -&gt; Create Virtual Machine. </p>

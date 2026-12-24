@@ -20,6 +20,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>Tomboy is one of my favorite tool. I start to use it when using Ubuntu 8.10.</p>
 <p>And when integrated with Ubuntu web Notes service, it became much more powerful. And right now,  I already using it every where : Ubuntu , Windows , Android Phone ...</p>
 <p>But the Spell Check function is quite annoying for me, cause when I typing Chinese, it always has ugly underline in red. Quite stupid !!~ Just like following picture:</p>

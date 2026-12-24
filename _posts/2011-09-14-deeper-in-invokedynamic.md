@@ -19,6 +19,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>在之前，我们说到 <a title="What’s new in Java SE7" href="http://www.from0to1.net/what-is-new-in-java-se7/" target="_blank">What's new in Java SE7</a> 的时候。我们已经说到了 <span style="color: #333399;"><strong>invokedynamic</strong></span> 这个 Java 自诞生以来，首个新的字节码指令。不过关于它是如何运作的，说得还是相当模糊。需要再把整个链条理一理。主要参考了 <strong>Ed Ort</strong> 关于<a title="New JDK 7 Feature: Support for Dynamically Typed Languages in the Java Virtual Machine" href="http://java.sun.com/developer/technicalArticles/DynTypeLang/index.html" target="_blank">Java7 InvokeDynamic新特性</a>的文章。<strong></strong></p>
 <h3><span style="color: #008000;"><strong>关于 JVM</strong></span></h3>
 <p>我们都知道，JVM 执行Java程序，把Java代码转化成为 machine-independent 的 bytecode。其实 JVM 和 Java 编程语言是独立的。他依赖的是一种特殊的二进制格式代码，一种 <em>class</em> 文件格式。  所以其实，任何一种语言，只要它能表述成为合法的 <em>class</em> 格式文件，就能由 JVM 来执行。</p>

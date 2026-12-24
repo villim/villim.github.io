@@ -5,7 +5,6 @@ categories:
 - JAVA
 tags:
 - Java
-
 ---
 
 ## Variables can also be overridden

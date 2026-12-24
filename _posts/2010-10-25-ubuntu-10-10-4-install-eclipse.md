@@ -8,6 +8,7 @@ tags:
 - Java
 - Ubuntu
 ---
+
 在Ubuntu下，安装Eclipse一直都是很简单的，直接到Applications -&gt; Ubuntu SoftWare Center 里面搜索Eclipse就好了。
 
 目前开发主要使用的是，SpringSource Tool Suit，安装也是相当简单的，直接到[官网](https://spring.io/tools/sts/all) ，他们有很详细的安装文档了。

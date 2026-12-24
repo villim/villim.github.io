@@ -19,6 +19,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>刚升级到了 Ubuntu 11.10 ,一切都挺让人满意的, 登录界面不一样拉, Ambiance主题也进行了微调, 很多小细节发生了变化, 比如现在的Terminal让我觉得相当舒服. Dash 图标和界面有改良, Dash 框不会在鼠标 over的时候弹出了；窗体按钮, 最大化,关闭什么的也很聪明的默认隐藏了； 软件中心升级, 很赞 ... ...</p>
 <p>不过一升级完成就发现, 之前的 DesktopNova 和 自定义鼠标都用不了了. 这到还不是大问题, 可以刚准备开发, 才发现 Sun-java6 都消失了 -_-||</p>
 <h3><span style="color: #993300;"><strong>安装SUN-JAVA6-JDK</strong></span></h3>

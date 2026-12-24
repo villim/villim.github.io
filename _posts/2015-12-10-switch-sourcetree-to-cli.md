@@ -25,7 +25,7 @@ One of the best freature of SourceTree is, you can see all the activities in the
 
 ![SourceTree screenshot](https://www.sourcetreeapp.com/images/sourcetree-hero-mac-log.png)
 
-Lucky, there's a replacement in CLI, called **tig**. Checkout their page [here](https://github.com/jonas/tig).
+Lucky, there's a replacement in CLI, called **tig**. Checkout their page [tig on GitHub](https://github.com/jonas/tig).
 
 ### Insall tig
 

@@ -18,6 +18,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <h4><span style="color: #993300;"><strong>The Definition of Java Constructor</strong></span></h4>
 <p><strong>Constructor Definition</strong> (not authority)<strong>:</strong> A method that creates an object. In the Java,  constructors are instance methods with the same name as their class. It can only have accessibility modifiers,no return value.</p>
 <ul>

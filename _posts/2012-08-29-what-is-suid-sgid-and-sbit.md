@@ -17,6 +17,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>之前改写用 Maven 来做 RPM 包，碰到了很多需要设置权限 “2755” 的情况。简单的查过以后一直还是糊里糊涂，不幸有同事来刨根问底，终于下决心把这个事情彻底整理一下。</p>
 <h3><span style="color: #993300;"><strong>Sticky Bit ( SBIT )</strong></span></h3>
 <p>在Unix刚开始的年代，计算机的资源是有限的，可不像现在人人都玩着自己的机器。Unix 的基本概念就是多人多任务的操作系统，为了在CPU、内存有限的情况下，提高使用体验。有一些共用的程序，我们期望在第一个用户载入以后就不要释放，那么我们就可以给它设置 Sticky Bit。</p>

@@ -21,6 +21,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>自从 Java 跑到 Oracle 以后，安装 JDK 变得很讨厌， 还好有好心人有好心人给大家提供 PPA</p>
 
 <pre class="brush:shell">sudo add-apt-repository ppa:webupd8team/java

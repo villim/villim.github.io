@@ -16,6 +16,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <h3>首先什么是 Linux ?</h3>
 <p>Linux并不是操作系统，它只是操作系统的的内核。Linux 最早由 Linux Torvalds 在1991年开始编写。我们常说得 Linux 其实是指 GNU/Linux 。Richard Stallman创建了Free Software Foundation（FSF）组织以及GNU项目，并不断的编写创建GNU程序（程序的许可方式均为GPL: General Public License）。在不断的有程序员和开发者加入到GNU组织中后，变造就了今天我们所看到的 “Linux” 。</p>
 <h3>简单提一下下面几个发行版：</h3>

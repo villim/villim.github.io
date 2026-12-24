@@ -16,6 +16,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>Window 提供了一些 toy 工具，能够简单的使用，其实Linux也有, 比如下面的：</p>
 <p>右键中添加 <strong>"在终端中打开"</strong> :</p>
 

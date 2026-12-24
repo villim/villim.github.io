@@ -19,6 +19,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>Update /etc/vim/vimrc with following configuration:</p>
 
 <pre class="brush:plain"> 40 " The following are commented out as they cause vim to behave a lot

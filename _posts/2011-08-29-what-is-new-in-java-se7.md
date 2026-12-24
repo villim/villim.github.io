@@ -16,6 +16,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>SUN这个悲剧破产过程，让一切都变得拖拖拉拉，混乱不堪，从2010年说到2011年，终于 Java7 来了。好死不死的 JAVA 也该加把火了。Oracle 是不是个好 “东家”，不是一朝一夕能够看清楚的。刚发布就出了HotSpot Loop optimizations的BUG，把JVM搞崩溃。不过还算发现即时，当然现在的 7  可能还不是开发的最佳选择，但是 Java7 到底有什么新鲜的玩意儿呢？</p>
 <h3><span style="color: #008000;"><strong>Switch 增加了对字符串的支持</strong></span></h3>
 

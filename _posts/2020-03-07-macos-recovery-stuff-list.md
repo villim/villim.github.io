@@ -39,7 +39,7 @@ Probably the best Mac Power User Tool
 
 ## Homebrew
 
-Install from [here](https://brew.sh ), and then run with command line:
+Install from [Homebrew](https://brew.sh), and then run with command line:
 
 ```bash
 brew install exiftool htop  youtube-dl openjdk zsh tig rpm nmap wget unrar aria2 tree 
@@ -71,7 +71,7 @@ export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_171.jdk/Contents/Hom
 export PATH=$JAVA_HOME/bin:$PATH
 ```
 
-When installing Java, if encounter ```Could not find tools.jar``` problem, check [here](https://stackoverflow.com/questions/64968851/could-not-find-tools-jar-please-check-that-library-internet-plug-ins-javaapple/65211651#65211651)
+When installing Java, if encounter ```Could not find tools.jar``` problem, check [Stack Overflow answer on tools.jar](https://stackoverflow.com/questions/64968851/could-not-find-tools-jar-please-check-that-library-internet-plug-ins-javaapple/65211651#65211651)
 
 ## XCode Command Line tool
 

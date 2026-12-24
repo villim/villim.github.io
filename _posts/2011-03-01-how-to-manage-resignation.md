@@ -17,6 +17,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p><span style="color: #000000;">从去年开始，公司的人员流动比之前频繁许多。35人的开发团队,1年内有8到9个人员变更。这到底是不是正常，我并不知道，不过到很想谈谈关于离职的问题。如何管理项目中人员离职？</span></p>
 <div><span style="color: #000000;"><br />
 </span></div>

@@ -1,8 +1,8 @@
 ---
 layout: post
 title: SVN Branching Commands
-tags: Svn
-
+tags:
+- Svn
 ---
 
 Source control is not just for store source code into code base. Treat it as database is totally wrong!

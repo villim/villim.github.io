@@ -2,6 +2,7 @@
 title: Integrate Changes in Git
 layout: post
 ---
+
 在Git里，“合并”不同分支里的变化，主要有三个命令：merge, rebase and cherry-pick。
 
 对于前两个，Atlassian有很不错的图文详解 [Merging vs. Rebasing](https://www.atlassian.com/git/tutorials/merging-vs-rebasing)。其中 [The Golden Rule of Rebasing](https://www.atlassian.com/git/tutorials/merging-vs-rebasing#the-golden-rule-of-rebasing) 非常重要。总的来说，已经非常详尽和明白了，不过这里再稍微归纳一下。

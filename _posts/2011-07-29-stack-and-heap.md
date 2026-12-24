@@ -18,6 +18,7 @@ author:
   first_name: Villim
   last_name: Wong
 ---
+
 <p>通常都看到书籍文章中，Stack 的中文翻译一会儿说是”堆栈“。一会儿又有人说”堆“是堆，”栈“是栈 ...<br />
 把简单的东西弄得绕来绕去，头也会大。所以还是直接用英文更准确一些。Java 和 C 关于它们的概念都是相通的。</p>
 <p><span style="color: #008000;">Stack有两个概念。</span></p>
